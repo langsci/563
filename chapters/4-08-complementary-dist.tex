@@ -1,0 +1,1310 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona}}
+\abstract{\noabstract}
+
+\title[\complementarydistributiontitleshort]{\complementarydistributiontitleshort: \complementarydistributiontitle}
+
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+}{}
+
+\begin{document}
+ \maketitle
+ \label{ch:complementary-distribution}
+
+\noindent \textbf{Here's a puzzle.} Suppose you are learning Nakoda,\il{Nakoda!complementary distribution puzzle|(} a Siouan\il{Siouan family} language spoken in northeastern Montana and southern Saskatchewan, and you are becoming familiar with the sounds of the language. Being an eager student, you look at an online Nakoda dictionary and find several words containing [{sa}{p}{sa}{b}{a}], including \textit{\tcg{pahá}sa{p}{sa}{b}{a}} `to have black hair' and \textit{\tcg{ptewánųwą-}sapsaba\tcg{bi}} `Black Angus'. In these examples, we use text color to focus attention on the black letters, not the gray ones. Text in italics shows the way words are written for reading; symbols in square brackets show how words are pronounced, by using the \gls{International Phonetic Alphabet}, or IPA. For more on IPA symbols, you can review Chapter \ref{ch:signals}, as well as the summary lists in Appendix \ref{Appendix-IPA}.
+
+From these words, you might notice that Nakoda words use both the voiceless {sound} [p] and the voiced {sound} [b]: [\tcg{sa}{p}\tcg{sa}{b}\tcg{a}].  Then you find a full sentence in a doctoral dissertation — \textit{\tcg{ma-pʰáha} sap-sapa} `I have black hair'  — the word for `black' is  written with two instances of the letter \textit{p}, and no \textit{b}: \textit{\tcg{sa}{p}\tcg{sa}{p}\tcg{a}}. But you know it is pronounced [\tcg{sa}{p}\tcg{sá}{b}\tcg{a}].\footnote{\label{fn:Nakoda-sources}Nakoda, a Siouan language, is also called Assiniboine. The online dictionary that we consulted is found at \url{https://indigenousknowledge.indiana.edu/resources/index.html}, using the the Resources tab to get to the IIK Dictionary Portal; we consulted the Assiniboine dictionary on November 22, 2022. The dissertation we consulted is \citet{Cumberland:2005}, a dissertation written for linguists. The hyphens in \textit{ma-pʰáha sap-sapa} were used in the source to indicate subparts of the words (called \textit{morphemes}, a concept we address in Chapter \ref{ch:ingredients}).}  \medskip %Cumberland p. 128 I have black hair
+
+\begin{puzzlebox}
+{Why would someone write different sounds with the same {letter}?}
+\end{puzzlebox}
+
+Typically, we use different letters to indicate different sounds. For example, when writing Nakoda, people use the  letters \textit{s} and \textit{š} for the sounds [s] and [ʃ] — using different letters is important because words that start with these sounds have different meanings, like \textit{sápa} [s\tcg{ába}] `black' and \textit{šápa} [{ʃ}\tcg{ába}] `soiled'. In this case, the writing system used in the dissertation uses distinct symbols only for  sounds that \gls{contrast} with each other — that is, only for sounds that  can make a meaningful difference between words as we see with \textit{sápa} [{s}\tcg{ába}] `black' and \textit{šápa} [{ʃ}\tcg{ába}] `soiled'. (Chapter \ref{ch:contrast} introduces the concept of contrast.)  
+
+Sometimes however, a single symbol is used to write two different sounds when the sounds do not contrast, when they make no meaningful difference.  By using \textit{p} when writing both [b] and [p], the creators of this Nakoda writing system are implying that  [b] and [p] are \gls{non-contrastive} sounds.  We know sounds are non-contrastive when they are in  \gls{complementary distribution} with each other, the topic of this chapter.\il{Nakoda!complementary distribution puzzle|)}
+
+Complementary distribution is a particular type of distribution, the fifth major component of a language's unique \gls{phonology} (along with variation, contrast, syllables, and distribution).  In this chapter, we explore examples of complementary distribution, where two sounds or sound classes never appear in the same contexts in words. 
+\medskip 
+
+\noindent \textbf{Here's our promise.} After reading this chapter, you will understand the concept of complementary distribution and be able to use the concept in talking and thinking about your language. Additionally, you will be able to determine whether a pair of sounds is or is not in complementary distribution. Importantly, sounds in complementary distribution are non-contrastive, so they can't create a meaningful difference between two words. (Non-contrastive sounds can also be due to \gls{free variation}, discussed in Chapter \ref{ch:variation}, Section \ref{sec:free-variation}.)
+
+Knowledge about which sounds are in complementary distribution in your language is particularly useful in helping students produce the words of a language more fluently.  It can be useful in making decisions about writing systems.  Additionally, the material in this chapter can be useful in understanding linguistic writings about the sounds of your language: For example, descriptions written for linguists and/or by linguists may use terms like \gls{phoneme} and \gls{allophone} when talking about sounds that are in complementary distribution; we show the connection in this chapter.
+
+\medskip
+
+\newpage
+\noindent \plan{\textbf{Here's our plan.}} To make good on our promise, this chapter gives a more complete explanation of the elements involved in complementary distribution as well as a strategy for determining whether a pair of sounds is in complementary distribution. Examples illustrate several variations on the core concept of complementary distribution and show how to analyze each. Here's what the different sections include, so you can decide which are the most important for you at this time. 
+
+
+\begin{enumerate}
+    \item Section \ref{sec:cd_what-is-complementary-distribution} introduces the concept of similarity between sound segments and the concept of complementary contexts, the two key elements in complementary distribution. 
+    \item Section \ref{sec:cd-find-sounds-to-test} shows how to identify sounds that might be in complementary distribution with each other, building on the concept of similarity.
+    
+    This section also shows the basic analytic strategy for determining whether there is  a pattern of complementary distribution, including  its properties.  
+    \end{enumerate}
+  
+  \noindent \stoppoint{These two sections may be enough for your purposes. If so, when you finish them, we suggest that you skip ahead to the discussion in Section \ref{sec:comp-dist-discussion}.}
+  
+  The next four sections show some of the variety we find with complementary distribution, and how the analysis works. \stoppoint{If you want to know how to analyze complementary distribution, we recommend reading sections \ref{sec:Nakoda-comp-dist} and \ref{sec:Dj-comp-dist-p-pf}. If your language has more complex complementary distribution, you may find it helpful to go through either or both of sections \ref{sec:comp-dist-not-1-1} and \ref{sec:comp-dist_partial}.}
+  
+    \begin{enumerate}[resume]
+        \item Section \ref{sec:Nakoda-comp-dist} extends the Nakoda example from the introduction,  showing that the pattern of complementary distribution affects a  class of sounds, not just a pair of sounds.
+        \item The example in Section \ref{sec:Dj-comp-dist-p-pf} is from Djeoromitxí. This example puts features into the distribution table: Djeoromitxí has a pattern  of complementary distribution that depends on the features of the following vowel. 
+        \item Complementary distribution sometimes involves multiple segments in a single complementary relation, as the example in Section \ref{sec:comp-dist-not-1-1} illustrates. This will be particularly useful if your language has this type of pattern and you are trying to figure out how to understand it.
+        \item In some cases, there are instances of words that do not follow a fairly general pattern of complementary distribution. This situation of exceptions is discussed in Section \ref{sec:comp-dist_partial}. If you suspect that your language has a general pattern of complementary distribution but also has exceptions to the pattern, you may find this section extra helpful.
+   
+    \item Complementary distribution is at the heart of the linguistic concepts of \gls{phoneme} and \gls{allophone}, as well as \gls{surface representation} and \gls{underlying representation}. These concepts are explained in Section \ref{sec:comp-dist-discussion}, along with resolving the chapter puzzle and presenting ways that language workers can make use of  complementary distribution.
+    \end{enumerate}
+
+\section{Introduction: What is complementary distribution?}\label{sec:cd_what-is-complementary-distribution}
+
+From Chapter \ref{ch:distribution-only}, you may recall that we use the term \gls{distribution} to refer to the location of sounds in words. If this makes you think that \gls{complementary distribution} has to do with the location of sounds in words, you are right. Complementary distribution is a very specific type of distribution that we find in languages, that opens a new way of understanding the sound patterns in a language. Sounds in complementary distribution do not \gls{contrast} with each other. If you can't find \glspl{minimal pair} for a particular pair of similar sounds, it may be a case of complementary distribution. (See Chapter \ref{ch:contrast} if you need a review of contrast and minimal pairs.)
+
+Chapter \ref{ch:distribution-only} introduced the concept of distribution, and showed how to determine the distribution of consonants and vowels in a language, using distribution tables. For analyzing complementary distribution, it is important to be able to construct and use a distribution table. (If you need a review, please see Section \ref{sec:dist-generic-Cs}  in Chapter \ref{ch:distribution-only}.) In this chapter, we focus directly on  complementary distribution.
+
+We say that \gls{similar}  sounds are in {\gls{complementary distribution}} with each other when they are found in complementary contexts in a language.  From this definition, it is important to understand when sounds are {similar} to each other; it is also important to understand what {complementary contexts} are. Let's start with similarity.
+
+\subsection{Similarity between sounds}\label{sec:comp-dist-similarity}
+
+\is{complementary distribution!similarity|(}\is{similarity!and complementary distribution|(}If we are asked to say a pair of sounds, and then are asked whether the sounds are \gls{similar} to each other, we may have a very strong intuition about which sounds are similar and which are not similar.
+
+\begin{trythisbox}
+    \textit{Try this.} Say the sounds [m] and [n]. They are different, but are they also similar? Now say the pair [m] and [a]. Do you find similarities as well as differences with this pair? Is one of the pairs more similar than the other?
+\end{trythisbox}
+
+We hope your intuitions led you to say that [m] and [n] are fairly similar to each other, and definitely more similar to each other than are [m] and [a], which we hope felt quite different to you. With a linguistic understanding of these sounds, it is easy to talk about the similarities and the differences, and make those intuitions more concrete. 
+
+The way we do this is by comparing the  features of the sounds. We compare the  features of the sounds [m], [n], and [a], in Table \ref{ex:sim-diff-m-n-i}. (You can go to Chapter \ref{ch:signals} if you need to  review these features. The nasal/oral contrast is found in Section \ref{sec:nasal-oral}, manner of articulation is found in Section \ref{sec:manner-of-articulation}, and place of articulation  in Section \ref{sec:place-of-articulation}. If you just want a list matching segments and their features, please check  Appendix \ref{Appendix-distinctive-features}, and go to the glossary of terms linguists use for definitions of specific features such as \gls{[nasal]}.)
+
+\begin{table} \caption{Comparing features of [m], [n], and [a]} \label{ex:sim-diff-m-n-i}
+
+\begin{tabular}{l|lccc}
+           & &[m]    &[n]    &[a]\\ \hline
+place of articulation&&[labial]&[coronal]& ——  \\\cline{3-4}
+tongue position &&\multicolumn{2}{|c|}{[$-$low]}&[$+$low]\\
+C or V?     &&\multicolumn{2}{|c|}{C}&V  \\
+nasal/oral & &\multicolumn{2}{|c|}{[$+$nasal]}&[$-$nasal]\\
+stop?   & &\multicolumn{2}{|c|}{[$-$continuant]}&[$+$continuant]\\\cline{3-4}
+\end{tabular}
+\end{table}
+
+When we inspect the features of these sounds, we see that [m] and [n] are the same with respect to four features, boxed in Table \ref{ex:sim-diff-m-n-i} — both are consonants, both are [$+$nasal], both are [$-$continuant] stops, the tongue body is in a neutral position, \mbox{[$-$low]}. The  difference comes with the place of articulation features: [m] is a [labial] sound, while  [n] is a [coronal] sound. The third sound differs on all five properties — it is an oral vowel, not a stop, made with a low tongue position and with neither labial nor coronal place of articulation — this is a [$+$low, -nasal] vowel. When we look at the properties closely like this, we can see reasons for saying that [m] and [n] are similar while [a] is not similar to [m] nor to [n].\is{complementary distribution!similarity|)}\is{similarity!and complementary distribution|)}
+
+\qa{Consider the three sounds [β], [w], and [s] found in the Mazatec\il{Mazatec!similarity|(}\is{similarity!in Mazatec|(} language from  Soyaltepec Municipio (an Otomanguean\il{Otomanguean family} language spoken in the state of Oaxaca, Mexico; it is described in \citealt{Beal:2012}).
+
+{Which sounds are more similar to each other and which sound is different, and why?} 
+
+Since all three sounds are consonants, you need other properties to distinguish them. It helps to isolate the features of the individual sounds, to find ones where there are differences. You might think about place and manner of articulation, and whether sounds are voiced or not.
+}
+
+\begin{answerbox}{Here's our answer}{}
+We found that [β] and [w] are quite similar, and [s] is fairly different. The three sounds are similar in that all are continuant consonants and none is a stop. When we look at other properties, though,  finer  points of difference come to light. For place, both [β] and [w] have lip constriction making them [labial] sounds; with [s] the tongue position is raised in the front, making it [coronal].  While both [β] and [w] are [$+$voice]; [s] is \mbox{[$-$voice]}.  On the other hand, [s] is a ``hissy'' [$+$strident] sound while both [β] and [w] are quiet sounds. Our evaluation table lays out these points below. 
+ 
+\begin{center}
+\begin{tabular}{l|lccc}
+            &&~ ~ [β] ~ ~   & ~ ~ [w] ~ ~     & ~ ~ [s] ~ ~ \\ \hline
+stop?  & &\multicolumn{3}{c}{[$+$continuant]}\\
+\cline{3-4}
+voicing  &&\multicolumn{2}{|c|}{[$+$voice]}&[$-$voice]\\
+place &&\multicolumn{2}{|c|}{[labial]}&[coronal]\\
+strident?   &&\multicolumn{2}{|c|}{[$-$strident]} &[$+$strident]\\\cline{3-4}
+
+\end{tabular}
+\end{center}
+\end{answerbox}\il{Mazatec!similarity|)}\is{similarity!in Mazatec|)}
+
+\subsection{Complementary contexts} \label{sec:complementary-contexts}
+
+When we talk about the \glspl{context} for some sound, we are talking about where that type of sound can be found in words of the language. This is the \gls{distribution} of Chapter \ref{ch:distribution-only}. There are many different ways to describe the contexts for a single class of sounds in a language. For example, in Chapter \ref{ch:distribution-only}, we saw that consonants in Djeoromitxí are found immediately preceding a vowel — there are no \gls{word-final} consonants and there are no consonant sequences inside words. We can describe this as one context, before a vowel (or \uline{~ ~ ~}V). We could also say that consonants are only found in \gls{onset} position in Djeoromitxí. (See Chapter \ref{ch:syllables} if you need a review of onsets.) We can also describe the distribution of Djeoromitxí consonants using two contexts —  Djeoromitxí consonants are found either at the beginning of a word before a vowel or between two vowels. It is when we start using multiple contexts to describe the distribution of sounds that the concept of complementary contexts becomes relevant.
+
+Complementary contexts for a class of sounds must meet two criteria — no gaps in coverage and no overlap between contexts. Let's look at both.\is{complementary distribution!context|(}\medskip
+
+\noindent\textbf{No gaps.} The contexts taken together must include all possible contexts for that class of sounds. Nothing can be left out. Our contexts for Djeoromitxí — either at the beginning of a word before a vowel or between two vowels — meet this criterion. There are no other locations where consonants are found in Djeoromitxí.
+
+Compare this to Nakoda,\il{Nakoda!complementary distribution|(}\is{complementary distribution!of Nakoda stops|(} where these two contexts are inadequate in describing consonant distribution. Consider again the word \textit{sapsapa} [sapsaba] `black'. We find [s] at the beginning of the word, [s\tcg{apsaba}], and [b] between vowels, [\tcg{sapsa}b{a}], but there are two consonants whose location is not described by these contexts, the two consonants in the sequence [ps], as in [\tcg{sa}ps\tcg{aba}]. Because we do not include these contexts for consonants, we have  a gap, and that gap tells us that we have not yet identified complementary contexts for Nakoda.
+
+\begin{trythisbox}
+\textit{Try this.} See if you can figure out the missing context(s) for Nakoda consonant distribution. 
+\end{trythisbox}
+
+To remedy the gap, we need to add that consonants in Nakoda are found after a consonant and before a vowel, C\uline{~ ~ ~}V, as well as after a vowel and before a consonant, V\uline{~ ~ ~}C. If you are fond of syllables, you may have noticed that we can reduce the four contexts down to two contexts using \gls{syllable} structure: Consonants are found in \gls{onset} position and in \gls{coda} position. Reducing the number of contexts is one advantage of the concept of \textit{syllable}.\medskip
+
+\noindent\textbf{No overlap.} Each context defines a unique location. Consider the Djeoromitxí word [p{aɾo}] `chicken', remembering that Djeoromitxí consonants are found at the beginning of a word before a vowel or between vowels. This is true of [p{aɾo}] `chicken' — the [p] is at the beginning of a word before a vowel in [p\tcg{aɾo}] and the [ɾ] is between vowels in [\tcg{p}{aɾo}]. The consonant [p] is not also between vowels in [p\tcg{aɾo}], and the  [ɾ] is not also at the beginning of the word [\tcg{pa}ɾ\tcg{o}].
+
+What would overlapping contexts look like? Suppose we proposed the two contexts \textit{before a vowel} and \textit{between vowels} for consonants in Djeoromitxí. This pair of contexts is true of consonants in the language. For example, [p] and [ɾ] are both before  vowels in [p\tcg{a}ɾ\tcg{o}] `chicken', and [ɾ] is between vowels. Notice, though, that we have defined the location of [ɾ] \textit{in two ways} — both before a vowel and between vowels. This means there is overlap in the contexts, so the contexts are not complementary. With complementary contexts, there is no overlap.
+\largerpage
+
+\begin{trythisbox}
+    \textit{Try this.} Is there overlap in these four contexts for Nakoda consonants? (i) before a consonant, (ii) after a consonant, (iii) before a vowel, (iv) after a vowel?
+\end{trythisbox}
+
+We hope that you figured out that there is a lot of overlap in the four Nakoda contexts we gave you — in the word \textit{sapsapa} [sapsaba] `black', the initial [s] is only before a vowel, but every other consonant is put into two categories. The [p] is both after a vowel and before a consonant — [\tcg{s}aps\tcg{aba}]. The second [s] is both after a consonant and before a vowel — [\tcg{sa}psa\tcg{ba}]. Finally, the [b] is both after a vowel — [\tcg{saps}ab\tcg{a}] — and before a vowel — [\tcg{sapsa}b{a}].\il{Nakoda!complementary distribution|)}\is{complementary distribution!context|)}\is{complementary distribution!of Nakoda stops|)}
+
+\subsection{Complementary distribution}
+
+\is{complementary distribution|(}We turn now to \textit{\gls[format=textib]{complementary distribution}}. Complementary distribution puts the similar sounds of Section \ref{sec:comp-dist-similarity} into the complementary contexts of Section \ref{sec:complementary-contexts}  so that each sound (or sound class) has its own, unique set of contexts. These sounds do not contrast with each other; there are no minimal pairs, no near minimal pairs, and no context pairs.
+
+For example, in Soyaltepec Mazatec,\il{Mazatec!complementary distribution}\is{complementary distribution!in Mazatec} the  sound [β]  is found at the beginning of words and [w] is found between vowels: [β\tcg{asɛ}] `half', [β\tcg{iʃu}] `they fell', etc. vs. [\tcg{ti}w\tcg{a}] `plate', [\tcg{t͡ʃi}w\tcg{u}] `goat'. There are no words with an initial [w], and no words with [β] between vowels. %112, 116
+Here, a pair of similar sounds,  [β] and [w], is distributed among  complementary contexts (\textit{word-initial} and \textit{between vowels}) so that each sound has its own unique context. These sounds are in complementary distribution with each other.
+
+The focus of this chapter is on learning how to determine whether sounds are in complementary distribution with each other in some language. Before beginning to explore the analytic strategies, we take a moment to consider clues that might lead you to suspect that certain sounds are in complementary distribution with each other. \is{complementary distribution|)}
+
+\section{Strategies for identifying sounds that might be in complementary distribution with each other}\label{sec:cd-find-sounds-to-test}
+
+This section addresses the question \textit{what are the clues we look for, that lead us to suspect complementary distribution?}
+
+The first step is to identify similar sounds in the language, since sounds that are in complementary distribution are typically very similar to each other. How to tell whether sounds are similar is discussed in Section \ref{sec:comp-dist-similarity} in this chapter. Without similar sounds, we don't expect to find complementary distribution.
+
+Similarity alone, however, is not enough to identify likely cases of complementary distribution. Ideally, you will have similarity coupled with another indicator.\is{similarity!and complementary distribution} Several possible other indicators are discussed in the following subsections.
+
+\subsection{Are there minimal pairs?}
+
+\is{complementary distribution!minimal pairs}As shown in Chapter \ref{ch:contrast}, minimal pairs,  near-minimal pairs, and context pairs provide evidence that sounds contrast with each other. If you have a pair of sounds (or sound classes) in your language and can find no evidence of contrast, you are encouraged to investigate whether the sounds are in complementary distribution (and so are non-contrastive).
+
+The absence of contrast for similar sounds, shown by the absence of minimal pairs for those sounds, is the most common clue for checking for complementary distribution. You can remind yourself about contrast by reviewing Chapter \ref{ch:contrast}, if you need a reminder.
+
+\subsection{Clues from the sound inventory}
+\is{complementary distribution!inventories|(}A language's sound \gls{inventory} is the collection of sounds that are used in the language (review Chapter \ref{ch:contrast} Section \ref{sec:inventories-generic} on inventories if needed).  Examining the sound inventory is a rich source of clues that might suggest complementary distribution.
+
+A  clue from inventories comes when you are working to identify the contrastive sounds for the language. If you find similar sounds, but cannot find evidence that those sounds contrast with each other, it is a good idea to check for complementary distribution. For example, in setting up the Djeoromitxí inventory, there would be no words showing a contrast between [p] and [p͡ɸ]. We look at this  pair in Section \ref{sec:Dj-comp-dist-p-pf} of this chapter.
+
+\is{inventory!symmetry}Another inventory clue relies on the expectation that sound inventories have a tendency towards symmetry — for example, we often find voiced and voiceless pairs of consonants, or stop and fricative pairs;  with vowels we might find high and mid pairs, or round and non-round pairs, and so on. When an inventory has a general symmetry except for one pairing with either too few or too many sounds in one part, we may have a clue to complementary distribution. For example, suppose you have a language with a paired series, but there is one sound in the series without a counterpart — a case of too few sounds.  In such cases, the unpaired sound might be in complementary distribution with some other, similar, sound.  In Section \ref{sec:Dj-comp-dist-p-pf}  (this chapter), we explore a too-few-sounds example in Djeoromitxí, a language rich in affricates with voiced/voiceless pairs — except for the voiceless affricate [p͡ɸ].
+
+Alternatively, suppose that you have an unpaired series for the most part, except that one sound (or a few sounds) in the series is paired  — a case of  too many sounds. In such cases, the extra sound(s)  may be a clue to complementary distribution. We examine a too-many-sounds example in Section \ref{sec:comp-dist-not-1-1} (this chapter): Nahuat Pipil stops form a single plain voiceless series — except that  dorsals are pronounced in four different ways.
+
+\qa{Kickapoo\il{Kickapoo!complementary distribution|(}\is{complementary distribution!of Kickapoo fricatives|(} is an Algic Algonquian language,\il{Algonquian family} spoken in the United States in  Oklahoma and Texas, and in Mexico in the state of Coahuila.  Our source is \citet{Bluecloud:2020}.
+
+The Kickapoo consonant inventory is shown here. Is there either a too-many-sounds or too-few-sounds situation among the fricatives, suggesting the possibility of complementary distribution? \medskip
+
+\begin{tabular}{lcc cc cc}
+            &labial&dental&coronal&palatal&dorsal&glottal  \\ \hline
+stop        & [p] & &[t]    &   &[k] \\
+nasal       &[m]    & &[n]&&\\
+fricative   &   &[θ] &[s]   &&&[h]\\
+            &   &[ð] &&&\\
+affricate   &&&&[t͡ʃ]&&\\
+approximant &[w] &&&[j]&&\\
+\end{tabular}
+}
+
+\begin{answerbox}{Here's our answer}{}
+The pair [θ] and [ð] is a reasonable choice to explore for complementary distribution. The Kickapoo fricatives have a [$-$voice] series, [θ], [s], [h]. In addition, there is one voiced fricative, [ð], which has the same phonetic properties as [θ], except [ð] is [$+$voice] while [θ] is [$-$voice].\il{Kickapoo!complementary distribution|)}
+\end{answerbox}\is{complementary distribution!inventories|)}\is{complementary distribution!of Kickapoo fricatives|)}
+
+\subsection{Clues from speaker intuitions}
+
+\is{complementary distribution!speaker intuition}Another general source of clues to possible complementary distribution  is speakers with intuitions about their own language. The  type of intuition that suggests complementary distribution is when a speaker says that a certain sound cannot occur in certain places, but another, similar, sound can occur in exactly those places. When you find this kind of intuition, it is a smart to check for complementary distribution.
+
+\subsection{Clues from orthography} 
+
+\is{complementary distribution!orthography}Another tip that can be gathered from speakers is the choice of symbols used to write a language (for signs, books, texts, etc.). If there are two distinct sounds that are written with the same letter, it may be because the sounds are in complementary distribution.
+
+\subsection{Clues from existing resources}
+
+\is{complementary distribution!existing resources}Writings about a language may also be a guide to complementary distribution. You might read something about your language that claims certain sounds are in complementary distribution. (Testing such claims yourself is one way to determine how reliable the resource is.)
+
+You might also have access to a dictionary for your language, or you may be creating a dictionary for your language. In creating comprehensive word lists, we sometimes find gaps that we simply cannot fill (such as the lack of [ɾ]-initial words in a Djeoromitxí dictionary). Gaps can indicate complementary distribution.
+
+\subsection{Clues from limited distribution}
+
+\is{complementary distribution!limited distribution|(}Another clue to complementary distribution is limited distribution, addressed in Chapter \ref{ch:distribution-only}. When  a sound or sound class is found in one set of contexts but not in another, we say it has limited distribution. When we find a pair of similar sounds each with limited distribution, we want to know whether  the contexts are complementary, making the pair a case of complementary distribution, not two separate cases of limited distribution.
+
+Whenever we see limited distribution it is smart to ask \textit{is there a similar sound or class of sounds that also has limited distribution, in exactly the complementary contexts?} In Chapter \ref{ch:distribution-only} Section \ref{sec:dist-Nakoda-b}, we discovered that voiced stops are found only between vowels. Nakoda also has voiceless stops, sounds that differ from voiced stops only in terms of voicing. And since the voiced stops have limited distribution (only between vowels), we wonder whether  voiceless stops are found only in the complementary contexts — everywhere in words \textit{except} between vowels. We show how to determine whether sounds are in complementary distribution in Section \ref{sec:Nakoda-comp-dist}.\is{complementary distribution!limited distribution|)}
+
+\subsection{Conclusion}
+
+ Once you suspect complementary distribution, only one thing remains — we need the analytic strategies to determine whether sounds are in complementary distribution or not, the topic of the remainder of this chapter. We suspect complementary distribution between voiced and voiceless stops in Nakoda, so we  begin there. 
+
+\begin{mylangbox}{Exploring my language}{}
+This is the first of a connected sequence of explorations — the next ones make use of the results you come up with here.
+
+The first task is to find sounds that you think might be in complementary distribution in your language, trying out some of the suggestions in this section. See if you can find two different sets of sounds that you might test for complementary distribution. For each set of sounds you identify, check whether you are focusing on consonants or on vowels.
+\end{mylangbox}
+
+\section{Complementary distribution in Nakoda}\label{sec:Nakoda-comp-dist}
+
+We dig deeper into the distribution of Nakoda\il{Nakoda!complementary distribution|(}\is{complementary distribution!of Nakoda stops|(} stops in this section, continuing from where we left off at the end of Section \ref{sec:Nakoda-C-distribution} in Chapter \ref{ch:distribution-only}. As before, we begin with a pair of sounds, [b] and [p], before expanding our search to include all pairs of voiced and voiceless stops.
+
+To recap from Chapter \ref{ch:distribution-only}, Section \ref{sec:Nakoda-C-distribution}, the voiced labial stop [b] is found only between vowels; this is illustrated in the distribution table in (\ref{ex:repeat-Nakoda-b-distribution}). (If you need a refresher, look especially at Section \ref{sec:dist-Nakoda-b} in Chapter \ref{ch:distribution-only}.) (We continue to use our conventions. We use italics to show the \gls{orthography} (when we can find one). Pronunciation is shown with \gls{transcription} using \gls{IPA} symbols placed between square brackets. When looking at an example like this, be sure to attend to the way words are pronounced, not the way they are spelled — phonological analysis has to do with pronunciation, not with writing systems.)
+
+\begin{table} \caption{Nakoda [b] distribution (repeated from Table \ref{ex:Nakoda-b-distribution} in Chapter \ref{ch:distribution-only})}\label{ex:repeat-Nakoda-b-distribution}
+
+\begin{tabular}{l l|cl l}
+    &     &  &[b]&\\ \hline
+final&\cclg V \uline{~~~} \# &\cclg&\cclg&\cclg\\ \hline
+initial&\cclg \# \uline{~~~} V &\cclg&\cclg&\cclg\\ %16
+    &\cclg \# \uline{~~~} C&\cclg&\cclg&\cclg\\\hline %34
+medial    &V \uline{~~~} V &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' \\
+&\cclg V \uline{~~~}  C &\cclg&\cclg&\cclg\\
+&\cclg {C \uline{~~~}  V}&\cclg&\cclg&\cclg\\
+&\cclg C  \uline{~~~} C &\cclg&\cclg&\cclg
+
+\end{tabular}
+\end{table}
+
+This is our starting point. It shows us that Nakoda [b] has limited distribution. Words like \textit{sapsapa} [sapsaba] `black' show us that Nakoda has both voiced [b] and voiceless [p], sounds that are identical except for voicing. Similar sounds, one with limited distribution?  We are smart: We ask the question \textit{are [b] and [p] in complementary distribution in Nakoda?}
+
+\subsection{The distribution of [b] and [p] Nakoda}\label{sec:Nakoda-p-b}
+
+We have seen that we can determine whether a sound has limited or regular distribution by using a distribution table to find the contexts where that sound is found. We start with a distribution table that shows the complementary contexts for consonants in great detail — with no gaps and no overlap. We test the distribution of our two consonants, [b] and [p], by having a column for each  in our distribution table. The distribution table to test whether Nakoda [b] and [p] are in complementary distribution is given in Table \ref{ex:Nakoda-bp-distribution1}. The acronym \textsc{rdp} in \textit{sapsába} [{sa}{p}{sába}] `black' (\textsc{rdp}) stands for \textit{\textsc{\gls[format=textib]{reduplication}}}, a morphological pattern which includes repetition of some part of the base word.
+
+\begin{table} \caption{Nakoda [b]/[p] distribution}\label{ex:Nakoda-bp-distribution1}
+
+\begin{tabular}{l |lll |lll}
+         &&  [b]&&&[p]\\ \hline
+V \uline{~~~} \# &\cclg&\cclg&\cclg&\cclg&\cclg&\cclg\\\hline
+\# \uline{~~~} V &\cclg&\cclg&\cclg&\textit{bahá}&[p\tcg{ahá}]&`hill'\\%16
+\# \uline{~~~} C&\cclg&\cclg&\cclg&\textit{pt\k{á}}&[{p}\tcg{t\k{á}}] &`otter'\\\hline%34
+V \uline{~~~} V &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' &\cclg&\cclg&\cclg \\\hline
+V \uline{~~~}  C &\cclg&\cclg&\cclg&\textit{sapsába}&[\tcg{sa}{p}\tcg{sába}]&`black' (\textsc{rdp})\\
+\multirow{2}{*}{C \uline{~~~}  V}&\cclg&\cclg&\cclg&\textit{nąbį́kpa}&[\tcg{nab\k{í}k}{p}\tcg{a}]  &`mittens'\\
+        &\cclg&\cclg&\cclg&\textit{kpamní}&[\tcg{k}p\tcg{ámni}]&`serve'\\\hline%34
+C  \uline{~~~} C &\cclg&\cclg&\cclg&\cclg&\cclg&\cclg\\
+
+\end{tabular}
+\end{table}
+
+We again use gray shading to show empty cells, highlighting the contexts where we found no words with the sound in that question.
+
+\begin{trythisbox}
+    \textit{Try this.} Look closely at Table \ref{ex:Nakoda-bp-distribution1} to determine whether there are any contexts where neither [p] nor [b] is found. 
+\end{trythisbox}
+
+In examining Table \ref{ex:Nakoda-bp-distribution1}, we see that there are two contexts where neither [p] nor [b] is found — the top row  and the bottom row. Every cell in these two rows has gray shading. 
+
+ The top row is shaded gray because  we found no words with a final labial stop, whether [b] or [p]. This makes sense in the larger picture of Nakoda. There is limited distribution of stops in word-final position — the only word-final Nakoda stop is dorsal [k] (\citealt[70—71]{Cumberland:2005}). So there can be neither [b] nor [p] at the end of a word.
+ 
+ The bottom row is shaded gray because we found no words with a labial stop anywhere in a three-consonant sequence.  This too makes sense in the larger picture of Nakoda. CCC sequences are very rare in Nakoda. While it may be possible to have a CCC sequence with a [p] or a [b] in Nakoda, it is not surprising that we haven't found any words of that type (though examining even more words in the language may show that there are a few such words).
+
+We repeat Table \ref{ex:Nakoda-bp-distribution1} in Table \ref{ex:Nakoda-bp-distribution}, omitting the first and last rows because neither [p] nor [b] appears in those contexts.  
+
+\begin{table} \caption{Nakoda [b]/[p] distribution (final)} \label{ex:Nakoda-bp-distribution}
+
+\begin{tabular}{l|l ll | ll ll}
+    &&  [b]&&&[p]\\ \hline
+     \#\uline{~~~}V  &\cclg&\cclg&\cclg&\textit{bahá}&[p\tcg{ahá}]&`hill'\\ %16
+    \#\uline{~~~}C   &\cclg&\cclg&\cclg&\textit{pt\k{á}}&[{p}\tcg{t\k{á}}] &`otter'\\%34
+\hline
+ V\uline{~~~}V    &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' &\cclg&\cclg&\cclg \\\hline
+ V\uline{~~~}C &\cclg&\cclg&\cclg&\textit{sapsába}&[\tcg{sa}{p}\tcg{sába}]&`black' (\textsc{rdp})\\
+C\uline{~~~}V&\cclg&\cclg&\cclg&\textit{nab\k{í}kpa}&[\tcg{nab\k{í}k}{p}\tcg{a}]  &`mittens'\\
+&\cclg&\cclg&\cclg&\textit{kpámni}&[\tcg{k}p\tcg{ámni}]&`serve'%34
+\end{tabular}
+\end{table}
+
+At this point, we have completed the preparation necessary to understand the complementary distribution of [b] and [p] in Nakoda.
+
+\begin{mylangbox}{Exploring my language}{}\label{page-mylang-cd-table}
+    Select one of the pairs of consonants or vowels that you identified as possibly being in complementary distribution in your language, so that you are focusing on two sounds that you think might be in complementary distribution with each other. 
+    
+    In order to determine whether sounds are in complementary distribution, you need a distribution table — for consonants if you are looking at consonants and for vowels if you are looking for vowels. (If you are looking at consonants, find the distribution table you created  when exploring your language in Chapter \ref{ch:distribution-only} (see p. \pageref{mylang:C-dist-1} and p. \pageref{mylang:C-dist-syl}). If you are looking at vowels, you will need to create a distribution table for vowels now.) 
+
+    Once you've constructed  your distribution table, find words that have the sounds you are targeting, and put them in the correct cells in your distribution table. When you have completed this step, you will be in position to test whether your sounds are in complementary distribution.
+\end{mylangbox}
+
+\subsection{Complementary distribution of [b] and [p] in Nakoda} \label{sec:Nakoda-pb-statement}
+
+ We are now going to focus on Table \ref{ex:Nakoda-bp-distribution} to find whether there is a pattern of complementary distribution.
+ \largerpage
+ 
+\begin{trythisbox}
+    \textit{Try this.} Look at Table \ref{ex:Nakoda-bp-distribution}  to see whether there are any contexts where both [b] and [p] are found. (Hint: A row with an example for [b] and an example for [p] shows a context where both [b] and [p] are found.)
+\end{trythisbox}
+
+A filled cell means there is at least one word with the targeted sound in the context shown by the row. A row with words in both columns indicates that the sound can occur in both contexts, so the distribution is not complementary. Whenever you construct a distribution table to check for complementary distribution, the key question is \textit{are there any rows where there are words in both columns?}
+
+Did you find any such rows in the Nakoda [b]/[p] table in Table \ref{ex:Nakoda-bp-distribution}? We hope you did not, because  the answer is \textit{no} — there are no rows with words in both columns. The absence of such rows shows that the contexts divide into two sets — those where we find [b] and those where we find [p].  For each context, we find  one sound but not the other sound — we do not find both sounds in the same context.   This is the essence of complementary distribution. 
+
+Along with inspecting rows, we can also look at the pattern of empty gray cells and filled white cells — do so now with Table \ref{ex:Nakoda-bp-distribution}. See how the pattern of gray and white cells makes a checkerboard? Each row has both white or gray cells, and each column has both white and gray cells. The exact checkerboard pattern showing complementary distribution will vary depending on how the rows are labeled, but you will see a checkerboard if there is complementary distribution. In Tables \ref{ex:Nakoda-bp-distribution-gw} and \ref{ex:Nakoda-bp-distribution-wg} we show two other ways of ordering the row labels that result in different checkerboard patterns, to illustrate that the pattern can differ but the information is the same.  
+
+\begin{table} \caption{Final Nakoda [b]/[p] distribution, rearranged}\label{ex:Nakoda-bp-distribution-gw}
+
+\begin{tabular}{l|l ll | ll ll}
+    &&  [b]&&&[p]\\ \hline
+     \#\uline{~~~}V  &\cclg&\cclg&\cclg&\textit{bahá}&[p\tcg{ahá}]&`hill'\\ %16
+    \#\uline{~~~}C   &\cclg&\cclg&\cclg&\textit{pt\k{á}}&[{p}\tcg{t\k{á}}] &`otter'\\%34
+ V\uline{~~~}C &\cclg&\cclg&\cclg&\textit{sapsába}&[\tcg{sa}{p}\tcg{sába}]&`black' (\textsc{rdp})\\
+C\uline{~~~}V&\cclg&\cclg&\cclg&\textit{nab\k{í}kpa}&[\tcg{nab\k{í}k}{p}\tcg{a}]  &`mittens'\\
+&\cclg&\cclg&\cclg&\textit{kpámni}&[\tcg{k}p\tcg{ámni}]&`serve'\\\hline%34
+ V\uline{~~~}V    &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' &\cclg&\cclg&\cclg \\\hline\end{tabular}
+\end{table}
+
+\begin{table} \caption{Simplified final Nakoda [b]/[p] distribution }\label{ex:Nakoda-bp-distribution-wg}
+
+\begin{tabular}{l|l ll | ll ll}
+    &&  [b]&&&[p]\\ \hline
+     V\uline{~~~}V    &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' &\cclg&\cclg&\cclg \\\hline
+     \#\uline{~~~}V  &\cclg&\cclg&\cclg&\textit{bahá}&[p\tcg{ahá}]&`hill'\\ %16
+    \#\uline{~~~}C   &\cclg&\cclg&\cclg&\textit{pt\k{á}}&[{p}\tcg{t\k{á}}] &`otter'\\%34
+ V\uline{~~~}C &\cclg&\cclg&\cclg&\textit{sapsába}&[\tcg{sa}{p}\tcg{sába}]&`black' (\textsc{rdp})\\
+C\uline{~~~}V&\cclg&\cclg&\cclg&\textit{nab\k{í}kpa}&[\tcg{nab\k{í}k}{p}\tcg{a}]  &`mittens'\\
+&\cclg&\cclg&\cclg&\textit{kpámni}&[\tcg{k}p\tcg{ámni}]&`serve'%34
+\end{tabular}
+\end{table}
+
+Visually, Table \ref{ex:Nakoda-bp-distribution}, Table \ref{ex:Nakoda-bp-distribution-gw}, and Table \ref{ex:Nakoda-bp-distribution-wg} are quite different from each other. The cause not because of a conceptual difference — it is due solely to  the order of the rows in each table, in particular where the row labeled V\uline{~~~}V is located.
+
+Through inspection of Table \ref{ex:Nakoda-bp-distribution} (or Table \ref{ex:Nakoda-bp-distribution-gw} or Table \ref{ex:Nakoda-bp-distribution-wg}), we have established that [b] and [p] are in complementary distribution in Nakoda. However, we have not made the pattern of distribution explicit yet. We need a complementary distribution statement.\is{complementary distribution!statement|(}
+
+ When we examine Table \ref{ex:Nakoda-bp-distribution}, we see that [b] appears in only one row  and so in only one context,  between two vowels. This makes it easy to characterize the distribution of [b] and [p], because once we establish the location of [b] (between vowels), we can say that [p] occurs in all other contexts.
+
+\protectedex{\ea \et{Nakoda [b]/[p] complementary distribution statement}\label{ex:Nakoda-bp-distribution-statement}\is{complementary distribution!statement}
+
+In Nakoda, labial stops [b] and [p] are in complementary distribution; the voiced stop [b] is found between vowels and the voiceless stop [p] is found in all other contexts.\medskip
+
+\textit{In features:} [labial, $-$continuant, $+$voice] / V \uline{~ ~ ~} V, else [$-$voice]
+
+\z}
+
+
+
+This type of statement is sometimes written in shorthand, for example \textit{{[b]} / V\uline{~ ~ ~}V, else [p]}. This shorthand can be interpreted as \textit{Use [b] when a labial stop is found between two vowels, otherwise use [p]}.
+
+
+Making an explicit statement about complementary distribution can be useful for a variety of reasons. It gives something to share with others — in a classroom, grammar, or dictionary for example — to help clarify the rules of pronunciation. \is{complementary distribution statement|)}
+
+It also gives us a statement that might encourage us to look more deeply at the language. For example, the Nakoda [b]/[p] complementary distribution statement refers to (labial) voiced stops and (labial) voiceless stops. This might make you wonder — is complementary distribution restricted to [b]~\sim~[p], or do other stops have the same pattern? We already know that [d] and [ɡ] have the same distribution as [b] (see Chapter \ref{ch:distribution-only}, Section \ref{sec:Nakoda-C-distribution}). Now we know that [b] and [p] are in complementary distribution — we are on high alert for complementary distribution with [t] and [d], and with [k] and [ɡ]. We look at this next. (If you are feeling very confident about what you would look for in Nakoda to test for complementary distribution of the other voiced/voiceless stop pairs, you might want to jump ahead to Section \ref{sec:Dj-comp-dist-p-pf}.)
+
+\qa{Here are three schematic tables. Which one(s) — if any —  show a pattern of complementary distribution. Give one sentence for each to explain why. Because these are schematic, we use \textit{A} and \textit{B} for our two sounds in each case, and we use \textit{C1} and \textit{C2} for the two contexts. Gray cells show that no words were found meeting the sound-context pair while white cells show that a word was found.
+
+\begin{tabular}{lll}
+
+\begin{tabular}{l|l|l}
+ a.     &~ ~A~ ~&~ ~B~ ~\\ \hline
+C1 &\cclg ~& \\ \hline
+C2 &\cclg ~ & \\
+\end{tabular}&
+
+\begin{tabular}{l|l|l}
+ b.     &~ ~A~ ~&~ ~B~ ~\\ \hline
+C1 & ~&\\\hline
+C2 & ~ & \\
+\end{tabular}&
+
+\begin{tabular}{l|l|l}
+ c.     &~ ~A~ ~&~ ~B~ ~\\ \hline
+C1 & ~&\cclg\\\hline
+C2 &\cclg ~ & \\
+\end{tabular}
+\end{tabular}}
+
+\begin{answerbox}{Here's our answer}{}
+Only table (c) shows complementary distribution. Our explanations follow.
+
+In (a), the column for sound A has no words — this shows that the sound A is not found in the language. There are words with B in the language. We conclude that B is in the \gls{inventory}, but A is not.
+
+In (b), every cell is white, telling us that both sounds A and B are found in both contexts. In this case, A and B \gls{contrast}; we should be able to find \glspl{minimal pair}, \glspl{near-minimal pair}, or at least \glspl{context pair}.
+
+In (c), we find sound A in context C1 but not in context C2. Conversely, we find B in context C2 but not in context C1. Visually we see a checkerboard of gray and white cells. This is the pattern that shows us that the sounds A and B are in \gls{complementary distribution}.
+\end{answerbox}
+
+
+\begin{mylangbox}{Exploring my language}{}
+    {Examine the table you created in response to the Language Exploration on p. \pageref{page-mylang-cd-table}. As you look at it, determine whether you have found a pattern of complementary distribution. (If you need help to understand your pattern, refer back to the explanations in the previous Comprehension Check.)
+    
+    If you find complementary distribution, make an explicit statement, modeling your statement after (\ref{ex:Nakoda-bp-distribution-statement}). 
+    
+    If you have not found complementary distribution, state that the two sounds are not in complementary distribution and give the forms that show how you determined that they are likely to be contrastive sounds.}
+\end{mylangbox}
+
+\subsection{What about other stops in Nakoda?}
+
+Most examples of complementary distribution involve very similar sounds. The stops [p] and [b] are labial, as are aspirated [pʰ] and glottalized [p']. Using the strategies presented in this section and more words from Nakoda, you can show that these stops do not participate in the voiced/voiceless pattern of complementary distribution. Nor do the other aspirated and glottalized stops, [tʰ], [kʰ], [t'], and [k']. That still leaves four stops to consider, [t] and [d], [k] and [ɡ].
+
+The sounds [b] and [p] are similar in that both are oral labial stops; they differ only in that [b] is voiced and [p] is voiceless. This observation leads very naturally to the question of other voiced/voiceless stop pairs in Nakoda, [t] and [d], [k] and [ɡ]. Do other voiced and voiceless stops follow the same pattern? 
+
+In this section, we use  distribution tables   to explore whether there is complementary distribution with other, similar, pairs of sounds. We are using the general strategy of starting with one pair — [b] and [p] —  and then moving on to other pairs — [d] and [t], [ɡ] and [k] — rather than trying to tackle all stops in a language at the same time.\is{analysis!small-to-large} You may find the small-to-large strategy useful in your own work or for explaining patterns to others.
+
+What we need to do is find the other voiced/voiceless stop pairs and put them into a distribution table like the one in Table \ref{ex:Nakoda-bp-distribution}, to see whether the other pairs follow the same pattern as [b]$\sim$[p]. To do this, we use two copies of our distribution table for consonants in Nakoda, one to compare the distribution of [d] and [t], and the other to compare  [ɡ] and [k]. 
+
+\begin{trythisbox}
+    \textit{Try this.} If you want to reassure yourself about your understanding, stop here and try constructing one or both of these tables yourself before reading further.
+\end{trythisbox}
+
+Our filled-in  distribution tables follow, showing the distribution of [d] and [t] in Table \ref{ex:Nakoda-d-t-distribution}, and of the [ɡ] and [k]  in (\ref{ex:Nakoda-g-k-distribution}). We include the word-final context for [k] in (\ref{ex:Nakoda-g-k-distribution}) because [k] is the only stop found in that position (\citealt[70—71]{Cumberland:2005}) — and we leave this row out in the other distribution tables. Look at Tables \ref{ex:Nakoda-d-t-distribution} and \ref{ex:Nakoda-g-k-distribution} carefully. Pay special attention to the contents of each row. Do you think that voiced and voiceless stops are in complementary distribution in Nakoda? Why or why not? 
+
+\begin{table} \caption{Nakoda [d]/[t] stop distribution} \label{ex:Nakoda-d-t-distribution}
+
+\begin{tabular}{l|l ll |ll ll ll}
+          &\multicolumn{2}{l}{[d]}&&\multicolumn{2}{l}{[t]}\\\hline
+\#\uline{~~~} V&\cclg&\cclg&\cclg   &\textit{tópa}    &[{t}\tcg{óba}]   &`four'\\%164
+ \# \uline{~~~} C&\cclg&\cclg&\cclg &\textit{tká}&[t\tcg{ká}]&`heavy'\\%389
+\hline
+V\uline{~~~}V&\textit{netám}    &[\tcg{ne}d\tcg{ám}] &&\cclg&\cclg &\cclg\\
+&&`over.here' &&\cclg&\cclg &\cclg\\  \hline%28
+V\uline{~~~}C &\cclg&\cclg&\cclg   &\textit{atkúku}&[\tcg{a}t\tcg{kúgu}]&`her fathers'\\% 144
+C\uline{~~~}V   &\cclg  &\cclg&\cclg&\textit{zápt\k{a}}   &[\tcg{záp}{t}\tcg{\k{a}}]  &`five'\\%364
+&\cclg&\cclg&\cclg  &\textit{pt\k{á}}    &[\tcg{p}t\tcg{\k{á}}]&`otter'\\ %34
+\end{tabular}
+\end{table}
+
+\begin{table} \caption{Nakoda [ɡ]/[k] stop distribution}\label{ex:Nakoda-g-k-distribution}
+
+\begin{tabular}{l|l ll |ll ll ll}
+          &\multicolumn{2}{l}{[ɡ]}&&\multicolumn{2}{l}{[k]}\\\hline
+\uline{~~~}\#&\cclg&\cclg&\cclg&\textit{h\k{í}k}&[\tcg{h\k{í}}k]&`and'\\ \hline %
+\#\uline{~~~} V&\cclg&\cclg&\cclg   &\textit{kíza}&[k\tcg{íza}]&`squeak' (verb)\\%39
+ \# \uline{~~~} C&\cclg&\cclg&\cclg &\textit{kpámní}    &[{k}\tcg{pámni}]&`serve' \\%34
+\hline
+V\uline{~~~}V&\textit{wak\k{ú}}  &[\tcg{wa}{ɡ}\tcg{\k{ú}}]&&\cclg&\cclg&\cclg \\
+&&`I covet it' &&\cclg&\cclg&\cclg \\%73 
+      \hline%28
+V\uline{~~~}C &\cclg&\cclg&\cclg              &\textit{pakcá}   &[\tcg{pa}k\tcg{t͡ʃá}]&`comb'\\%248
+C\uline{~~~}V   &\cclg  &\cclg&\cclg&\textit{yatk\k{á}}&[\tcg{jat}k\tcg{\k{á}}]&`drank'\\% 412
+&\cclg&\cclg&\cclg       &\textit{sk\k{á}}   &[\tcg{s}k\tcg{\k{á}}]&`melt'\\ %34
+\end{tabular}
+\end{table}
+
+We hope that you said that voiced and voiceless stops are in complementary distribution in Nakoda. Looking closely at each row in Tables \ref{ex:Nakoda-d-t-distribution} and \ref{ex:Nakoda-g-k-distribution} shows that there are no rows with a word in each column. Instead, we see a checkerboard of shaded and white cells. 
+
+When we compare Tables \ref{ex:Nakoda-d-t-distribution} and \ref{ex:Nakoda-g-k-distribution} with  Table \ref{ex:Nakoda-bp-distribution}, we see that in all three distribution tables, the voiced stop is found only in the row labeled \textit{V\uline{~ ~ ~}V} — the between-vowels context — while voiceless stops are found in all contexts except the  \textit{V\uline{~ ~ ~}V} context. Voiced stops [ɡ] and [d] are found only between vowels; voiceless stops [k] and [t] are found everywhere else. This is complementary distribution.
+
+What remains is to modify our statement of complementarity in Nakoda that we gave in (\ref{ex:Nakoda-bp-distribution-statement}), to include all stops. This is an easy change to make — rather than referring to labials, we refer to all stops. The following is the text from (\ref{ex:Nakoda-bp-distribution-statement}) with the references to labials struck out and in gray text. \textit{In Nakoda, \tcg{\sout{labial}} stops \tcg{\sout{[b] and [p]}} are in complementary distribution; the voiced stop \tcg{\sout{[b]}} is found between vowels and the voiceless stop \tcg{\sout{[p]}} is found in all other contexts.} We can do the same thing with the shorthand statement from (\ref{ex:Nakoda-bp-distribution-statement}): \textit{[\tcg{\sout{labial, }}-continuant, $+$voice] / V \uline{~ ~ ~} V, else [$-$voice]}. We put these together in our  revised statement  in (\ref{ex:Nakoda_complementary_distribution}).
+
+\protectedex{\ea \et{Nakoda complementary distribution} \label{ex:Nakoda_complementary_distribution} \is{complementary distribution!statement}
+
+In Nakoda, stops  are in complementary distribution;  the voiced stops are found between vowels and the voiceless stops are found in all other contexts.
+
+\textit{In features:} [$-$continuant, $+$voice] / V \uline{~ ~ ~} V, else [$-$voice]
+
+\z}
+
+Notice that using natural classes ([$-$continuant, $+$voice], [$-$voice])  means that we don't have to list the six stops [b], [p], [d], [t], [ɡ], and [k]. The features create coherent groups and help us see how there is a system to the way sounds are used in the language. It is not some random set of sounds that behaves differently between vowels; rather, it is the [$-$continuant] stops, and they are [$+$voice] when between vowels — a single group of sounds with a shared pattern.
+
+Nakoda stops are voiced between vowels. If you look at a lot of languages, you will find that it is not unusual to find intervocalic voiced consonants. Voicing of the consonant  occurs when the vocal folds continue to vibrate while the consonant is being pronounced.  Since the vowels are voiced and vowels flank the consonant, the consonant is surrounded by voicing: It is not unusual to find that voicing continues from vowel to consonant to vowel without interruption. This kind of phonetic effect is known as \gls{assimilation}.\is{assimilation!in Nakoda} (We also saw examples of assimilation in Chapter \ref{ch:distribution-only} Section \ref{sec:Nakoda-C-distribution}.)
+
+\qa{Suppose you have done some other work with Nakoda, and you remember that the language also has affricates, both [t͡ʃ] and [d͡ʒ]. Do words like  \textit{ece}    [{e}d͡ʒ{é}] `only' and  \textit{wikcémni} [{wik}t͡ʃ{émna}] `ten' make you suspect that [t͡ʃ] and [d͡ʒ] follow the same pattern of complementary distribution as we found with the stops? Explain your answer.
+}
+
+\begin{answerbox}{Here's our answer}{}
+We hope that these words do make you curious about whether the Nakoda voicing complementary distribution includes affricates as well as stops. The voiced [d͡ʒ] is between vowels in \textit{ece}    [\tcg{e}d͡ʒ\tcg{é}] `only' — exactly where we saw voiced stops. The voiceless [t͡ʃ] is not between vowels in \textit{wikcémni} [\tcg{wik}t͡ʃ\tcg{émna}] `ten', since there is a [k] next to it. Also, you may remember from Chapter \ref{ch:signals} that affricates are classed as [$-$continuant], and so are very similar to stops (differing by the feature [±delayed release]). 
+
+In fact, further exploration of Nakoda words leads to the conclusion that the complementary distribution pattern extends to affricates as well as stops.
+\end{answerbox} %only:20 %ten:79
+
+ \subsection{Summary}
+
+We started this section with two observations about Nakoda: (i)  voiced stops have limited distribution, and (ii) the language has both voiced and voiceless stops. This raised a question — could voiced and voiceless stops be in complementary distribution?
+
+To answer this question, we constructed distribution tables to compare the distribution of pairs of sounds, first with [b] and [p]. When we found that [b]$\sim$[p] are in complementary distribution, we went on to check [d] and [t], and [ɡ] and [k]. Examining the words of the language laid out in distribution tables showed three things: (i) each row had a word in  only one column, not both columns, showing us that each pair was in complementary distribution,  (ii) the voiced member of each pair is used only between vowels, and (iii) the voiceless member of each pair is used in all other contexts. We concluded by making an explicit statement of the complementary distribution about voicing in the class [$-$continuant] stops in Nakoda.\il{Nakoda!complementary distribution|)}\is{complementary distribution!of Nakoda stops|)}
+
+\largerpage
+Notice that we use the symbol $\sim$\is{linguistic notation!$\sim$|(} to connect two sounds in complementary distribution.  This is another type of shorthand that some linguists use; we like to use $\sim$ because you can tell at a glance which sounds are independent in a language and which are related to each other by complementary distribution: \textit{[b]$\sim$[p]} means that [b] and [p] are in complementary distribution; \textit{[b] and [p]} means simply that [b] and [p] are two sounds.
+
+\newpage
+
+\largerpage
+\begin{signbox}{Minimal pairs in Highland Mayan Sign Language}{\name{Sybil}{Vachaudez} and \name{Samantha}{Prins}}\il{Sign language!minimal pairs|(}
+
+Minimal pairs allow us to identify the meaningful, contrastive units of a language. For spoken languages, these units are sounds. For Sign languages,\il{Sign language} these units are phonological parameters like \gls{handshape}, \gls{orientation}, \gls{movement}, \gls{location}, and \glspl{non-manual marker}. When two signs with different meanings share all but one parameter, those two signs form a \gls{minimal pair}. We can then infer that the distinguishing parameter is contrastive in that language. 
+
+Let’s look at some examples of minimal pairs in Highland Mayan Sign Language\il{Highland Mayan Sign Language|(} (HMSL, used by Maya communities in the Guatemalan highlands).\medskip
+
+\protectedex{
+\et{`Fire' and `rain' in HMSL}\smallskip
+
+\textit{Kaqchikel signer recorded by Samantha Prins and Sybil Vachaudez}
+\begin{center}
+    \begin{tabular}{ccc}
+
+   \includegraphics[height=2.25in]{figures/Sign-FIRE.png}
+    &&\includegraphics[height=2.25in]{figures/Sign-RAIN.png}\\
+    FIRE&&RAIN\\
+\end{tabular}
+\end{center}
+}
+
+Comparing FIRE and RAIN, we can see that the two signs share the same handshape (curved, open palm), movement (the hands alternate up and down), and location (neutral space). Importantly, the two signs vary in orientation (palm-up vs. palm-down). This tells us that these orientations are meaningfully contrastive in HMSL. 
+
+For BICYCLE and MOTORCYCLE, we can see that the signs have the same handshape (O-handshape), location (neutral space), and orientation (downwards), but vary in movement (both hands spinning vs. both hands trembling and moving side-to-side). This tells us that these movements are also meaningfully contrastive in HMSL.
+
+\protectedex{
+\et{`Bicycle' and `motorcycle' in HMSL}\smallskip
+
+\textit{Kaqchikel signer recorded by Samantha Prins and Sybil Vachaudez}
+\begin{center}
+    \begin{tabular}{ccc}
+
+   \includegraphics[height=2.25in]{figures/Sign-BICYCLE.png}
+    &&\includegraphics[height=2.25in]{figures/Sign-MOTORCYCLE.png}\\
+    BICYCLE&&MOTORCYCLE\\
+\end{tabular}
+\end{center}
+}
+
+
+Identifying minimal pairs is a good first step towards understanding the phonemic inventory — the building blocks — of any language, including Sign languages.\il{Sign language} Understanding what these building blocks are (and how to combine them) is an essential part of language teaching, learning, and documentation.
+\il{Highland Mayan Sign Language|)}\il{Sign language!minimal pairs|)}
+\end{signbox}
+
+\section{Complementary distribution in Djeoromitxí}\label{sec:Dj-comp-dist-p-pf}
+
+We return now to Djeoromitxí,\il{Djeoromitxí!complementary distribution and features|(}\is{complementary distribution!in Djeoromitxí|(} a Jabutí\il{Jabutí family} language of the Brazilian state Rondônia, to examine the distribution of one of the several affricates in the language, the \gls{affricate} [p͡ɸ]. We again rely on \citet{DeCastro:2012}.\is{affricate!complementary distribution in Djeoromitxí|(}
+
+We begin this discussion with suspicions about the affricate  [p͡ɸ]: It is an unusual affricate in that it has no voiced counterpart, unlike the other affricates in Djeoromitxí — [p͡s],  [b͡z], [t͡ʃ], [d͡ʒ]. This is an example of having too few sounds. Also, it is the only non-strident affricate — the only affricate with a soft release rather than a hissy \gls{strident} release (as is found with the other Djeoromitxí affricates, [p͡s],  [b͡z], [t͡ʃ], [d͡ʒ]).  We consider [p͡ɸ] in opposition to [p] to test whether the source is correct in saying these two sounds are in complementary distribution. (For review on affricates see  Chapter \ref{ch:signals} Section \ref{sec:affricate}. Chapter \ref{ch:distribution-only}, Section \ref{sec:Dj-C-dist}, presents reasons to view Djeoromitxì affricates as single segments rather than as a sequence of two consonants. If you need a refresher on stridents, see Section \ref{sec:strident} in the same chapter.)
+
+This example raises an important point: Sometimes, we have to look at the phonetic properties of the sounds that make up the context in order to determine whether there is complementary distribution. The C or V classification is too broad. In this example, if we characterize the context simply with Cs and Vs (as we have done up to this point), we do not see a pattern of complementary distribution. However, if we characterize the context in terms of whether the following vowel is round or not, the complementary distribution pattern is revealed — [p͡ɸ] is used before round vowels and [p] is used everywhere else.
+
+\subsection{Construct a distribution table.}
+
+You may remember from Chapter \ref{ch:distribution-only} that consonants in Djeoromitxí can be word-initial and they can be between vowels. We begin with a distribution table with these two contexts, and fill in words as we find them. The result is in Table \ref{ex:cdist-Dj-CV-pf}. 
+
+\begin{table} \caption{Djeoromitxí [p]/[p͡ɸ] distribution table (problematic)} \label{ex:cdist-Dj-CV-pf}
+
+\begin{tabular}{l |lll| lll}
+            &[p]&&&[p͡ɸ]&&\\ \hline
+     \#\uline{~ ~ ~}   &\textit{paro} &[p\tcg{aɾo}] &`chicken'  &\textit{põ}&{[{p͡ɸ\tcg{õ}}]}          &`grandson'\\ \hline
+     V\uline{~ ~ ~}V  &\textit{kupa}&[\tcg{ku}p\tcg{a}]  &`moon'  &\textit{kupü}&[\tcg{ku}p͡ɸ\tcg{ʉ}]       &`woodland'\\
+\end{tabular}
+\end{table}
+
+We see that with both contexts,  there is a word in each column — this shows that both sounds are found in each context.  We also see that for a given sound, there is a word in each row — this shows that each context allows a given sound. We conclude that these contexts do not differentiate between sounds. Either of these situations is sufficient to say that the sounds are not in complementary distribution. Our suspicions may be correct, but we don't have the evidence yet. 
+
+Our findings suggest that the sounds [p] and [p͡ɸ] are contrastive after all. We have two options here — to look for \glspl{minimal pair} and the like to show that these sounds are \gls{contrastive}, or to dig deeper. A quick search of a Djeoromitxí word list would show no evidence of contrast, so we need to look further into  complementary contexts — so far, we have only looked at one way of defining the complementary contexts. It may be too early to conclude that the sounds must be contrastive. 
+
+The problem may be that we have configured the contexts in a way that does not reveal the complementary distribution of this pair of sounds. Our challenge is to discover other ways to configure the contexts to determine whether the two sounds are in complementary distribution. 
+
+At this point, it helps to look  closely at the distribution we have seen for the two sounds. Importantly, both sounds can occur at the beginning of a word — so if there is  a difference in context, it must be  in the sound \textit{following} the consonant. We get evidence to support this observation with the two consonants in the middle of a word. For example, the pair \textit{kupa} [\tcg{ku}{pa}]  `moon'  and \textit{kupü} [\tcg{ku}{p͡ɸʉ}] `woodland' both begin with the sequence [ku], but in one word we find   [p] and  and the other we find [p͡ɸ]. In short, there is nothing to be gained by examining the preceding context because it can be the same for both [p] and [p͡ɸ]. We decide to focus on the following context.
+
+\subsection{Construct another distribution table!}
+
+\is{analysis!features and context|(}Every consonant is followed by a vowel in  Djeoromitxí. (We established this point in Chapter \ref{ch:distribution-only}. See the discussion leading up to (\ref{ex:Djeo-syllable}) in that chapter  if you want to review.) However, we can't create complementary contexts using just V for the following context because that context is the same for all consonants. To differentiate the following context, we need to differentiate the vowels from each other. The  way  to do this is by the phonological features  of vowels. So our next step is to look at the vowels in Djeoromitxí and their features.
+
+The Djeoromitxí vowels and their features are given in (\ref{ex:Dj-V-inventory}). We abbreviate the feature [±back] as [±bk] and the feature [±round] as [±rd] to make the table fit the page.
+
+\begin{miscbox}{High and low, close and open}{}
+    For consistency within this volume, we use the terms high, mid advanced, mid retracted, and low for different degrees of vowel height. De Castro uses different terms — close, close-mid, open-mid, and open. We point this out in case you encounter a resource that uses different terms to describe the features of vowels. \Gls{open} vowels have the tongue far from the roof of the mouth — in our terms, they are [$+$low]. \Gls{close} vowels have the tongue close to the roof of the mouth — in our terms, they are [$+$high]. The \gls{IPA} descriptions tend to use ``close'' and ``open'' terms; we use ``high'' and ``low'' because they are more common in the \gls{Americanist transcription} tradition of language description.
+\end{miscbox}
+
+\protectedex{\ea \et{Djeoromitxí vowels} \label{ex:Dj-V-inventory} %p. 22
+
+\begin{tabular}{lc |cc|  c||c cc cc cc}
+    &\multicolumn{4}{c||}{[$-$nasal]} &\multicolumn{3}{c}{[$+$nasal]}\\
+            &[$-$bk] &\multicolumn{2}{c|}{central}   &[$+$bk]   &[$-$bk]   &[$+$bk]\\
+            &[$-$rd]&[$-$rd]   &[$+$rd]&[$+$rd]&[$-$rd]&[$+$rd] \\ \hline
+{[$+$high]}       &i        &&ʉ        &u    &ĩ\\ 
+mid [$+$ATR] &     &ə        &&o    &ẽ                 &õ \\
+mid [$-$ATR]  &ɛ &&&&&\\
+{[$+$low]}         &   &a&&&&
+\end{tabular}
+
+\z }
+
+Examining (\ref{ex:Dj-V-inventory}) shows that vowels differ by height, nasality, the front-central-back dimension, and by rounding; the wavy line above a vowel, as in [õ] means that the vowel is nasal so air comes through the nose as well as through the vocal tract. The symbol [ʉ] indicates a high, round, central vowels. Any of these dimensions — or even a combination of these — might be used to create complementary classes of vowels. Once we have complementary classes of vowels, we can create complementary contexts to test for complementary distribution. How do we choose among the many possibilities?
+
+Here's where it can really be helpful to have a word list like those in (\ref{ex:Djeoromitxi-pre-non-round-egs}) and  (\ref{ex:Djeoromitxi-pre-round-egs}), to read the words aloud as best you can. Focus on how your mouth feels as you read the words — focus especially on the consonants [p] and  [p͡ɸ] and the vowel that immediately follows. 
+
+\begin{trythisbox}
+    \textit{Try this.} Read aloud the [p] words in (\ref{ex:Djeoromitxi-pre-non-round-egs}) and the words with [p͡ɸ] in (\ref{ex:Djeoromitxi-pre-round-egs}). The labials ([p] and [p͡ɸ]) and the immediately following vowel are in black text to help draw them to your attention. Focus on those sounds. What do you notice?
+\end{trythisbox}
+
+\protectedex{\ea \et{Words with [p] in Djeoromitxí}%, \citet[p. 12]{DeCastro:2012}} 
+\label{ex:Djeoromitxi-pre-non-round-egs}
+
+\begin{tabular}{lllll}
+ a. &word-initial &\textit{paro} &[{pa}\tcg{ɾo}] &`chicken'\\
+    & &\textit{piti} &[{p}i\tcg{ti}]   &\textit{cicada species}\\
+  b. &between vowels  &\textit{bupe}&[\tcg{bu}{pɛ}]  &`that'\\
+    & &\textit{kupa}&[\tcg{ku}{pa}]  &`moon' \\
+\end{tabular}
+\z }
+
+\protectedex{\ea \et{Djeoromitxí words with [p͡ɸ]} %, \citet[p. 12]{DeCastro:2012}} 
+\label{ex:Djeoromitxi-pre-round-egs}
+\begin{tabular}{lllll}
+
+ a. &word-initial  &\textit{põ}&{[{p͡ɸ{õ}}]}          &`grandson'\\
+  & &\textit{pupu}   &{[{p͡ɸ}u\tcg{p͡ɸu}] }     &\textit{frog species}\\
+  b. &between vowels &\textit{kupü}&[\tcg{ku}{p͡ɸʉ}]       &`woodland; forest' \\
+     &&\textit{hipo}&{[\tcg{hi}{p͡ɸ}o]}       &`animal'\\
+\end{tabular}
+\z}
+
+What did you feel? You may have noticed that with [p͡ɸ], you rounded your lips with the following vowel, but this never happened with [p]. This observation would lead you to test whether a pattern can be discovered by using a distribution table using the complementary contexts \uline{~ ~ ~}[round] and \uline{~ ~ ~}[non-round].
+
+Maybe you didn't feel this; maybe you are still unsure enough of how to wrap your tongue around the sounds of some other language so you don't trust your own observations. Don't give up — there is another way to identify contexts to test — it takes more thinking, but is very logical. 
+
+Now that we have figured out that the following sound is critical, we can make a very detailed distribution table, with a column for [p] and a column for [p͡ɸ]. Each row shows the following vowel. We include a row for every vowel in Djeoromitxí (see (\ref{ex:Dj-V-inventory})), even though we haven't found words to fit every case yet.
+
+\begin{table} \caption{Distribution of [p] and [p͡ɸ] in Djeoromitxí}%, \citet[p. 12]{DeCastro:2012}} 
+\label{ex:Djeoromitxi-p-pf-dist}
+
+\begin{tabular}{l|lll|lll}
+     &[p]&&&[p͡ɸ]&&  \\\hline
+\uline{~~~}[a] &\textit{paro} &[{pa}\tcg{ɾo}] &`chicken'
+                    &\cclg&\cclg&\cclg\\ 
+\uline{~~~}[i] &\textit{piti}&[{p}i\tcg{ti}]   &\textit{cicada}                   &\cclg&\cclg&\cclg\\
+                   &&&\textit{species} &\cclg&\cclg&\cclg\\ 
+\uline{~~~}[ɛ] &\textit{bupe}&[\tcg{bu}{pɛ}]  &`that'
+                    &\cclg&\cclg&\cclg\\ \hline
+\uline{~~~}[õ] &\cclg&\cclg&\cclg
+                    &\textit{põ}&{[{p͡ɸ{õ}}]}          &`grandson'\\
+\uline{~~~}[u] &\cclg&\cclg&\cclg
+                    &\textit{pupu}   &{[{p͡ɸ}u\tcg{p͡ɸu}] }     &\textit{frog species}\\
+\uline{~~~}[ʉ] &\cclg&\cclg&\cclg
+                    &\textit{kupü}&[\tcg{ku}{p͡ɸʉ}] &`woodland; \\
+                  &\cclg&\cclg&\cclg &&  &forest' \\
+\uline{~~~}[o] &\cclg&\cclg&\cclg
+                    &\textit{hipo}&{[\tcg{hi}{p͡ɸ}o]} &`animal'\\ \hline
+\uline{~~~}[ə] &\cclg&\cclg&\cclg &\cclg&\cclg&\cclg   \\
+\uline{~~~}[ĩ] &\cclg&\cclg&\cclg &\cclg&\cclg&\cclg   \\
+\uline{~~~}[ẽ] &\cclg&\cclg&\cclg &\cclg&\cclg&\cclg   \\
+\end{tabular}
+\end{table}
+
+If you squint at Table \ref{ex:Djeoromitxi-p-pf-dist} so you don't see the words, but just see the pattern of shaded and white cells, you will see the familiar checkerboard pattern that indicates complementary distribution. You will also see the section at the bottom of the table where we don't have words; we set these aside momentarily but will return to them. Our next step is to look at the groups of vowels that follow each consonant to determine whether there is a pattern.
+
+Let's compare the vowels that follow [p] — [a], [i], and [ɛ] — with the vowels that follow [p͡ɸ] — [ō], [u], [ʉ], and [o]. In making our comparison, we use  the dimensions identified in (\ref{ex:Dj-V-inventory}). Let's go through these one by one — vowel height, backness, rounding, and nasality.
+
+Could vowel height be a decider? No. Both sounds [p] and [p͡ɸ] are found in both height contexts, so vowel height does not decide between the two consonants.  The evidence?  [p] is followed by [$+$high] [i] (\textit{piti} [{p}i\tcg{ti}]   \textit{cicada species}) and [p͡ɸ] is followed by [$+$high] [u] (\textit{pupu}  {[{p͡ɸ}u\tcg{p͡ɸu}] } \textit{frog species}). Additionally, both are followed by mid vowels, [p]  by mid [ɛ] in \textit{bupe} [\tcg{bu}{pɛ}]  `that' and [p͡ɸ]  by mid [o] in \textit{hipo} {[\tcg{hi}{p͡ɸ}o]} `animal'. The vowel height distinction does not align with the [p] and [p͡ɸ] pronunciations.
+
+Could the front/central/back dimension make a difference? No. Both  sounds [p] and [p͡ɸ] are found preceding central vowels. The evidence?  In \textit{kupa} [\tcg{ku}{pa}]  `moon', [p] precedes central [a] while [p͡ɸ] precedes central [ʉ] in \textit{kupü} [\tcg{ku}{p͡ɸʉ}] `woodland; forest'. The front/central/back distinction does not align with the [p] and [p͡ɸ] pronunciations.
+
+Could nasality differentiate? No. The same sound [p͡ɸ] is found before both a nasal vowel and an oral vowel. The evidence?  In the word \textit{põ} {[{p͡ɸ{õ}}]} `grandson', [p͡ɸ] is followed by both a nasal vowel [õ] while in \textit{hipo} {[\tcg{hi}{p͡ɸ}o]}  `animal', [p͡ɸ] is followed by an oral vowel [o]. The oral/nasal dimension does not align with the [p] and [p͡ɸ] pronunciations. 
+
+We are left with [$+$round] vs. [$-$round] — the same property that you may have noticed when reading the words out loud. In Table \ref{ex:Djeoromitxi-p-pf-dist}, the vowels that follow [p] are [a], [i], and [ɛ], all of which are [$-$round]. The vowels that follow [p͡ɸ] are [õ], [u], [ʉ], and [o], all of which are [$+$round]. We have found a dimension, [±round], which aligns with the [p] and [p͡ɸ] pronunciations. \is{analysis!features and context|)}
+
+\begin{trythisbox}
+    \textit{Try this.} Try making a distribution statement for these two Djeoromitxí labials, [p] and [p͡ɸ], before looking at our statement in (\ref{ex:Dj-p-pf-cd-statement}).
+\end{trythisbox}
+
+\is{complementary distribution!statement|(}Our statement of the [p]$\sim$[p͡ɸ] complementary distribution is found in (\ref{ex:Dj-p-pf-cd-statement}).
+
+\protectedex{\ea \et{Djeoromitxí [p]$\sim$[p͡ɸ] complementary distribution (tentative)}\label{ex:Dj-p-pf-cd-statement}
+
+In Djeoromitxí, stop [p] and affricate [p͡ɸ] are in  complementary distribution;  the  stop [p] is found only before [$-$round] vowels  and  the affricate [p͡ɸ] is found only before [$+$round] vowels.
+
+\z}
+ 
+We call our statement ``tentative'' because of the final three rows in Table \ref{ex:Djeoromitxi-p-pf-dist}, where we have yet to find words to fill in the cells. Given our tentative statement in (\ref{ex:Dj-p-pf-cd-statement}), we expect to find [p] before each of these vowels, because each is a [$-$round] vowel. \is{complementary distribution!statement|)}\is{affricate!complementary distribution in Djeoromitxí|)}
+
+\qa{We have concluded that  the consonants [p] and [p͡ɸ] are in complementary distribution in Djeoromitxí words as follows. 
+
+i.	[p͡ɸ] is found before [$+$round] vowels [o], [õ], [u], [ʉ]
+
+ii.	[p] is found before [$-$round] vowels [i], [ɛ], [a], [ə], [ɛ], [ĩ])
+
+Test your understanding by choosing  [p] or [p͡ɸ] in these words.
+
+\begin{tabular}{lp{.25in}lll}
+a. &&[ihõ\uline{~ ~ ~}ĩ] &`warrior'\\ \cline{2-2}
+b. &&[\uline{~ ~ ~}ɛdʒʉ] &`elder' \\\cline{2-2}
+c. &&[\uline{~ ~ ~}əri] &`flea' \\\cline{2-2}
+d. &&[ha\uline{~ ~ ~}õ] &`left' (opposite of right)\\\cline{2-2}
+ \end{tabular} %flea p. 26 warrior p. 30
+}
+
+\begin{answerbox}{Here's our answer}{}
+Here are the labial sounds we chose for each word, along with a short explanation.\medskip
+
+\begin{tabular}{lp{.25in}llll}
+a. &[p]&\textit{is found in}&[ihõ\uline{~ ~ ~}ĩ] &[ihõpĩ] &`warrior'\\
+b. &[p]&\textit{is found in}&[\uline{~ ~ ~}ɛdʒʉ]&[pɛdʒʉ] &`elder' \\
+c. &[p]&\textit{is found in}&[\uline{~ ~ ~}əri]&[pəri] &`flea' \\
+d. &[p͡ɸ]&\textit{is found in}&[ha\uline{~ ~ ~}õ]&[hap͡ɸõ] &`left (opposite to right)'\medskip\\
+ \end{tabular}
+
+\begin{enumerate}[a.]
+    \item The following vowel is [ĩ], a [$-$round] vowel. The sound [p] is used before [$-$round] vowels (rule ii).
+    \item The following vowel is [ɛ] a [$-$round] vowel. The sound [p] is used before [$-$round] vowels (rule ii).
+    \item The following  vowel is [ə] a [$-$round] vowel. The sound [p] is used before [$-$round] vowels (rule ii).
+    \item The following vowel is [õ] a [$+$round] vowel. The sound [p͡ɸ] is used before [$+$round] vowels (rule i).
+\end{enumerate}
+\end{answerbox}
+
+\subsection{Conclusion}
+
+The Djeoromitxí example illustrates that the context for complementary distribution may require an understanding of the distinctive features of the surrounding sounds. We then needed a strategy for identifying what features to examine for complementary distribution.\is{analysis!complementary distribution} One strategy is to simply say  words aloud, paying close attention to the sound and its surrounding sounds. The second strategy is to logically identify specific contexts for each sound and test each one. Sometimes fine-tuning the contexts for our sounds reveals complementary distribution, as it did with Djeoromitxí.\il{Djeoromitxí!complementary distribution and features|)}\is{complementary distribution!in Djeoromitxí|)}
+
+In the remainder of this chapter, we use these strategies to explore some variations on complementary distribution that you might encounter in your language. You may wish to jump ahead to the final discussion in Section \ref{sec:comp-dist-discussion}, and return to these examples later. 
+
+\section{Complementary distribution is not necessarily pairwise: Nahuat Pipil} \label{sec:comp-dist-not-1-1}
+
+We turn now to Nahuat Pipil\il{Nahuat Pipil!complementary distribution|(},\is{complementary distribution!in Nahuat Pipil|(} already discussed in Chapter \ref{ch:variation}, Section \ref{sec:Nahuat-Pipil-u/o}. We again use \citet{Lemus:1996} for information about this Uto-Aztecan\il{Uto-Aztecan family} language,  spoken in some parts of  El Salvador. We do not include an orthography in this section because Lemus did not include one in his dissertation.
+
+\subsection{The four  dorsal obstruents consonants in Nahuat Pipil}
+
+Nahuat Pipil has voiceless stops at three places of articulation, labial [p], coronal [t], dorsal [k]. With the labial [p] and coronal [t] stops, the voiced counterparts [b] and [d] are found only in borrowings from Spanish\il{Spanish!loan words|(} (such as [hwabor] `favor' from Spanish \textit{favor}); there are no other counterparts for [p] and [t]: There are no glottalized stops like [p'] or [t'] and there are no voiced fricatives, no [β] and no [ð].  
+
+With dorsals the story is different: Dorsals show a surprising range of variety — plain voiceless [k], plain voiced [ɡ], glottalized [k\up{ʔ}], and voiced fricative [ɣ], all found in native Nahuat Pipil words. This is an asymmetric system, illustrated in the partial consonant inventory in (\ref{ex:Nahuat-Pipil-C-inventory}), where the parenthesized sounds [b] and [d] are restricted to words borrowed from Spanish.\il{Spanish!loan words|)}
+
+\protectedex{\ea \et{Nahuat Pipil partial consonant inventory} \label{ex:Nahuat-Pipil-C-inventory}
+
+\begin{tabular}{l| c c c }
+    &labial &coronal   &dorsal\\ \hline
+voiceless stop   &[p]    &[t]    &[k]\\
+voiced stop &([b])   &([d])  &[ɡ]\\
+voiced fricative&       &       &[ɣ]\\
+glottalized &  & &[k\up{ʔ}]\\
+\end{tabular}\z}
+
+This asymmetry — with too many dorsal sounds — leads us to ask \textit{are all of the dorsals contrastive, or is there some complementary distribution?} (Remember that asymmetry in the sound inventory is often a clue for complementary distribution. See Section \ref{sec:cd-find-sounds-to-test} for other clues.) %Favor p. 108
+
+To determine whether any or all of these dorsal consonants are in complementary distribution, we need to know the general distribution of consonants in Nahuat Pipil. 
+    
+At the beginning of a word, we find at most one consonant,  \#\uline{~ ~ ~}V, illustrated  in [ɡ\tcg{al}] `house' (C\tcg{VC}) with an initial [ɡ].  At the end of a word we find at most one consonant, V\uline{~ ~ ~}\#, seen in  [\tcg{ʝe}{k\up{ʔ}}] `fine' (\tcg{CV}C), with a final [k\up{ʔ}].  (If you are thinking that  Nahuat Pipil has CV(C) syllables, you are right — but this won't be important in our discussion.)
+
+Between vowels, we find one or two consonants.  One consonant between vowels is found in  [\tcg{ná}ɣ\tcg{at\up{ʔ}}] `meat' (\tcg{CV}C\tcg{VC}), with [ɣ] in  the context  V\uline{~ ~ ~}V. Two consonants are found between vowels in [\tcg{ʍá}{kt}\tcg{u{k\up{ʔ}}}] `dry' (\tcg{CV}CC\tcg{VC}),   with [k] in the context V\uline{~ ~ ~}C, and in [\tcg{iʃ}{k}\tcg{a\up{ʔ}}] `to roast' (\tcg{VC}C\tcg{V}), with  [k] in the context C\uline{~ ~ ~}V. Another example of this last type is [\tcg{t͡súŋ}{ɡ}\tcg{al}] `hair' (CVCCVC), with [ɡ] in the context C\uline{~ ~ ~}V. There are no medial sequences of three or more consonants.%roast 87
+
+Our next step is to make a distribution table for Nahuat Pipil consonants. 
+
+\begin{trythisbox}
+    \textit{Try this.} If you want to test yourself, try constructing a generic distribution table for Nahuat Pipil consonants, using the five contexts we've just identified to label the rows. The column will be headed with C. We give our empty distribution table for Nahuat Pipil consonants in Table \ref{ex:Nahuat-Pipil-empty-grid}, so finish yours before you continue reading.
+\end{trythisbox}
+
+Let's now use the basic distribution table in Table \ref{ex:Nahuat-Pipil-empty-grid} to construct a distribution table for the four dorsal consonants in Nahuat Pipil. 
+
+\begin{table} \caption{Empty generic distribution table for Nahuat Pipil consonants}\label{ex:Nahuat-Pipil-empty-grid}
+
+\begin{tabular}{ c| c   }
+    &~ ~ C ~ ~\\ \hline
+   V\uline{~ ~ ~} \# &\\
+\# \uline{~ ~ ~}V&\\
+ V\uline{~ ~ ~}V&\\
+C\uline{~ ~ ~}V&\\
+V\uline{~ ~ ~}C&\\
+\end{tabular}
+\end{table}
+
+To make our distribution table, we keep the same row labels, but we construct columns for each  of the dorsal consonants, plain voiceless [k], plain voiced [ɡ], glottalized [k\up{ʔ}], and voiced fricative [ɣ], as is done in Table \ref{ex:Nahuat-Pipil-velar-grid-empty}.
+
+\begin{table} \caption{Empty distribution table for Nahuat Pipil dorsal consonants}\label{ex:Nahuat-Pipil-velar-grid-empty}
+
+\begin{tabular}{l | c  ccc }
+     & ~ ~[k] ~ ~& ~ ~[ɡ] ~ ~& ~ ~[k\up{ʔ}] ~ ~& ~ ~[ɣ] ~ ~\\ \hline
+    V\uline{~ ~ ~} \# &\\
+\# \uline{~ ~ ~}V&\\
+ V\uline{~ ~ ~}V&\\
+ C\uline{~ ~ ~}V&\\
+ V\uline{~ ~ ~}C&\\
+\end{tabular}
+\end{table}
+
+You may have noticed that the words used to illustrate the different contexts for consonants (leading up to Table \ref{ex:Nahuat-Pipil-empty-grid}) each have a dorsal consonant in them. We use those words to fill in our distribution table for Nahuat Pipil dorsals, again using gray shading to show where cells are empty because no relevant words could be found. (We are showing only one word in each cell. Searching through \citealt{Lemus:1996} shows many words of each type.)
+
+\begin{table} \caption{Nahuat Pipil dorsal distribution table} \label{ex:Pipil-velar-table}
+
+\begin{tabular}{ll | c | c|c|c }
+     && ~ ~[k] ~ ~& ~ ~[ɡ] ~ ~& ~ ~[k\up{ʔ}] ~ ~& ~ ~[ɣ] ~ ~\\ \hline
+a.&    V\uline{~ ~ ~} \# &\cclg  &\cclg   &[\tcg{ʝe}{k\up{ʔ}}]   &\cclg\\ \hline
+b.&\# \uline{~ ~ ~}V&\cclg &[{ɡ}\tcg{al}]&\cclg   &\cclg\\ \hline
+c.& V\uline{~ ~ ~}V&\cclg&\cclg&\cclg&[\tcg{ná}ɣ\tcg{at\up{ʔ}}]\\ \hline
+d.& V\uline{~ ~ ~}C&[\tcg{ʍá}{k}\tcg{tuk\up{ʔ}}]&\cclg&\cclg&\cclg\\\hline
+e.& C\uline{~ ~ ~}V&[\tcg{iʃ}{k}\tcg{a\up{ʔ}}] &[\tcg{t͡súŋ}{ɡ}\tcg{al}]&\cclg&\cclg \\
+\end{tabular}
+\end{table}
+
+This distribution table is a little more interesting than the tables that we have seen earlier. Let's unpack it to form an understanding of the distribution of dorsals in Nahuat Pipil.
+
+\subsection{Interpreting the Nahuat Pipil distribution table}
+
+There are several interesting properties of the distribution table in Table \ref{ex:Pipil-velar-table}. 
+\begin{itemize}
+\item Overall, there are lots of cells shaded gray. In fact, each row except the last one has only one word in it. Each of these contexts is paired with exactly one dorsal consonant. 
+\item As for rows, most rows have only one word, because we found only one dorsal consonant in the context shown by the row.
+\item The last row has two words in it, in separate columns. (That tells us that two different dorsals are possible following a consonant and before a vowel, C\uline{~~~}V.)
+\item As for columns, two columns have only one word in them, showing that there is only one context for the two sounds ([k\up{ʔ}] and [ɣ]).
+\item On the other hand, two columns have two words in them, showing that the sounds [k] and [ɡ] are each found in two contexts. 
+\end{itemize}
+It looks like we have a combination of complementary and contrastive distribution. Let's understand this, starting with the easy cases, where the distribution is clearly complementary.
+
+The top row, Table \ref{ex:Pipil-velar-table}a, shows dorsals in word-final position. Only the glottalized dorsal [k\up{ʔ}] is found in this position and the column shows that this is the only place the glottalized dorsal is found. This is generally true in Nahuat Pipil; more such words are shown in (\ref{ex:Pipil-k?-g}a). 
+
+The second row, Table \ref{ex:Pipil-velar-table}b, shows that only [ɡ] is possible at the beginning of a word, and this is also generally true. Examples are in (\ref{ex:Pipil-k?-g}b).
+
+\protectedex{\ea \et{Nahuat Pipil [k\up{ʔ}] and  [ɡ]} \label{ex:Pipil-k?-g}%p. 87, 105, 95
+
+\begin{tabular}{ll}
+\begin{tabular}{ll ll ll ll ll}
+ a.  &\multicolumn{2}{l}{[k\up{ʔ}]/\uline{~~~}\#}\\
+ &[\tcg{ti}{k\up{ʔ}}]  &`in' \\%p. 87
+  &[\tcg{súhja}{k\up{ʔ}}]&`burnt smell'\\%p. 87
+\end{tabular}
+&
+\begin{tabular}{ll ll ll ll ll}
+b.     &\multicolumn{2}{l}{[ɡ]/\#\uline{~~~}}\\
+&[{ɡ}\tcg{inéɣi\up{ʔ}}]&`he wants'\\ %87
+   &[{ɡ}\tcg{al}]    &`house'      \\ %87
+\end{tabular}
+\end{tabular}
+\z }
+
+
+
+The third row Table \ref{ex:Pipil-velar-table}c shows that only the voiced dorsal fricative [ɣ] is found between vowels, and the column shows that this is the only location for [ɣ]. More examples are in (\ref{ex:Pipil-gh-k}a).
+
+The fourth row,  Table \ref{ex:Pipil-velar-table}d, shows us that only [k] can appear before another consonant. We see a couple examples in (\ref{ex:Pipil-gh-k}b).
+
+
+\protectedex{\ea \et{Nahuat Pipil [ɣ] and [k]} \label{ex:Pipil-gh-k}%p. 87, 105, 95
+
+\begin{tabular}{ll}
+\begin{tabular}{ll ll ll ll ll}
+a. &\multicolumn{2}{l}{[ɣ]/V\uline{~~~}V}\\
+&[\tcg{pá}{ɣ}\tcg{i\up{ʔ}}] &`to laugh'\\%87
+  &[\tcg{ɡiné}{ɣ}\tcg{i\up{ʔ}}]&`he wants'\\%87
+\end{tabular}
+%\z }
+&
+\begin{tabular}{ll ll ll ll ll}
+b.  &\multicolumn{2}{l}{[k]/V\uline{~~~}C}\\
+&[\tcg{í}{k}\tcg{ʃi\up{ʔ}}]  &`foot'  \\   %87
+  &[\tcg{ni}{k}\tcg{t͡ʃía\up{ʔ}}]&`I wait for it'  \\%87
+\end{tabular}\end{tabular}
+   \z} 
+ 
+Let's turn now to the last row, Table \ref{ex:Pipil-velar-table}e. Here, we find both [ɡ]  and [k] can follow another consonant. This does not look like complementary distribution.  Did we make a mistake? Do  [k] and [ɡ] contrast in this context? Have we missed a nuance of the contexts? With the high degree of complementary distribution among the dorsals in Nahuat Pipil, we are suspicious of the apparently contrastive distribution of [k] and [ɡ]. This observation may get you thinking that we ought to check the types of consonants that precede [ɡ]  and [k]. 
+
+This might be a good time to try reading the words aloud, so see whether there is something about the consonant sequences that feels different in your mouth. 
+
+\begin{trythisbox}
+    \textit{Try this.} Try saying the words aloud again — notice that  [ŋɡ] feels very different in the mouth than [ʃk].  
+\end{trythisbox}
+
+\begin{miscbox}{An analytic question}{}
+    Have you figured out why we won't be looking at the  sound following the velar to determine whether the context affects whether we hear [ɡ] or [k]? Think about it for a minute before reading our explanation, then read on to see whether you figured it out.
+    
+    It's because we know that both [ɡ] or [k] are found before the vowel [a], from Table \ref{ex:Pipil-gh-k}. This shows that the following context can be the same.  The only thing left to look at is the preceding consonant.
+\end{miscbox}
+
+It may be that phonological features of the preceding sound are relevant. We look at a few more words, those with [k] in (\ref{ex:Pipil-g-k}a) and those with [ɡ] in (\ref{ex:Pipil-g-k}b). The entire CC sequence is shown in black text, to draw attention to it.
+
+ \protectedex{\ea \et{Nahuat Pipil [k] and [ɡ] after another consonant} \label{ex:Pipil-g-k}%p. 87, 105, 95
+
+\begin{tabular}{ll}
+ \begin{tabular}{ll ll ll ll ll}
+ a.    &\multicolumn{2}{l}{[k]/C\uline{~~~}V}\\
+   &[\tcg{i}ʃ{k}\tcg{a\up{ʔ}}]&`to roast'   \\%87
+  &[\tcg{me}t͡s{k}\tcg{úju\up{ʔ}}]&`leg'     \\%87
+\end{tabular}
+&
+ \begin{tabular}{ll ll ll ll ll}
+ b.    &\multicolumn{2}{l}{[ɡ]/C\uline{~~~}V}\\
+    &[\tcg{t͡sú}ŋ{ɡ}\tcg{al}] &`hair' \\ %87
+    &[\tcg{t͡si}ŋ{ɡ}\tcg{íʃti\up{ʔ}}]&`to get near'  \\ %87
+ \end{tabular}
+
+\end{tabular}
+ \z }
+
+ When we examine these words, where the second consonant in a CC sequence is a dorsal,  we see that [$-$voice] [k] follows a [$-$voice, $-$nasal], consonant [ʃ] and [t͡s] in these examples. In contrast,  [$+$voice] [ɡ] follows a [$+$voice, $+$nasal] consonant, [{ŋ}]. A complementary distribution table for the post-consonantal dorsals  shows that these are complementary contexts.
+
+\begin{trythisbox}
+    \textit{Try this.} Try making the detailed distribution table for Nahuat Pipil [k] and [ɡ]. What will you use for the contexts? (If you need a hint, look at (\ref{ex:Pipil-g-k}) again and re-read the two preceding paragraphs.)
+\end{trythisbox}
+
+In Table \ref{ex:NahuatPipil-Ck-Ng}, we show how we modified the post-consonantal row of our distribution table to show the two types of consonants that precede the dorsal — [$+$voice, $+$nasal] and [$-$voice, $-$nasal]. Filling in the distribution table cells shows the familiar complementary distribution checkerboard.
+
+\begin{table} \caption{Post-consonantal dorsals in Nahuat Pipil}\label{ex:NahuatPipil-Ck-Ng}
+
+\begin{tabular}{l|ll|ll}
+     &[k]&&[ɡ]  \\\hline
+ {[voiceless oral]} \uline{~~~}       &[\tcg{i}ʃ{k}\tcg{a\up{ʔ}}]&`to roast' &\cclg&\cclg  \\%87
+  &[\tcg{me}t͡s{k}\tcg{úju\up{ʔ}}]&`leg'   &\cclg&\cclg  \\\hline%87\\
+ {[voiced nasal]} \uline{~~~}  &\cclg&\cclg  &[\tcg{t͡si}{ŋɡ}\tcg{íʃti\up{ʔ}}] &`to get near' \\
+ &\cclg&\cclg&[\tcg{t͡sú}ŋ{ɡ}\tcg{al}] &`hair' 
+\end{tabular}
+\end{table}
+
+Let's make a statement of the complementary distribution of dorsals in Nahuat Pipil. It is fairly complex. Try yours before reading on; ours is given in (\ref{ex:Pipil-statement}).\footnote{We propose here that [ɡ] follows voiced consonants. We could also say that it follows nasals. By saying it follows voiced consonants, we imply that this is a case of voice assimilation, since [ɡ] is a voiced consonant.}
+
+\protectedex{\ea \et{Complementary distribution of dorsals in Nahuat Pipil}\label{ex:Pipil-statement}
+
+\begin{enumerate}[a.]\is{complementary distribution!statement}
+\item Between vowels, we find [ɣ].
+\item At the start of a word, we find [ɡ].
+\item At the end of a word, we find [k\up{ʔ}].
+\item After voiced consonants, we find [ɡ].
+\item Everywhere else, we find [k]. (This amounts to before another consonant and after a voiceless consonant.)
+\end{enumerate}
+
+\z}
+
+\qa{Look at the vowels in these Nahuat Pipil words. 
+
+\begin{tabular}{llll}
+    &[{pá}{ɣ}{i\up{ʔ}}] &`to laugh'\\%87
+&[{ɡ}{inéɣi\up{ʔ}}]&`he wants'\\ %87
+&[{met͡s}{k}{úju\up{ʔ}}]&`leg'     \\%87
+&[{ni}{k}{t͡ʃía\up{ʔ}}]&`I wait for it'  \\%87
+ &[{ɡ}{al}]    &`house'      \\ %87
+ &[{súhja}{k\up{ʔ}}]&`burnt smell'\\%p. 87
+\end{tabular}
+
+Do you think glottalized  vowels could be in complementary distribution with plain  vowels in Nahuat Pipil? Why or why not?
+ }
+
+ \begin{answerbox}{Here's our answer}{}
+ We notice that in these Nahuat Pipil words, every word-final vowel is glottalized and only plain vowels are found in the middle of words.  This definitely suggests complementary distribution. If you are puzzled about this, make a distribution table and check it out.
+ \end{answerbox}
+
+The Nahuat Pipil\il{Nahuat Pipil!complementary distribution|)}\is{complementary distribution!in Nahuat Pipil|)} example shows a new side to complementary distribution — four distinct sounds in complementary distribution with each other.\is{complementary distribution!multiple complementarity} We see that complementarity is not necessarily pairwise. This example also emphasizes that sometimes we need to extend the basic contexts (which involve consonants, vowels, and word edges) with more detailed contexts involving specific phonological features of adjacent sounds.
+
+\is{analysis!complementary distribution}Despite the different types of complementarity, our analytic strategies remain the same, systematically examining the distribution of sounds in the language to be sure that all contexts are considered, testing those contexts logically using distribution tables, and refining the distribution tables when necessary to determine the full range of complementarity — or of contrast.
+
+\begin{mylangbox}{Exploring my language}{}Continue to use the results from your previous exploration into your language. 
+
+Examine your filled-in distribution table. Do you have complementary distribution, contrastive distribution, or some of each?  If the distribution is not obviously complementary, are there other contexts to try to make sure you aren't missing something?
+
+Make a note of what you find, so it is ready for the last of this series of questions.
+\end{mylangbox}
+
+\section{Languages are not perfect: Partial complementarity} \label{sec:comp-dist_partial}
+
+A further type of complementarity is where sounds or sound classes are almost in complementary distribution, but there are a few words where one of the sounds appears in the context where the other is expected: There is only partial complementarity.\is{partial complementarity} The analytic methodology used in this section is familiar, but the results are a little ambiguous because the complementary distribution, though general, is not absolute. It would be nice if languages were neat and tidy all the time, but they are not. We do our best to recognize and respect this.
+
+
+\subsection{[t͡ʃ] and [k] are almost complementary in Tapiete}
+
+Tapiete\il{Tapiete!partial complementarity|(}\is{affricate!partial complementary distribution with a stop|(}\is{partial complementarity!in Tapiete|(} is a Tupian\il{Tupian family} language spoken in parts of Argentina, Bolivia, and Paraguay; \citet{Gonzalez:2005} worked with a community in Northern Argentina.\footnote{We thank Hebe González for communicating with us about Tapiete.}  Part of González' work was to create a lexicon, a word list with definitions in English\il{English} and Spanish\il{Spanish} of Tapiete words. In this lexicon, there are words that begin with [t͡ʃ] and others that begin with [k], the two [dorsal] consonants — [$+$back] [k] is further back than [$-$back] [t͡ʃ].
+
+Interestingly, in the [t͡ʃ] category, almost every word listed begins with one of only two sequences,  [t͡ʃe] or [t͡ʃi]. Conversely, in the [k] category, there are a lot of words, but very very few of the words begin with [ki] or [ke]. This is suggestive. It may have inspired González to check the distribution of the two consonants for general complementary distribution.
+
+González found that in Tapiete the [$-$back] [t͡ʃ] has a reduced distribution, appearing primarily before the  vowels [i] and [e] — the [$-$back] vowels. Conversely, except for a few words,  [k] is found everywhere \textit{except} before [i] and [e] — in other words, the [$+$back] [k] is found before [$+$back] vowels. The consonant [t͡ʃ] is more front in the mouth and appears before front vowels; [k] is more back and appears before back vowels. This looks like assimilation\is{assimilation!consonant-vowel} between the consonant and the following vowel.
+
+\citet[58—59]{Gonzalez:2005} discusses the complementary distribution of [k] and [t͡ʃ], and states that ``...the palatal voiceless affricate [t͡ʃ]... is never found before the non-front vowels [ɨ], [o] and [u].'' However, ``never'' is too strong — González points out one minimal pair with [k] and [t͡ʃ], showing that the two sounds make a meaningful contrast: \textit{yocha} [ʒot͡ʃa]  `to stop' and \textit{yoka} [ʒoka]  `to break'.  
+
+When we check González' lexicon for words with [t͡ʃ] and with [k], we find that both consonants are found before any of the vowels, although the numbers of words in each cell is quite different. In Table \ref{ex:Tapiete_k_tS}, gray shading is used to indicate that there are very few words for the cell.
+
+We have split this distribution table so it fits better on the page, putting words with [t͡ʃ] first, then words with [k]. Note that the top two rows in the [t͡ʃ] section have lots of words, and the last four rows of the [k] section have lots of words — these are complementary contexts. (The word [t͡ʃɨnɨ́nɨ] `quiet' is an alternative pronunciation for [[t͡ʃiníni]. In the source,  \textit{api{t͡ʃ}uri} \textit{man's name} in not given in IPA; the description implies that this is an appropriate phonetic rendering of the name.)
+
+González notes that many of the words that do not follow the general [t͡ʃ]$\sim$[k] pattern are borrowed from Spanish,\il{Spanish!loan words} such as {\textit{chokolate} [{t͡ʃ}o\tcg{koláte}] `chocolate' and \textit{kancha} [\tcg{kán}{t͡ʃ}{a}] `playground'} (with [t͡ʃ] before a non-front vowel, [o] and [a]);  {\textit{shikireta} [\tcg{ʃi}{k}i\tcg{ɾeta}] `bicycle' and \textit{kasike} [\tcg{kasi}{k}{e}] `cacique'} (with [k] before the front vowels [i] and [e]). However, these contradictory sequences are  not limited to borrowed words: \textit{kina}  [{k}í\tcg{na}] \textit{kind of plant} and \textit{Kiñi}  [{k}i\tcg{ɲi}] \textit{female name} have [k] before front [i], and \textit{ichomí} {[\tcg{i}{t͡ʃ}o\tcg{mí}]}  \textit{kind of fish} and \textit{yochapɨwa} {[\tcg{d͡ʒo}{t͡ʃ}a\tcg{pɨa}]} `mosquito' have [t͡ʃ] before  non-front vowels, [o] and [a] — these are not Spanish borrowings.%kind of fish p. 321 mosquito p. 375 kind of plant 327 female name p. 327.
+ (González also suggests that [k] is used before front vowels if there is a preceding back vowel, as in  \textit{sapuke} [sapuke] `to shout', with back [u] preceding the [ke] sequence. The González lexicon has  12 words with [k] or [t͡ʃ] between a back vowel and a front vowel, six with [k] (like  [sapuke]) and six with [t͡ʃ] (for example \textit{oche} [ot͡ʃe] `s/he sleeps'), so this doesn't seem to be a general pattern.) 
+
+\begin{table} \caption{[k] and [t͡ʃ] in Tapiete} \label{ex:Tapiete_k_tS}
+
+\begin{tabular}{ll ll l}
+  &  &[t͡ʃ]&&\\
+\multirow{2}{*}{front vowels}&\uline{~ ~ ~}[i] &\textit{chinchi}&[{t͡ʃ}\tcg{in}{t͡ʃ}\tcg{i}]    &`(s)he cuts'\\
+&\uline{~ ~ ~}[e] &\textit{chense}&[{t͡ʃ}\tcg{ense}]    &`(s)he closes'  \\ \hline%58\
+\multirow{4}{*}{non-front vowels}&\uline{~ ~ ~}[ɨ] &\cclg\textit{chinini}&\cclg [{t͡ʃ}\tcg{ɨnɨ́nɨ}]&\cclg `quiet'\\ %356
+&\uline{~ ~ ~}[a] &\cclg\textit{Chakara}&\cclg [{t͡ʃ}\tcg{akáɾa}]&\cclg \textit{man's name} \\%312
+&\uline{~ ~ ~}[u] &\cclg\textit{Apichuri}&\cclg [\tcg{api}{t͡ʃ}\tcg{uri}]&\cclg \textit{man's name}\\%310
+&\uline{~ ~ ~}[o] &\cclg \textit{chokolate}&\cclg [{t͡ʃ}\tcg{okoláte}]&\cclg `chocolate' (Sp.)\\~\\%313
+
+&&[k]&\\
+\multirow{2}{*}{front vowels}&\uline{~ ~ ~}[i] &\cclg\textit{kina}  &\cclg[{k}\tcg{ína}]&\cclg  \textit{kind of plant}\\%327
+\multirow{4}{*}{non-front vowels}&\uline{~ ~ ~}[e] &\cclg\textit{sapuke}&\cclg  [\tcg{sapu}{k}\tcg{e}]&\cclg `to shout'\\\hline%59
+&\uline{~ ~ ~}[ɨ] &\textit{kɨ}&[{k}\tcg{ɨx}]  &`louse'\\ %55
+&\uline{~ ~ ~}[a] &\textit{kawi}&[{k}\tcg{awi}] &`well'\\%58
+&\uline{~ ~ ~}[u] &\textit{kutu}&[{k}\tcg{utu}] &`(s)he stabs'\\%52
+&\uline{~ ~ ~}[o] &\textit{hekowe}&[\tcg{he}{k}\tcg{oβe}]   &`his/her life'%58
+\end{tabular}
+\end{table}
+
+We see that [k] and [t͡ʃ] are not completely complementary, but they are not completely contrastive either. We say that there is \textit{partial complementary distribution} of [k] and [t͡ʃ] in Tapiete.
+ 
+The Tapiete example highlights another very important point. When you read a description of a language, it is important to  pay attention not just to  the summaries (like González' statement that [t͡ʃ] and [k] are in complementary distribution), but also to read the descriptions and to attend to what the language itself is telling you.\is{affricate!partial complementary distribution with a stop|)}
+
+And now you're ready for the next Comprehension Check, to create  a statement about the distribution  [k] and [t͡ʃ] in Tapiete.
+
+\qa{Try making the statement of the partial complementary distribution for Tapiete [t͡ʃ] and [k].
+ }
+
+ \begin{answerbox}{Here's our answer}{}
+ In Tapiete, [t͡ʃ] and [k] are in partial complementary distribution, with [t͡ʃ] typically appearing before front vowels and [k] typically appearing before back vowels. There are a few exceptions, both in original words and in borrowed words.\il{Tapiete!partial complementarity|)}\is{partial complementarity!in Tapiete|)}
+\end{answerbox}
+
+\subsection{Near complementarity in Filomeno Mata Totonac}
+
+Our last  example illustrates just-about-completely-complementary sounds, from a Totonacan\il{Totonacan family}  language Filomeno Mata Totonac,\il{Filomeno Mata Totonac!complementary distribution|(}\is{complementary distribution!in Filomeno Mata Totonac|(}  spoken in the state of Veracruz in Eastern Mexico. There is a general pattern in the language with a small number of exceptions according to \citet{McFarland:2009}.\footnote{We thank \name{Teresa}{McFarland} for checking our discussion of Filomena Mata Totonac.} The pattern is found with high vowels [i], [u] and mid vowels [e], [o]. We do not go through the full analysis of  Filomeno Mata Totonac vowel distribution, but instead jump to McFarland's conclusion: In general, there is always a uvular consonant on one side or the other of a mid vowel. For example, [e] precedes the uvular [g] in [ʧeqɬ] `puddle', and [o] follows the uvular [q] in [sqon] `it glows'.%p. 17, 12
+
+Finding non-high vowels next to uvular consonants is fairly common in the world's languages. It is a type of assimilation\is{assimilation!consonant-vowel} of phonetic properties. Uvular consonants are further back in the mouth than dorsals, with the back of the tongue pulled to the uvula. Because the tongue is rather like a water balloon — expansion in one part is coupled with compression in another part — pulling the tongue far back in the mouth makes it hard to also raise the tongue. A consequence is that it is very common to find non-high vowels next to uvular sounds.
+
+In Filomeno Mata Totonac, if there is no uvular consonant in sight, there are no mid vowels either  —  with very few exceptions. In the word [toxóx] `backpack',   mid [o] is found next to dorsal [x], not next to some uvular. McFarland points out that high vowels are typically found next to [x], as we see in words such as [spuxúx] `straight' and [yux] `it falls from a height'.  In the word [ɬeːn] (the common greeting), mid [e], not the expected high vowel [i], is found next to two coronals, lateral fricative [ɬ] and nasal [n].  The typical pattern is found in [taqaɬín] `domestic animal', where the vowel [i]  follows [ɬ] and precedes [n], exactly the location of [eː]  in [ɬeːn].\footnote{We thank \name{Teresa}{McFarland} for bringing the second example, [ɬeːn], to our attention. She suspects there are ``a handful more of such words''.} 
+
+We state the complementarity of non-low vowels, noting the exceptions.
+
+\protectedex{\ea \et{Filomeno Mata Totonac complementary distribution of non-low vowels}
+
+In Filomeno Mata Totonac, mid vowels are found next to uvular consonants and high vowels are found when there is no adjacent uvular consonant. (\textit{Exceptions}: [toxóx] `backpack', [ɬeːn] (common greeting), ...)
+\z}
+
+\qa{Try making the distribution table for Filomeno Mata Totonac mid and high vowels.}
+
+\begin{answerbox}{Here's our answer}{}
+
+\begin{tabular}{l|l|l||l}
+                &uvular \uline{~~~} &\uline{~~~} uvular&other consonants\\ \hline
+  high vowels   &\cclg &\cclg  &[spuxúx]\\ \hline
+  mid vowels   &[sqon] &[ʧeqɬ] &\cclg %[ʧeqɬ] `puddle', and [o] follows the uvular [q] in [sqon]
+\end{tabular}
+\end{answerbox}\il{Filomeno Mata Totonac!complementary distribution|)}\is{complementary distribution!in Filomeno Mata Totonac|)}
+
+\subsection{Summary}
+
+\largerpage
+Near-complementarity is not rare. There is a continuum between contrastive distribution and complementary distribution, rather than just the two extremes. Contrastive distribution is illustrated in Chapter \ref{ch:contrast}; complementary distribution is the focus of this chapter. The Tapiete and Filomeno Mata Totonac examples show partial complementarity, illustrating points along the continuum between fully contrastive and fully complementary. 
+
+\qa{
+Chuxnabán Mixe\il{Chuxnabán Mixe!complementary distribution|(}\is{complementary distribution!in Chuxnabán Mixe|(} is a Mixe-Zoquean\il{Mixe-Zoquean family} language with labial, coronal, and dorsal nasals. Some of these are voiced and some are voiceless. (Recall that a little circle beneath an IPA symbol indicates voicelessness, so [m̥] is a voiceless labial nasal.) Below we show words with labial nasals, [m] and [m̥]. All items are from \citet{Jany:2011}.\\%p. 45
+
+\protectedex{
+\et{Chuxnabán Mixe nasals}
+
+\begin{tabular}{ll ll ll ll}
+     &\textit{voiced}&               &\textit{voiceless}    \\
+     &[{m}\tcg{its}]    &`cat'      &[\tcg{poʂ}{m̥}]&`spider'\\
+     &[\tcg{paʔa}{m}]   &`illness'  &[\tcg{po\up{ʔ}t}{m̥}p]&`summer'\\
+     &[{m}\tcg{aˈ}{m}\tcg{okʂ}] &`fifteen' &[\tcg{at͡ʃ}{m̥}p̚] &`custard apple'\medskip\\
+\end{tabular}}
+
+ 
+\textit{Are the voiced and voiceless [m] and [m̥] in complementary distribution?}
+
+In answering this question, make a consonant distribution table given the location of consonants in these words. Fill in the cells and look for patterns.
+
+Tip: Many people are unsure about how to say a voiceless nasal\is{voiceless nasal} (it's like whispering the sound), which makes saying these Chuxnabán Mixe words aloud difficult. It's a good idea to try it anyway — when a sound is hard to say, the effort helps draw our attention to these sounds.
+}
+
+\largerpage
+\begin{answerbox}{Here's our answer}{}
+
+In Chuxnabán Mixe, the difficulty in saying voiceless nasals helps us identify two things about the voiceless [m̥]: (i) it only occurs towards the very end of a word and (ii) it always follows a voiceless consonant — either at the end of the word or before another voiceless consonant. When next to a vowel, we find only voiced [m], which is very easy to say. 
+
+Here's a distribution table that demonstrates the complementary distribution of [m] and [m̥]  in Chuxnabán Mixe — note the gaps. (We abbreviate [±voice] as [±vce]  in the distribution table.)\smallskip
+
+\begin{tabular}{l|ll |lll}
+     &\uline{~~~}V &V\uline{~ ~ ~} &[$-$vce]\uline{~~~}\# ~ ~&[$-$vce]\uline{~~~}[$-$vce] \\\hline
+  {[$+$vce]} &[{m}\tcg{its}] &[\tcg{paʔa}{m}]&\cclg   &\cclg \\
+    &[{m}\tcg{aˈ}{m}\tcg{okʂ}]  &[\tcg{maˈ}{m}\tcg{okʂ}]  &\cclg   &\cclg    \\\hline 
+{[$-$vce]}    &\cclg &\cclg   &[\tcg{poʂ}{m̥}]&[\tcg{at͡ʃ}{m̥}\tcg{p̚}] \\
+&\cclg &\cclg &  &[\tcg{po\up{ʔ}t}{m̥}\tcg{p}]
+\end{tabular}\smallskip
+
+The gaps show the complementarity of voiced [m] and voiceless [{m̥}]. Voiced [m] is found adjacent to a vowel; voiceless [{m̥}] is found  at the end of a word after a voiceless consonant or it is found between voiceless consonants. If you were to find words with the other nasals, [n], [n̥], [ŋ], [ŋ̥], you would find that all voiced and voiceless nasals follow this pattern.  We can make a concluding statement: In Chuxnabán Mixe, nasal consonants are voiced when next to vowels and voiceless when there is no adjacent vowel.
+
+This example  gives more practice with different environments for sounds that are in complementary distribution. It also  presents an example of voiced/voiceless  sounds that are not oral stops. You may recall from Chapter \ref{ch:signals} that nasals are of the class of sounds called \glspl{sonorant}, a class which also includes vowels, glides, and liquids. Sonorants are usually voiced; when voiceless sonorants are identified, look for complementary distribution.\il{Chuxnabán Mixe!complementary distribution|)}\is{sonorant!voiceless}\is{complementary distribution!in Chuxnabán Mixe|)}
+\end{answerbox}
+
+\largerpage
+\qa{If you want a little more practice analyzing complementary distribution, try this exercise. \label{qa:ZC-comp-dist}
+
+The words in the distribution table below are from Zenzontepec Chatino,\il{Zenzontepec Chatino!complementary distribution|(}\is{complementary distribution!in Zenzontepec Chatino|(} an Otomanguean language\il{Otomanguean family} that we explored in Chapter \ref{ch:ingredients}. This distribution table shows the distribution of the plain and palatal coronal oral stops [t] and [tʲ], nasal stops [n] and [nʲ], and laterals  [l] and [lʲ].
+
+Decide whether the distribution table shows that these sound pairs are in full complementary distribution, partial complementary distribution, or that they occur freely.\\
+
+\small
+\begin{tabular}{c|l l|l l|l l}
+                &initial&&\multicolumn{2}{|l|}{after [i]}&\multicolumn{2}{l}{after other vowels}\\ \hline
+   {[t]}    &[{t}\tcg{unũ}] &`large'&\cclg&\cclg&[\tcg{ká}{t}\tcg{ī}]&`seven'\\%path 54%large 54 %seven 48
+   {[n]}    &[{n}\tcg{ĩĩ̄}]   &`now'&\cclg&\cclg&[\tcg{tu}{n}\tcg{ũ}] &`large'\\%large 54%now 54
+   {[l]}    &[{l}\tcg{eta}]&`path'&\cclg&\cclg&[\tcg{tē}{l}\tcg{ó}] &`skirt'\\\hline%path 54 %blood 54
+   {[tʲ]}  &[{tʲ}\tcg{ẽẽʔ}] &`root of'& [\tcg{ki}{tʲ}\tcg{ē}] &`pine'    &[\tcg{ŋɡa}{tʲ}\tcg{élē}]&`yanked' \\%pine 86yanked 53 root of 59
+   {[nʲ]} &[{nʲ}\tcg{ãʃẽʔ}]&`angry'&[\tcg{t͡ʃi}{nʲ}\tcg{ĩ}] &`smoke'&[\tcg{pu}{nʲ}\tcg{ȭ}]&`handful'\\ %smoke 55 handful 43
+    {[lʲ]} &[{lʲ}\tcg{oɁō}]&`chicken'&[\tcg{li}{lʲ}\tcg{a}]&`straight'&[\tcg{nde}{lʲ}\tcg{ā}]&`is \\&&&&&&watering'% straight 86 watering 63 chicken 63
+\end{tabular}
+}
+
+\begin{answerbox}{Here's our answer}{}
+The quadrant with gray shading shows that the plain [t], [n], and [l] do not follow the vowel [i]. Otherwise, all six consonants can occur after the other vowels and all six are found at the beginning of a word.  We conclude that these pairs are in \textit{partial complementary distribution}, with plain coronal stops not found following the high front vowel [i].
+
+Hang on to your answer to this Comprehension Check — we return to it in Chapter \ref{ch:alternations}, in a Comprehension Check on p. \pageref{page-qa-ZC-cd-alt}.\il{Zenzontepec Chatino!complementary distribution|)}\is{complementary distribution!in Zenzontepec Chatino|)}
+\end{answerbox}
+
+\begin{mylangbox}{Exploring my language}{}This question ends the series of connected questions about complementary distribution in your language.
+
+Write up a clear statement about your sounds, whether you found complementary distribution, contrastive distribution, or some of each.
+\end{mylangbox}
+
+
+
+\section{Discussion} \label{sec:comp-dist-discussion}
+
+By working through Chapter \ref{ch:distribution-only} and this chapter, you have learned what is meant by ``complementary distribution'' and you understand why two distinct sounds might not be perceived as distinct by speakers of a language. 
+
+\subsection{Resolving the puzzle}
+
+You now know how to  answer the puzzle posed at the beginning of the chapter.
+
+\begin{puzzlebox}
+{Why would someone write different sounds with the same {letter}?}
+\end{puzzlebox}
+
+\is{complementary distribution!orthography|(}Sounds that are in complementary distribution with each other are sometimes not perceived as distinct from each other by speakers of that language. In this case, it is common to find a writing system that uses the same letter to represent both of the sounds that are in complementary distribution with each other.
+
+This is not always the case. In some instances, even though sounds are in complementary distribution, a community may choose to use symbols that are more representative of the way a word sounds. We saw this in Nakoda, which has at least two writing systems — some writers  use the letter \textit{p} for the sound [p] and \textit{b} for the sound [b] as in \textit{sapsaba} [sapsaba] `black' while others use the letter \textit{p} regardless of whether they hear [p] or [b] as in \textit{sapsapa} [sapsaba] `black'. 
+
+This example highlights choices that communities must make when devising a writing system; it also highlights the importance of understanding what those decisions were — is would be easy to read \textit{sapsapa} as *[sapsapa] rather than the correct [sapsaba].\is{complementary distribution!orthography|)}
+
+\subsection{Complementary distribution and reading linguistic writings}\label{sec:allophone}
+
+The concept of complementary distribution is integral to the way linguists approach the sound system of any language. Now that you have an understanding of this foundational concept, you are prepared to make sense of several concepts that are so basic in linguistics that many works that use these concepts don't define them — they assume the reader knows what the terms mean. Now that you understand complementary distribution, you can understand these terms too. We address them before turning to other ways that knowledge of complementary distribution supports efforts by language workers. 
+
+Published work on a language can be an essential part of the resources available to  many language workers. However,  published works on languages are often written by linguists for other linguists rather than for language workers, and so are written with no effort to explain technical terms like \textit{complementary distribution} (which you now understand.) or related concepts like \textit{phone}, \textit{phoneme}, \textit{allophone},   \textit{phonemic representation},  \textit{surface representation}, and \textit{underlying representation}. These concepts are so deeply entrenched in linguistic thought that many works never explain what is meant when these terms are used. Having a grasp of complementary distribution puts you in position to to really understand these other concepts.  
+
+\subsubsection{Phone}
+
+\is{phone}\textit{\Glspl[format=textib]{phone}} are sounds used in language.  Phones encompass both the \gls{contrastive} sounds and the \gls{non-contrastive} sounds in a language, as well as language sounds found in other languages. Ideally, in written work, square brackets are used with phones: Labial [m], coronal [n], [$-$back] dorsal [ɲ], dorsal [ŋ], and uvular [ɴ] are some nasal phones;  voiced stop [b], voiced fricative [β], nasal [m],  voiceless stop [p] and voiceless affricate [p͡ɸ] are all labial phones, and so on. Chapter \ref{ch:signals} focused on phones, the sounds used in languages.\footnote{People who work with Sign languages have the same concept for the gestures used in Sign language.}
+
+\subsubsection{Phonetic representation}
+
+\is{phonetic representation|(}A \textit{\gls[format=textib]{phonetic representation}} is a written form of a language meant to represent the sounds (or signs) that were used in some utterance. We use the \gls{IPA} for phonetic representations.
+
+A phonetic representation is written in phones, and typically appears in square brackets. However, not all sources adhere to the square bracket convention. Sometimes it is  very difficult to figure out whether a  form you see is phonetic or not.
+
+Phonetic representations are not exact replications of utterances. Many details are omitted. Researchers presenting words in a phonetic representation choose which details to include. A reliable source will indicate which details are omitted.\is{phonetic representation|)}
+
+\subsubsection{Allophones}
+
+\is{allophone}\textit{\Glspl[format=textib]{allophone}} are the sounds of a specific language, not just a generic set of language sounds. (Phones are generic, for any language.) Like phones, allophones are written in square brackets: [b] and [p] are the plain labial allophones in Nakoda;\is{allophone!in Nakoda} Nahuat Pipil\is{allophone!in Nahuat Pipil}\il{Nakoda!allophone}\il{Nahuat Pipil!allophone} has two oral labial allophones, voiceless stop [p] and, in borrowed words, voiced stop [b]; Nahuat Pipil also has four oral dorsal allophones,  voiceless stop [k],  voiced stop [ɡ], voiced fricative [ɣ], and glottalized [k\up{ʔ}].
+
+But this is not the end of the story: Individual or groups of allophones may correspond to individual \textit{phonemes}. Read on.
+
+\subsubsection{Phoneme}
+\largerpage[-1]
+\is{phoneme|(}Linguists use the term \textit{\gls[format=textib]{phoneme}} to refer to a somewhat abstract concept — the term phoneme is used for the \gls{contrastive} phonological units in a language. Some of these contrastive units correspond to a single allophone — there are no alternative pronunciations. In Djeoromitxí,\is{phoneme!Djeoromitxí}\il{Djeoromitxí!phoneme} there are four contrasts among the five labial allophones: Nasal [m], voiced stop [b], voiced fricative [β] all contrast with each other. Each of these three allophones corresponds to a single phoneme — the allophone [b] corresponds to the phoneme /b/, the allophone [m] corresponds to the phoneme /m/, the allophone [β] corresponds to the phoneme /β/. (Notice that phonemes are conventionally written between forward slashes: /b/ is a phoneme while [b] is an allophone or phone.)\is{linguistic notation!// vs. []} But what about the remaining two allophones, [p] and [p͡ɸ]?
+
+We already know that [p] and [p͡ɸ] are in complementary distribution with each other; together they form a unit, a phoneme. It is the phoneme, the unit composed of [p] and [p͡ɸ], that contrasts with all of the other labials. We say, then, that  [p] and [p͡ɸ] are \textit{allophones of the same phoneme} — together they make up a contrastive unit that contrasts with other sounds in the language, and contrastive units are called phonemes.
+
+Typically, a single symbol is chosen to represent the phoneme. Often, the more common allophone is chosen: Since [p] appears before non-round vowels in Djeoromitxí\is{allophone!in Djeoromitxí}\il{Djeoromitxí!allophone} and there are more non-round vowels than round vowels, it is likely that [p] is more common. Using this logic leads us to select /p/ as the phoneme that corresponds to [p] and [p͡ɸ]. 
+
+These two types of representation, the abstract phoneme /p/ and the concrete allophones [p] and [p͡ɸ], leads to statements like \textit{/p/ is realized [p͡ɸ] before round vowels and is realized as [p] elsewhere.} A shorthand for this statement uses a rightward arrow $\rightarrow$ in place of ``is realized as'': \begin{center}/p/ $\rightarrow$ [p͡ɸ] / \uline{~ ~ ~}[V, $+$round], else [p].\end{center}
+
+Another alternative is to use a symbol that is different from both allophones. For the allophones [p] and [p͡ɸ], we might choose /P/. The /P/ is similar to both [p] and [p͡ɸ] (which helps with memory), but it is different from both. An advantage of this solution is that when you see a representation with /P/ in it, you are reminded that this is a sound with allophones, and so are less likely  to pronounce it as [p] before a round vowel.\is{phoneme|)}
+
+
+\subsubsection{Phonemic representation}
+
+\is{phonemic representation|(}Using a single symbol for each phoneme means that forms can be written without all phonetic detail. For example, in Nahuat Pipil,\il{Nahuat Pipil!phonemic representation|(}\is{phonemic representation!of Nahuat Pipil velars|(} Lemus uses /K/ to represent the dorsal phoneme corresponding to the four allophones  [k], [ɡ], [ɣ], or [k\up{ʔ}]. (Another researcher might choose /k/ or /ɡ/ — usually a symbol is chosen that is mnemonically helpful.) If you know the Nahuat Pipil pattern of dorsal complementary distribution and see a word with /K/ in it, you know whether to pronounce it as [k], [ɡ], [ɣ], or [k\up{ʔ}], simply by where it appears in the word — because you know the pattern of complementary distribution. If you don't know the Nahuat Pipil pattern, the symbol /K/ might trigger you to look for a description of how to interpret the /K/.
+
+A form that is written in terms of phonemes is in a \textit{\gls[format=textib]{phonemic representation}}. Phonemic representations, standardly written between forward slashes, show only the phonemes, that is, the contrastive sounds. A phonemic representation does not show the allophones of those sounds. It does not show the real pronunciation — the phonetic details of complementary distribution are missing in a phonemic representation, and other details may be missing too. 
+
+Recall the four dorsal allophones in Nahuat Pipil, [k], [ɡ], [ɣ], or [k\up{ʔ}]. The phonetic representation  [tik\up{ʔ}] (meaning `in') includes an allophone of the phonemic /K/. The phonemic representation is /tiK/ if we use  Lemus' convention. The glottalization of word-final /K/ is phonetic but not contrastive — that means the glottalization is not phonemic, so it is not included in the phonemic representation. 
+
+\begin{trythisbox}
+    \textit{Try this.} What would the phonemic representation be for Nahuat Pipil [ɡal] `house'? 
+    
+    Don't read any further until you try to figure it out. Be sure you put your answer between forward slashes — /.../ — to show it is a phonemic representation.
+\end{trythisbox} 
+
+The square brackets tell us that [ɡal]  is the actual pronunciation for the word meaning `house'. We know that dorsals are in complementary distribution, so the initial [ɡ] can be represented phonemically as /K/, using Lemus' convention. This gives /Kal/ as the phonemic representation for [ɡal].\il{Nahuat Pipil!phonemic representation|)}\is{phonemic representation!of Nahuat Pipil velars|)}
+
+\is{orthography!{phonemic vs. phonetic}|(}One way that phonetic representations and phonemic representations are used in language work is in developing a writing system. Some communities prefer a writing system which focus on a letter for each of the sounds (or phones) of the language; these are called phonetic writing systems. Another approach is to have  letters for each of the phonemes, a phonemic writing system.
+
+\begin{trythisbox}
+    \textit{Try this.} You may recall that [p] and [b] are allophones of /p/ in Nakoda,\il{Nakoda!allophones}\is{allophone!in Nakoda} with [b] appearing between vowels and [p] being used elsewhere. You may also recall that there are two different writing systems that are used with Nakoda. In one, the word [sapsaba] `black' is written \textit{sapsapa} and in the other `black' is written \textit{sapsaba}. Which of these writing systems is phonemic and which is phonetic?
+\end{trythisbox}
+
+The phonemic writing system corresponds to phonemes, not allophones. Since the phoneme /p/ corresponds to the allophones [p] and [b], the writing system that uses only \textit{p} is the phonemic one: \textit{sapsapa}. A writing system whose symbols correspond to the allophones, as happens in \textit{sapsaba}, is a phonetic writing system.
+
+\qa{In  Chuxnabán Mixe,\il{Chuxnabán Mixe!orthography|(}\is{orthography!in Chuxnabán Mixe|(}  voiced and voiceless nasals are in complementary distribution. Which of the two practical orthographies below is phonetic (allophonic) and which is phonemic, and why?\\
+\begin{tabular}{ll ll l}
+        &word   &meaning    &spelling\\
+     Orthography 1&[mits]  &`cat'      &\textit{mits}  \\
+     &[paʔam]   &`illness'  &\textit{pa'am}\\
+     &[poʂm̥]  &`spider'   &\textit{poʂam}\\
+     &[poʔtm̥p˺] &`summer' &\textit{po'tmp}\\
+     Orthography 2&[mits]  &`cat'      &\textit{mits}  \\
+     &[paʔam]   &`illness'  &\textit{pa'am}\\
+     &[poʂm̥]  &`spider'   &\textit{poʂaM}\\
+     & [poʔtm̥p˺] &`summer' &\textit{po'tMP}\\
+\end{tabular}
+}
+
+\begin{answerbox}{Here's our answer}{}
+The spelling system illustrated in Orthography 1 is phonemic and the one in Orthography 2 is phonetic. Orthography 1 uses \textit{m} for labial nasal consonants, regardless of whether they are voiced or voiceless, recognizing their similarity and ignoring their differences. Orthography 2 uses \textit{m} for the voiced labial nasal [m] and it uses \textit{M} for the voiceless labial [m̥], recognizing the differences as well as the similarities. Note that each system has value; it depends on each community to determine their own preferences. (The Chuxnabán Mixe community opted for a phonemic system in this regard, \citealt{Jany:2010}.)\il{Chuxnabán Mixe!orthography|)}\is{orthography!in Chuxnabán Mixe|)}
+\end{answerbox}\is{orthography!{phonemic vs. phonetic}|)}\is{phonemic representation|)}
+
+\subsubsection{Surface representation}
+
+The \textit{\gls[format=textib]{surface representation}}\is{surface representation|(} is another way of showing how a word is pronounced. In this way, the surface representation is similar to the phonetic representation. The difference comes in how a researcher determines which details to include in representations. With phonetic representations, a researcher can decide which details to include based on what the researcher thinks is important.
+
+The information in a surface representation depends on the analysis that a researcher is using (or proposing). The analysis consists of underlying representations (see Section \ref{sec:underlying-representation}) and rules that add or remove properties from the underlying representation: The result of applying all the relevant rules is the surface representation. If there is no rule to provide some property, then that property is not shown in the surface representation. \is{surface representation|)}
+
+\subsubsection{Underlying representation}\label{sec:underlying-representation}
+
+The concept of an \textit{\gls[format=textib]{underlying representation}}\is{underlying representation|(} was introduced in the 1960s, when Generative Phonology was proposed (\citealt{Chomsky+:1968}). Practically speaking, an underlying representation is a phonemic representation. Both are abstract representations, missing a lot of the phonetic detail of the language. The phonetic detail can be filled in if you know the rules of allophony — as well as the phonological patterns that accompany morphological interactions, the topic of Chapter \ref{ch:alternations}. If you don't know the rules of allophony, then you don't know how to pronounce words just from the underlying (or phonemic) representation.
+
+\is{linguistic resources!phonemic or phonetic}One challenge with published material is to determine whether representations in a source are written phonemically or phonetically. If forms are given without brackets or forward slashes, it can be very hard to tell what is going on unless you read very very closely — and even then it can be tricky.
+
+If representations are phonemic, it means that complementary distribution patterns have been stripped away from the representations. It simplifies the writing of the language, but it does not give an accurate picture of the way that the language sounds because it is missing the allophonic variation introduced by complementary distribution. In general, the most useful sources give both phonemic and phonetic (allophonic) representions; ideally, each is indicated very clearly. Practically speaking, many authors use phonetic transcription only\is{transcription!phonetic and phonemic} when directly discussing the phonology of a language, and revert to phonemic transcription when discussing \gls{morphology} (word-building) and \textit{\gls[format=textib]{syntax}} (sentence structure).
+
+We discuss underlying representations further in Chapter \ref{ch:alternations}.
+
+\subsection{Using my hard-earned knowledge}
+
+By working through this chapter, you have acquired the skills needed to identify whether sounds are in complementary distribution —  complete or partial — with each other. You have also learned how to describe the characteristics of the pattern with a fair degree of precision.  You might even be able to explain the general concept of complementary distribution to another person, and maybe even the concepts of partial complementary distribution or of complementary distribution among several sounds. What else can you do with your new skills and knowledge?
+
+\medskip
+
+\noindent\textbf{Language learning.}\is{language learning|(} While the concept of complementary distribution may be more than a teacher wants to explain in the language classroom, and may not be something students want to learn about as a concept, a practical understanding of complementary distribution in a language has great benefits to teachers and learners alike.
+
+\textit{Pronunciation tips and drills} based on complementary distribution can help students learn words. Students are struggling to learn vocabulary items — what they mean, how to say them, how to use them in sentences. The job of learning pronunciation is simplified for students once patterns of complementary distribution are understood — what is learned can be applied to many words, not just one vocabulary item. Understanding the pattern speeds learning.
+
+
+\textit{Pronunciation fluency} is greater when learners  internalize complementary distribution patterns of the target language. It is  also increased when learners reduce interference of complementary distribution patterns in a language that they already know well. When preparing lesson plans, a teacher can drill students both on the complementary distributions of the target language and also on ways that the target language does not follow the familiar language's patterns. For example, English speakers aspirate [p], [t], and [k] before stressed vowels and at the beginnings of words; many languages do not do this. A learner whose most familiar language is English would benefit from drills involving unaspirated [p], [t], and [k] in those two contexts. Another example is that in Spanish, [β], [ð], and [ɣ] are used between vowels and [b], [d], and [ɡ] are used elsewhere. A Spanish speaker learning a language with intervocalic voiced stops can benefit from practicing [b], [d], and [ɡ] between different vowels.
+
+\textit{Communication} with fluent speakers is improved when the learner is able to use complementary distribution patterns appropriately. It can be difficult for fluent speakers to adjust to  pronunciations that contradict the general patterns of their language. Improving fluency with complementary distribution patterns can improve comprehension and so make communication more effective.
+
+
+Complementary sounds are \gls{non-contrastive} with each other, so using one instead of the other (or one of the others) does not produce a different word, but you might sound a little funny or be confusing if you don't use the two sounds in their proper locations. For instance, if a Nahuat Pipil learner used [k] in the word [ɡal] `house', a more fluent speaker might be confused — [ɡ] should be used at the beginning of a word, not [k].\is{language learning|)}
+
+\medskip
+
+\noindent\textbf{Language resources — dictionaries, grammars, orthographies.}\is{language resources|(} It is possible to create language resources with little or no recognition of patterns of complementary distribution. However, that can make resources difficult to create and unhelpful to users. One of the biggest questions is to determine how to represent sounds that are in regular complementary distribution. The choice of representation affects the way words are written, which affects the creation of dictionaries, teaching materials, and reading materials.
+
+The essence of the choice that must be made when two sounds are in complementary distribution is whether to use one symbol or two to represent the sounds, essentially the puzzle for this chapter. 
+
+\textit{Developing a writing system}\is{orthography|(} involves numerous different considerations, especially whether the speakers of a language will be comfortable with using the proposed writing system (orthography).
+
+There are a lot of decisions to make when designing a writing system for a language. Some people like to have smaller alphabets. When they find sounds in complementary distribution, they use a single symbol to represent all the allophones. For example, when devising a writing system for Nahuat Pipil (see Section \ref{sec:comp-dist-not-1-1}), we might choose to represent the dorsal allophones with a single symbol, such as \textit{k}, regardless of its actual pronunciation. That keeps the alphabet smaller. On the other hand, the community may prefer a more transparent relation between the writing system and the pronunciation and so will have a different symbol for each type of dorsal, using a phonetic writing system. The phonetic system is more transparent but has a much larger alphabet. Another consideration is typographical ease: Standard keyboards typically do not have a symbol for [ɣ]; trying to represent all four dorsal consonants in writing for Nahuat Pipil may tax  creativity for the creators and  typographical ease for users. 
+
+There are advantages and disadvantages to both approaches. Phonetic writing systems are generally easiest for novices to learn, but this is  countered by the weight of learning and using novel symbols, especially when a pattern of complementary distribution is well understood. On the other hand, the ``small alphabet'' approach can make it more difficult for a novice to learn correct pronunciations because of the strong expectation that words ``sound like they are spelled''. A phonemic writing system may also make it easier to produce and share materials between dialects\is{dialect!orthography}\is{orthography!dialect} with  different patterns of complementary distribution. In this case,  the phonemic representations may be identical, but the allophonic (phonetic) representations are different. If a phonemic writing system is used, it may work well for both dialects.
+
+\begin{storybox}{Karapanã allophones and orthography}{Christian DiRado-Owens}
+
+With the Karapanã practical orthography, allophones are represented in two different ways. (Karapanã\il{Karapanã!phonemic and phonetic orthography}\is{orthography!in Karapanã} is a Tukanoan\il{Tukanoan family} language spoken in Columbia.)
+
+Examples in \citet{DiRado-Owens:2020} show that the nasal allophones of oral consonants are represented with symbols that reflect their pronunciation (as in a. below) while only \textit{h} is used to represent the voiceless glottal fricative, whether oral or nasal (as in b. below).\medskip
+
+\begin{tabular}{lllll}
+    a.  &\textit{m} not \textit{b}&\textit{\tcg{kʉ̃kã}m\tcg{aĩnĩmĩ}} &`loves he who'  \\%p. 82
+    b.  &\textit{h} not \textit{h̃}&\textit{\tcg{mã}h\tcg{ã}}  &`beings/spirits/people'\\%p. 63
+        
+\end{tabular}
+
+``All oral consonants have nasal allophones when they occur in nasal morphemes... The voiceless glottal fricative /h/ is the only voiceless segment that has a nasal allophone [h̃]... I will use the graphemes of the practical orthography for the Karapanã examples instead of the phonetic transcription. Table 2.3 [not reproduced here — DA] shows the Karapanã phonemes and graphemes used by some community members to write the language. These phonemes and graphemes cannot yet be considered a part of a concerted community developed orthography, but rather serve the community as part of an informal practical orthography with similarities to Spanish for the time being.'' \flushright{\citet[25-28]{DiRado-Owens:2020}}
+
+
+\end{storybox}\is{orthography|)}
+
+\textit{Dictionary organization}\is{dictionary-making} relies on how a language is written; once decisions are made about orthography,  alphabetizing is relatively straightforward. However, when novel sounds are created, the dictionary maker must decide where those sounds fit in the alphabetic sequence of the language. This is often done by ordering ``modified letters'' after the unmodified letter — giving sequences like \textit{m}, \textit{n}, \textit{ñ} and \textit{a}, \textit{ä}, etc.
+
+If a phonemic writing system is used, the most helpful dictionaries  include discussion of how to pronounce the letters in different contexts.\is{language resources|)}
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}\is{language documentation and description|(} Grammars and language descriptions usually include a section on the sounds of the language, including both contrastive and non-contrastive (complementary) sounds. Contrastive and complementary sounds form the basis of how all words in a language are pronounced. The best basic descriptions include phonemic inventories and minimal pairs to support the contrasts; they also include rules of allophony and examples of words with each allophone as evidence to support those rules. If you worked through this book up to this point (rather than jumping in at the middle), you have learned the tools needed to create this kind of basic description of the sounds of your language.
+
+There is still more to the phonology of a language. Up to this point we have looked primarily at words, though in Chapter \ref{ch:ingredients} we looked at \glspl{morpheme}, the subparts that combine together to make some words. When words are made this way, there is sometimes an interaction between the morphology and the phonology. The next chapter enables you to improve on your basic description by coupling phonological patterns and morphological patterns.\is{language documentation and description|)}
+
+\medskip
+
+\noindent\textbf{Language revitalization.}\is{language revitalization|(}  In working to create a robust vocabulary for a language that has been sleeping or nearly asleep, language workers may choose to create new words, or \glspl{neologism},\is{neologism} to fill lexical gaps (whether due to new inventions, like cell phones, or due to incomplete records of more common vocabulary). Neologisms that follow complementary distribution patterns in the language sound more like words of the language than do those that are created without regard to these patterns.\is{language revitalization|)}
+
+\medskip
+
+\noindent\textbf{Reading linguist's resources about your language.}\is{linguistic resources} As discussed in Section \ref{sec:allophone} of this chapter, complementary distribution is the principle behind the concepts of phoneme and allophone as well as underlying representation and surface representation, concepts that are used in many linguistic analyses. When linguists write for other linguists, they often do not explain the reasoning that leads to statements about representations or phonemes. With your knowledge from this chapter, you are prepared to understand the hidden assumptions.
+
+\section{Conclusion}
+
+By making a statement of complementary distribution we clarify our thinking about the possible sound patterns in a language. If you are trying to figure out complementary distribution in your own language, you may be thinking ``what if I'm wrong?'', a very natural response especially when you are in the early stages of figuring out the sound patterns of a language.  With every new word that we encounter in the language, we can check whether the word is consistent with the pattern we think we have identified. As more and more words are encountered, we are increasingly confident in our statements — or we persuade ourselves that (some part of) a statement is wrong and needs to be revised or even discarded as a principle of our language.
+
+
+Descriptions of the sounds of languages typically address the contrastive and non-contrastive sounds of a language. You now know that complementary distribution is at the heart of demonstrating that sounds are non-contrastive with respect to each other. You know that, to show  a pattern of complementary distribution among a set of allophones, we need to see that each allophone appears in a unique  contexts.
+
+You are now familiar with the methods used to determine the phonological properties of the pattern — both the similar and the different phonological features of the sounds themselves as well as the contexts for each. You may remember these skills from earlier chapters; they are used in Chapter \ref{ch:alternations} as well.
+
+Familiarity with complementary distribution and contrast means that the linguist terms \gls{phoneme} and \gls{allophone} make sense — and you have an understanding of why these concepts are critical for anyone using published linguistic descriptions to better understand their own language.
+
+You are ready to use these concepts and skills as you work with your own language.
+
+% \printbibliography[heading=subbibliography,notkeyword=this]
+\end{document}
+

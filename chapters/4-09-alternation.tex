@@ -1,0 +1,874 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona} }
+\abstract{\noabstract}
+
+\title[\alternationstitleshort]{\alternationstitleshort: \alternationstitle}
+
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+}{}
+
+\begin{document}
+
+  \maketitle
+  \label{ch:alternations}
+
+\noindent \textbf{Here's a puzzle.} Suppose you are in the early stages of creating a dictionary for your language, collecting words and their meanings. As you progress, you find words with similar sounds and related meanings —  for instance, if you were working with Hopi\il{Hopi!alternation puzzle|(}, a Uto-Aztecan\il{Uto-Aztecan family} language spoken in Northern Arizona in the United States, you might find the following words that all share a \textit{\textsc{\gls[format=textib]{repetitive}}} (\textsc{rep}) meaning: \textit{asisita} [asisita] `sneeze.\textsc{rep}', \textit{eykita} [ejkita] `be groaning \textsc{rep}', \textit{hiqta} [hiqta] `have a crush on \textsc{rep}', and \textit{warta} [waʂta] `run \textsc{rep}'. Our sources for Hopi are \citet{Jeanne:1978, Jeanne:1982, Hill+:1998-Hopi}. (Following our conventions in this book, italics show the practical orthography used in \citet{Hill+:1998-Hopi}; IPA is given in square brackets [...].)%, %Hill$+$ p 25 
+
+Your morphological senses tingle. You carry out a subtractive analysis, identifying [-ta] as a morpheme meaning \textsc{rep}. You're now on high alert, watching out for roots [asisi-] `sneeze', [ejki-] `be groaning', [hiq-] `have a crush on', and [waʂ-] `run'. %sneeze Hill$+$ 36, groan Hill$+$ 50, crush Hill$+$ 86, run.fast Hill$+$ 728
+
+As you keep learning more about Hopi, you come across a word \textit{wari} [waʐi] `run'. Since the meaning is `run', you expected *[waʂi] and you're surprised to hear [waʐi]. Did you hear incorrectly? You double-check and sure enough, people say [waʐi], not *[waʂi]. It looks like there are two almost-identical morphemes meaning `run', [waʐ...] and [waʂ...].
+
+
+\begin{puzzlebox}
+{Is it normal for languages to have two almost-identical morphemes meaning exactly the same thing?} \end{puzzlebox}
+
+The short answer is yes —  this is quite common. In fact, in some cases there are multiple almost-identical forms of a single morpheme. The distinct forms of a morpheme mean that  words of the language respect the sound patterns of the language.  In Hopi,   [ʐ] and [ʂ] are in \gls{complementary distribution}: We find [$+$voice] [ʐ] at the beginning of a \gls{syllable} —  as in \textit{wari} [waʐi] `run' —  and we find [$-$voice] [ʂ] at the end of a syllable —  as in \textit{warta} [waʂta] `run.\textsc{rep}'. The morpheme form used in each word means that the word as a whole conforms to the complementary distribution pattern for [ʐ] and [ʂ] in Hopi.\il{Hopi!alternation puzzle|)} (See Chapter \ref{ch:syllables} on syllables and Chapter \ref{ch:complementary-distribution} on complementary distribution.)
+
+We call this \gls{alternation} —  a morpheme is pronounced in different ways depending on the context.  We examine alternations occurring in both phonological and morphological contexts in this chapter. 
+
+Alternation is the sixth and final major component of a language's unique \gls{phonology}, along with variation, contrast, syllables,  distribution, and complementary distribution.  
+
+\begin{miscbox}{Apico-alveolar sounds}{}
+    The Hopi sound represented with [ʂ] is a ``voiceless apico-alveolar fricative (somewhat as \textit{rsh} in \textit{harsh})'' \citet[863]{Hill+:1998-Hopi}, and the  sound  [ʐ] is a ``voiced apico-alveolar fricative (something like a cross between Spanish \textit{rr} and the sound in the middle of English \textit{vision}''  \citet[863]{Hill+:1998-Hopi}. The difference is voicing, but what is an apico-alveolar sound? 
+    
+   The feature [±distributed] distinguishes [coronal] sounds, those involving the tongue tip.  Apical sounds involve a pointed tongue tip, signified by the feature [$-$distributed]. Laminal sounds, with a flattened tip, are [$+$distributed, coronal].
+   
+   Sounds made with the tongue forward in the mouth are [$+$anterior] (see Chapter \ref{ch:signals} \sectref{sec:coronal}). Thus, apico-alveolar sounds are defined by the features [coronal, $-$distributed, $+$anterior].
+   
+   (Features are introduced in Chapter \ref{ch:signals}; definitions for features, like \gls{[distributed]} and \gls{[coronal]}, are found in the glossary of terms linguists use; there is also a list of sound-feature pairings in Appendix \ref{Appendix-distinctive-features}.)\label{fn:apico-alveolar-features}
+\end{miscbox}  \medskip
+
+\noindent \textbf{Here's our promise.} Analysis of alternation calls on all the phonological skills that you've learned in working through the previous chapters. You have acquired analytic skills to identify classes of sounds and the properties by which they vary through the characterization of language sounds (Chapter \ref{ch:signals}).  You have learned to identify patterns of difference and the contexts for those patterns when you learned about variation (Chapter \ref{ch:variation}), contrast (Chapter \ref{ch:contrast}), distribution (Chapter \ref{ch:distribution-only}), and complementary distribution (Chapter \ref{ch:complementary-distribution}). You may even find reason to call on syllables from Chapter \ref{ch:syllables}, just as we did with our brief introduction to Hopi in this section. In this chapter, we put these phonological analysis skills together with the morphological analysis skill of subtractive analysis that you acquired in Chapter \ref{ch:ingredients}.  
+
+\medskip
+
+\noindent \plan{\textbf{Here's our plan.}} When phonological analysis intersects with morphological analysis, we get a \textit{\gls[format=textib]{morpho-phonological analysis}}, the final skill necessary for untangling the sound patterns of a language.\is{morpho-phonology}
+
+This chapter introduces you to morpho-phonological analysis by building on the skills from previous chapters. After working through this chapter, you will  understand what a morpho-phonological analysis is and you will have solidified the skills necessary to discuss a morpho-phonological analysis of your own language. You may even have the confidence to try some morpho-phonological analysis on your own. Understanding the alternations in a language provides the finishing touch to sounding natural when  speaking a language,  creating {\glspl{neologism}}, and making decisions about dictionary entries, among other goals. 
+
+
+\begin{enumerate}
+    \item \sectref{sec:alternation-intro} introduces the basic concept of alternation, where a particular morpheme has various related phonological forms.
+    \item \sectref{sec:alternations} works through an example of a common type of alternation, one that results when putting morphemes together creates the context for a  complementary distribution pattern. This puts us in position to address the linguistic concepts of \textit{underlying representation} and \textit{derivation} (in \sectref{sec:ur-deriv}).\\
+   \sectref{sec:alternations} shows a basic approach to understanding alternations. Depending on your situation, after reading \sectref{sec:alternations} you may want to jump right to \sectref{sec:alternation-discussion}. On the other hand, you may want to continue reading. There is a continuum in alternations, from phonological alternations driven by complementary distribution, to morpho-phonological alternations that show phonologically-conditioned differences in some morphemes but not in others, to morphological alternations where there is no phonological reason for the alternation, yet a morpheme has more than one phonological form. Examples of each are found in the next few sections.
+    \item \sectref{sec:alternation-no-comp-dist} illustrates an alternation which is not related to complementary distribution, but rather is found only with some morphemes (even though there are others that have the phonologically-relevant parts in them). If you felt a bit shaky about how to work through an alternation after reading \sectref{sec:alternations}, you may feel more solid if you work through this section too.
+    \item \sectref{sec:morpho-phono-alternations} brings up some polymorphemic words that are extra fun because  they involve multiple  alternations in the same word.  This kind of interaction can be confusing at first, but the overall logic is revealed when you see it as  the interaction of separate patterns.
+    \item \sectref{sec:suppletion} introduces  various forms of morphemes which are  phonologically unrelated. This is known as  \gls{suppletion}: Semantically related morphemes which have distinct phonological forms.
+\end{enumerate}
+
+
+
+\begin{enumerate}[resume]
+    \item \sectref{sec:other-alternation-types}  offers a sense of the richness of interactions between phonology and morphology.  We discuss  a few of these: \textit{Reduplication}, an \textit{apparent alternation} (something that looks like an affix, but has no semantic contribution), an \textit{alternation variation} (the intersection of variation and alternations), and  a \textit{metrical alternation} (one that connects to where the stress is placed in a word).
+
+    \end{enumerate}
+
+    If you are looking for practical analytic knowledge, you may want to skip  \sectref{sec:other-alternation-types} and go straight to the discussion, \sectref{sec:alternation-discussion}. You can always return to read \sectref{sec:other-alternation-types} if you need inspiration about understanding an unusual pattern.
+
+Alternations  connect phonological forms and the morphemes that make up words. Analytic decisions about alternations are reviewed in \sectref{sec:alternation-discussion}; we also revisit the puzzle and sketch other types of alternations you might come across. We close the chapter with a discussion of why knowing about alternations can be very useful to  language workers.
+
+\section{Introduction: What is alternation?}\label{sec:alternation-intro}
+
+\is{alternation!illustration|(}When morphemes are put together to make a word, sometimes all that is needed is to put an affix and a root together and the result is a well-formed word. We saw this in the examples in Chapter \ref{ch:ingredients}. An example from Hopi is the word \textit{eykita} [ejkita] `groan \textsc{rep}', made up of the suffix \textit{ta} [-ta] `\textsc{rep}' and the root \textit{eyki} [ejki] `groan'. Hopi maya be somewhat familiar to you from the Comprehension Checks in Chapter \ref{ch:ingredients}; in this chapter we focus on Hopi so that you can see how morphology and phonology work together in a single language.  %Hill$+$ 879, 155
+
+Sometimes, doing subtractive analysis and then recombining the morphemes does  not result in a word of the language. For example, subtractive analysis with \textit{warta} [waʂta] `run.\textsc{rep}' gives a morpheme [waʂ] `run', leading us to expect \textit{wari} *[waʂi], but we observe \textit{wari} [waʐi] `run'.
+
+Conversely, adding \textit{-ta} to the Hopi morpheme \textit{wari} [waʐi] `run' suggests \textit{warita} *[waʐita], not the observed \textit{warta} [waʂta] `run.\textsc{rep}'                                                                                                  .   
+The two different forms of the Hopi morpheme for `run' indicate that there is an \textit{\gls[format=textib]{alternation}}: A morpheme has different phonological forms; typically each form is used in a particular context or set of contexts.
+
+As we have seen, Hopi has complementary distribution of the apico-alveolar fricatives, with [$+$voice] [ʐ] found only at the beginning of a {syllable} and [$-$voice] [ʂ] found only at the end of a syllable. When the Hopi morphology conspires to put a [coronal, $-$distributed, $+$anterior]  fricative at the beginning of a syllable, as in \textit{wari}, the fricative is voiced [ʐ],  [waʐi] (not *[waʂi]). On the other hand, when the result of morphology is that the fricative is at the end of a syllable, as in \textit{warta}, we find voiceless [ʂ], [\tcg{wa}{ʂ}\tcg{ta}] (not *[\tcg{wa}{ʐ}\tcg{ta}]). 
+
+In short, the morpheme meaning `run, race' has two forms, [waʐi] and [waʂ] (we'll get to the ``missing final vowel'' later). When there are two (or more) forms of a morpheme, such as [waʐi] and [waʂ], we say that the morpheme alternates. The different forms of each morpheme are called  \textit{\glspl[format=textib]{allomorph}} or \textit{\glspl[format=textib]{alternant}}.\is{allomorph} Alternations are sometimes labeled by the sounds that alternate with each other. This example from Hopi could be referred to as  a [ʐ]$\sim$[ʂ] alternation.\is{alternation!illustration|)}
+
+We have just identified the existence of an alternation by using  our subtractive analysis skills from Chapter \ref{ch:ingredients}. To understand the phonological properties of the analysis, we turn to  our phonological analysis skills from Chapters \ref{ch:variation}, \ref{ch:syllables}, and \ref{ch:complementary-distribution}; this is the primary focus of the discussion in this chapter. Importantly, no new skills are introduced in this chapter. Rather, we combine familiar skills in novel ways. 
+
+\qa{Can you identify allomorphs?\label{qa:ZC-allomorphs} The following words from Zenzontepec Chatino,\il{Zenzontepec Chatino!allomorphs|(}\is{allomorph!in Zenzontepec Chatino|(} an Otomanguean\il{Otomanguean family} language spoken in Oaxaca (\citealt{Campbell:2014}), show three prefixes, \textsc{potential} [ki-], \textsc{progressive} [nde-], and \textsc{completive} [ŋɡu-]. The verb stems are in black typeface  —  notice that there is an alternation with some verb stems. The verb in (a) did not have a completive form in \citet{Campbell:2014}. (You may remember these Zenzontepec Chatino prefixes from Chapter \ref{ch:ingredients}.) \\
+
+\begin{tabular}{lll ll ll} 
+    &\textsc{potential}&\textsc{progressive}&\textsc{completive}\\
+a.  &[\tcg{ki}{tʲẽẽ}] &[\tcg{nde}{tẽẽ}]&&`carry'\\%&\citet[196]{Campbell:2016}\\
+b.  &[\tcg{kī}{nʲã̄ã́}]  &[\tcg{ndē}{nã̄ã́}] &[\tcg{ŋɡū}{nā̃á̃}] &`get cleared (field)'\\ %&\citet[196]{Campbell:2016} \\
+c. &[\tcg{kī}{lʲákʷi}] &[\tcg{ndē}{lákʷi}] &[\tcg{ŋɡū}{lákʷi}]&`boil (intransitive)' \\%\citet[187]{Campbell:2016}\\
+\end{tabular}\medskip
+
+\textit{For each verb, list its allomorphs.} Hint: You should find two allomorphs for each verb.
+
+}
+
+\begin{answerbox}{Here's our answer}{}
+Here are the forms (allomorphs) of each of the four verbs in the question. We highlight any differences using black text.\\\medskip
+
+\begin{tabular}{lll ll ll} 
+a.  &[tʲ\tcg{ẽẽ}] &[t\tcg{ẽẽ}]&`carry'\\%&\citet[196]{Campbell:2016}\\
+b.  &[{nʲ}\tcg{ã̄ã́}] &[{n}\tcg{ã̄ã́}]&`get cleared (field)'\\ %&\citet[196]{Campbell:2016} \\
+c. &[lʲ\tcg{ákʷi}] &[{l}\tcg{ákʷi}]&`boil (intransitive)' \\
+%d.  &[{sã̄ã́}]& &`fall over'\\ %98, 51
+\end{tabular}\il{Zenzontepec Chatino!allomorphs|)}\is{allomorph!in Zenzontepec Chatino|)}
+\end{answerbox}
+
+\qa{Let's find the general patterns with the allomorph pairs.  We start with the pair [tʲ{ẽẽ}] and [t{ẽẽ}], meaning `carry'.\smallskip
+
+\begin{enumerate}
+    \item  \textit{What is the same?} (When you remove the part that is the same, the part that is left shows you the difference —  subtractive analysis.) 
+    \item \textit{What is different?}
+\end{enumerate}
+
+\newpage
+We hope you noticed that the vowel is the same, [{ẽẽ}] in each allomorph. What is left is the initial sounds, [tʲ] in one case and [t] in the other. 
+
+Now do the same for the next two pairs —  what is the same and what is different with [{nʲ}{ã̄ã́}] and [{n}{ã̄ã́}], meaning `get cleared (field)', and with [lʲ{ákʷi}] and [{l}{ákʷi}], meaning `boil (intransitive)'? 
+}
+
+\begin{answerbox}{Here's our answer}{}
+\textit{What is the same?} With both pairs, everything except the initial consonant is the same. 
+
+\textit{What is different?} The initial consonant, [nʲ] vs. [n] and [lʲ] vs. [l].
+
+To summarize, each verb has two allomorphs, one that begins with a plain coronal {t}, [n], or [l], and the other that begins with a palatalized coronal, [tʲ], [nʲ], and [lʲ] respectively.\label{cc:nz-initial-coronals}
+
+At this point, you might want to review the Comprehension Check  about the complementary distribution of plain and palatal coronals in Zenzontepec Chatino, from Chapter \ref{ch:complementary-distribution}, on p. \pageref{qa:ZC-comp-dist}.
+
+    By the way, hang on to your answer. You will use it again with a Comprehension Check on p. \pageref{page-qa-ZC-cd-alt}.
+\end{answerbox}
+
+\section{Alternations}\label{sec:alternations}
+
+We'll start by exploring the puzzle a little more. We will first show the complementary distribution of {[ʐ]} and {[ʂ]} in Hopi, and then show how alternations connect  complementary distribution and morphology. Our sources for Hopi include \citet{Jeanne:1978, Jeanne:1982}. 
+
+\begin{peoplebox}{LaVerne Jeanne}{}
+
+ In 1978, Dr. LaVerne Jeanne, Hopi, and Dr. \name{Paul}{Platero}, Navajo,\il{Navajo} became the first two Native Americans to earn PhDs in Linguistics, both at the Massachusetts Institute of Technology and both working with Professor Ken Hale. Here is more information about Dr. LaVerne Jeanne.
+
+\begin{quote}
+``LaVerne Jeanne has a PhD. in linguistics and is a retired professor from the University of Nevada... 
+She grew up on the Hopi Reservation in Hotevilla at a time when Hopi was the primary language; everyone spoke Hopi. Dr. Jeanne developed an interest in the Hopi Language after taking an anthropology class and that interest intensified when she was invited to participate in weekend seminars on Arizona Native languages spoken in Arizona, including Hopi\il{Hopi}, Navajo\il{Navajo}, Hualapai,\il{Hualapai} Apache,\il{Apache} Tohono O’odham,\il{Tohono O'odham} Yavapai,\il{Yavapai} and Supai.\il{Supai} Dr. Jeanne has experience working with tribal groups engaged in language revival programs including:
+\begin{itemize}
+    \item Consulting with the Washiw Language Immersion School (1997- 2002)
+    \item Directing the Hotevilla-Bacavi Community School Biliteracy Program, Hopi
+Reservation, Hotevilla (1981—1983)
+    \item Consulting with the Hualapai Bilingual and Bicultural Program, Peach
+Springs; ideas for Hualapai Language Teaching (1978)
+    \item Conducting an Orthography workshop for the Tohono O’odham Nation
+(1978)''
+\flushright{\citet[2]{Jeanne:2013}}
+\end{itemize}
+\end{quote}
+\end{peoplebox}
+
+\subsection{Complementary distribution in Hopi}\label{sec:Hopi-cd}
+
+A quick review of Chapter \ref{ch:complementary-distribution} reminds us that complementary distribution refers to similar sounds that are not contrastive with each other —  each appears in its own unique context. They are not contrastive, so they do not appear in the same context. 
+
+\is{complementary distribution!in Hopi|(}\citet{Jeanne:1978, Jeanne:1982} and \citet{Hill+:1998-Hopi} say that [ʐ] and [ʂ] are in \gls{complementary distribution}. This claim is based on words like those in (\ref{ex:Hopi-r-s-z-complementary-dist-z}) and (\ref{ex:Hopi-r-s-z-complementary-dist-s}). In (\ref{ex:Hopi-r-s-z-complementary-dist-z}), we see [ʐ] in each word, occurring before a vowel —  that is, at the beginning of a \gls{syllable}. Dots are included to separate syllables from each other and black font is used for the sounds we are focusing on. (See Chapter \ref{ch:syllables} if you need to review syllables.)
+
+ \protectedex{\ea \et{Examples of  [ʐ] before a vowel} \label{ex:Hopi-r-s-z-complementary-dist-z}
+
+ \begin{tabular}{llllll}
+    &\textit{kura'}&[\tcg{ku}.{ʐ}a\tcg{ʔ}]&`so it seems'&\\%p. 159, 160
+    &\textit{toriho}&[\tcg{to}.{ʐ}i.\tcg{ho}]&`crooked arrow'&\\%605, 580
+ \end{tabular}
+\z }
+
+\noindent In (\ref{ex:Hopi-r-s-z-complementary-dist-s}), we see [ʂ] but not [ʐ]. Note that each [ʂ] occurs before a consonant —  at the end of a syllable.
+
+ \protectedex{\ea \et{Examples of  [ʂ] before a consonant} \label{ex:Hopi-r-s-z-complementary-dist-s}
+
+ \begin{tabular}{llllll}
+    &\textit{kurpi}&[\tcg{ku}{ʂ}.p\tcg{i}]&`darn it!'\\%160
+    &\textit{tarpikma}&[\tcg{ta}{ʂ}.p\tcg{ik.ma}]&`ricochet out of sight'\\%580
+ \end{tabular}
+\z }
+
+\noindent A complementary distribution table  shows that the two sounds [ʐ] and [ʂ] occur in complementary contexts.
+
+\begin{table} \caption{Complementary distribution table for Hopi [ʐ] and [ʂ]}\label{ex:Hopi-cd}
+
+\begin{tabular}{ll|cc}
+     &&[ʐ] &[ʂ]  \\\hline
+syllable-initial&\down{σ}[\uline{~~}  &[\tcg{ku}{ʐ}aʔ] &\cclg\\
+  syllable-final&\uline{~~}]\down{σ}  &\cclg&[\tcg{ku}{ʂ}p\tcg{i}]\\
+\end{tabular}
+\end{table}
+
+In Table \ref{ex:Hopi-cd}, we see the classic complementary distribution checkerboard. The apico-alveolar fricatives [ʐ] and [ʂ] are in complementary distribution, with voiced [ʐ] at the beginning of syllables and voiceless [ʂ] at the end of syllables. Recalling that, while [ʐ] is [$+$voice] and [ʂ] is [$-$voice],  both sounds  are [$+$continuant, coronal, $-$distributed, $+$anterior], we create a precise statement about the pattern. (We abbreviate some of the feature names in (\ref{ex:Hopi-s/z-complementary-distribution}): [±cont] for [±continuant], [cor] for [coronal], [±dist] for [±distributed], and [±ant] for [±anterior].) 
+
+\protectedex{\ea \et{Hopi complementary distribution of [ʐ] and [ʂ] }\label{ex:Hopi-s/z-complementary-distribution}
+
+{[ʐ] and [ʂ]}, the [$+$continuant, coronal, $-$distributed, $+$anterior] sounds, are in complementary distribution, with the [$+$voice] [ʐ] at the beginning of syllables and [$-$voice] [ʂ] at the end of syllables.\medskip
+
+
+\textit{Alternatively in shorthand,}\medskip
+
+[$+$cont, cor, $-$dist, $+$ant] $\rightarrow$ [$+$voice]/ \down{σ}[\uline{~ ~ ~}, [$-$voice] / \uline{~ ~ ~}]\down{σ}
+
+\z}\is{complementary distribution!in Hopi|)}
+
+\begin{miscbox}{Alternative analyses}{}
+
+You may have noticed that the Hopi fricative is voiceless before consonants and voiceless elsewhere. This observation suggests that there is no need to refer to syllables in the analysis. 
+
+In fact, this situation is not uncommon when trying to understand a pattern. It is often true that there is more than one way to characterize a pattern. This means that two people can talk about a particular pattern in different ways and both people can have accurate descriptions of the pattern. It is important to remember this, and to keep an open mind when examining alternative analyses.
+
+Having said this, here we continue to use the syllable-based analysis  to help familiarize readers with how syllables can be used to help understand the patterns of a language. If you want, you can try reframing the Hopi discussion without using syllables, to determine for yourself whether the two approaches are equally sufficient given the forms presented here.
+\end{miscbox}
+
+\subsection{When complementary distribution meets morphology}
+
+In Hopi, the complementary distribution of [ʐ] and [ʂ] determines which allomorph to use, giving syllable-initial [ʐ] in \textit{wari} [\tcg{wa}{ʐ}{i}] `run' and syllable-final [ʂ] in \textit{warta} [\tcg{wa}{ʂ}t\tcg{a}] `run.\textsc{rep}'.  We give a couple more examples in (\ref{ex:Hopi-r-s-z-alternation}), again separating syllables with dots.
+
+ \protectedex{\ea \et{Examples of the Hopi [ʐ] and [ʂ] alternation} 
+\label{ex:Hopi-r-s-z-alternation}
+
+ \begin{tabular}{llllll}
+  a.  &\textit{yori}&[\tcg{jo}.{ʐ}i]&`see'   \\
+  &\textit{yorta}&[\tcg{jo}{ʂ}.t\tcg{a}]&`keep looking at'\\%p 785
+  b.  &\textit{tsuru}&[\tcg{ʦɯ}.{ʐ}ɯ]&`get stuck in'   \\ 
+        &\textit{tsurta}&[\tcg{ʦɯ}{ʂ}.t\tcg{a}]&`be squeezing in'\\%653
+%729: warik-i, -inta, -ma, -na, -to, -iw BUT war-ta\\
+%785: jorik-ma, -to, -iw BUT jor-ta\\
+%653: ʦuru, ʦuruk-inta, -na, BUT ʦur-ta
+\end{tabular}
+\z }
+
+
+\is{morpho-phonology}The [ʐ]$\sim$[ʂ] alternation connects complementary distribution with morphology: The morphology puts morphemes together, and the phonology determines what is a well-formed sequence. This is a morpho-phonological pattern.
+
+\subsubsection{One place to look for alternations in roots and/or affixes}
+It is not uncommon to find a morpheme-final consonant that is sometimes at the start of a syllable and sometimes at the end of a syllable. Consider a morpheme of the shape CVC, such as \textit{som} [som] `tie'. If a consonant-initial suffix is added, the final [m] will be at the end of the syllable, \textit{somni} [som.ni] `tie.\textsc{fut}'. If a vowel-initial suffix is added,  the final [m] will be at the beginning of a syllable, \textit{soma} [so.ma] `tie.{\textsc{\gls[format=textib]{nonfuture}}}'. This context is a source of alternation in languages with syllable-dependent complementary distribution. Hopi is such a language, since the choice between [ʐ] and [ʂ] is dependent on syllable position.
+
+\subsubsection{A note on Hopi orthography}
+
+\is{orthography!in Hopi|(}You may have noticed that in the written Hopi forms (those in italics), the letter \textit{r} is used for both [ʂ] and [ʐ], as in \textit{\tcg{yo}{r}\tcg{i}} [\tcg{jo}{ʐ}\tcg{i}] and \textit{\tcg{yo}{r}\tcg{ta}}  [\tcg{jo}{ʂ}\tcg{ta}]. Those who created the Hopi \gls{writing system} (\gls{orthography}) chose to use a single symbol rather than distinct symbols despite the difference in pronunciation. The result is an orthography that shows the morphological connection between [ʐ] and [ʂ] by using the same letter \textit{r}, to represent the two related sounds.
+
+Another result is that if a person were trying to read Hopi, they might mispronounce the words spelled with the letter \textit{r}, using either an \textit{r}-like sound (rather than a fricative, see footnote \ref{fn:apico-alveolar-features}), or using the voiced fricative [ʐ] in all contexts, or using the voiceless fricative [ʂ] in all contexts. Any one of these is incorrect. To use an orthographic system in order to know how to pronounce words requires understand the code relating the writing system to sounds.\is{orthography!in Hopi|)}
+    
+
+
+
+\qa{Consider your responses to the previous  Comprehension Checks about allomorphs on p. \pageref{qa:ZC-allomorphs} and on p. \pageref{cc:nz-initial-coronals}. \label{qa:pal-cor}
+
+Look again at the verbs with two allomorphs, repeated here. The lefthand column shows the allomorphs which begin with a palatalized coronal while in the other columns the verb allomorphs begin with plain coronals. 
+
+\textit{What is the sound that immediately precedes the allomorphs in each column?}
+
+\begin{tabular}{lll ll ll} 
+    &\textsc{potential}&\textsc{progressive}&\textsc{completive}\\
+a.  &[\tcg{ki}{tʲẽẽ}] &[\tcg{nde}{tẽẽ}]&&`carry'\\%&\citet[196]{Campbell:2016}\\
+b.  &[\tcg{kī}{nʲã̄ã́}]  &[\tcg{ndē}{nã̄ã́}] &[\tcg{ŋɡū}{nā̃á̃}] &`get cleared (field)'\\ %&\citet[196]{Campbell:2016} \\
+c. &[\tcg{kī}{lʲákʷi}] &[\tcg{ndē}{lákʷi}] &[\tcg{ŋɡū}{lákʷi}]&`boil (intransitive)' \\%\citet[187]{Campbell:2016}\\
+\end{tabular}\medskip
+
+\textit{What sound precedes palatal coronals? Does that sound precede plain coronals? What does come before plain coronals?} 
+}
+
+\begin{answerbox}{Here are our answers}{}
+\textit{What is the sound that immediately precedes the allomorphs in each column?}
+\begin{itemize}
+    \item     The leftmost column, with the palatalized coronals at the start of each verb allomorph, has the vowel [i] before the verb: [\tcg{k}itʲ\tcg{ẽẽ}], [\tcg{k}īnʲ\tcg{ã̄ã́}], [\tcg{k}īlʲ\tcg{ákʷi}].
+    \item     The verbs are preceded by the vowel [e] in the middle column: [\tcg{nd}et\tcg{ẽẽ}],[\tcg{nd}en\tcg{ã̄ã́}], [\tcg{nd}el\tcg{ákʷi}]
+    \item  The verbs are preceded by the vowel [u] in the rightmost column: [\tcg{ŋɡ}ūn\tcg{ā̃á̃}], [\tcg{ŋɡ}ūl\tcg{ákʷi}].
+\end{itemize}
+
+\textit{What sound precedes palatal coronals?}  The vowel [i] is found right before every palatal coronal.
+
+\textit{Does that sound precede plain coronals?} No, the vowel [i] is not found before plain coronals.
+
+\textit{What does come before plain coronals?} The vowels [e] and [u] are found before plain coronals.
+\end{answerbox}
+
+\qa{\textit{Is there an alternation corresponding to complementary distribution in Zenzontepec Chatino?\il{Zenzontepec Chatino!alternation|(}}\is{alternation!in Zenzontepec Chatino|(}
+\label{page-qa-ZC-cd-alt}
+
+To answer this question, first review the Comprehension Check about  complementary distribution in Zenzontepec Chatino on p. \pageref{qa:ZC-comp-dist}. 
+
+Also review the distribution of plain and palatalized coronals in Zenzontepec Chatino from the  Comprehension Check on p. \pageref{qa:pal-cor}.
+}
+
+\begin{answerbox}{Here's our answer}{}
+Yes, we find an alternation corresponding to complementary distribution in Zenzontepec Chatino.
+
+Zenzontepec Chatino has complementary distribution of plain and palatalized coronals, with palatalized coronals only following [i]. 
+
+Zenzontepec Chatino has alternations between  plain and palatalized root initial coronals, [t] and [tʲ], [n] and [nʲ], [l] and [lʲ].
+
+The distribution of the plain and palatalized coronals in verb roots is exactly what we expect given the pattern of complementary distribution in Zenzontepec Chatino: After a prefix ending with [i], we find the allomorph with a palatalized coronal and elsewhere we find the allomorph with a plain coronal. \il{Zenzontepec Chatino!alternation|)}\is{alternation!in Zenzontepec Chatino|)}
+\end{answerbox}
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:alternation-complementary-distribution}
+
+In Chapter \ref{ch:complementary-distribution}, you identified patterns of complementary distribution in your language, and in Chapter \ref{ch:ingredients}, you identified morphemes in your language based on word-internal structure.
+
+The challenge now is to put the two together and determine whether any of the complementary distribution patterns you identified contribute to alternations when morphemes are combined.
+
+\begin{enumerate}
+    \item What is the context for the complementary distribution pattern?
+    \item Can that context be created by putting morphemes together to make a word? \label{enum:alt-context-comp-dist}
+    \item If your answer to \ref{enum:alt-context-comp-dist} is ``yes'', do you find alternations? List words to show whether you do or do not find alternations in this context.
+\end{enumerate}
+
+You can use this information in teaching language students how to expand their vocabulary (through adding morphemes) while still speaking fluently, once the student understands how to make morphemes alternate to satisfy complementary distribution and syllabification.
+\end{mylangbox}
+
+ \subsection{\textit{Underlying representations} and \textit{derivations}} \label{sec:ur-deriv}
+    
+\is{underlying representation|(}It is extremely common for linguists to talk about the \gls{underlying representation} of a morpheme, represented with sound symbols between slashes.
+
+The basic idea of underlying representations is that each morpheme has exactly one phonological form, and that all the different pronunciations of that morpheme are related to that one phonological form by rules. The rules convert the underlying representation into a \gls{surface representation}. The surface representation shows how the word is pronounced, based on the underlying representation and the rules.\is{surface representation}
+
+For example, the Hopi word for `see' has two pronunciations, [joʐi] in \textit{yori} [joʐi] `see' and [joʂ] in \textit{yorta} [{joʂ}\tcg{ta}] `keep looking at'. A linguistic analysis typically adopts a single representation for the root `see' —  in this case, /joʐi/ might be chosen as the underlying representation of `see' in Hopi. This directly relates to the pronunciation in [joʐi] —  no change is needed. But how do you get from /joʐi/ to [joʂ]?
+
+We know that there is a regular phonological relation between [ʐ] and [ʂ], depending on the syllable position. The other necessary piece is to delete the /i/ at the end of \textit{yori} [joʐi] `see'.  With underlying representations, this relation is expressed as a rule that deletes the final vowel in certain morphological contexts. This means you start with the underlying representation /joʐi/, add any relevant suffixes, apply the two rules, and the resulting form is what gets said. 
+
+\is{derivation|(}This series of steps is called a \textit{\gls[format=textib]{derivation}}. We show two derivations in (\ref{ex:derivation-see}), for [joʐi] `see' and [joʂta] `keep looking at' in Hopi.
+
+A derivation starts with a meaning and an underlying representation (\ref{ex:derivation-see}a, b) respectively. The first action is to add the morphemes together into a single string, (\ref{ex:derivation-see}c). Now we can apply the rules in turn. Here we start with vowel deletion, in (\ref{ex:derivation-see}d), followed by the [ʐ]$\sim$[ʂ] rule of complementary distribution, (\ref{ex:derivation-see}e). The last step is to convert the form to IPA symbols. This is seen in (\ref{ex:derivation-see}f), the \textit{\gls[format=textib]{surface representation}}.\is{surface representation} The surface representation is  a representation of how the word is pronounced (and so it is put in square brackets).
+
+
+
+\protectedex{\ea \et{Example derivation} \label{ex:derivation-see}
+
+\begin{tabular}{llccl}
+ a. &meaning &`see'  &`keep looking at'\\
+  b. &underlying representation  &/joʐi/ &/joʐi/ $+$ /ta/  \\
+  c. &combine morphemes & —     &joʐi-ta\\
+  d. &apply vowel deletion rule & —  &joʐta\\
+  e. &apply [ʐ]$\sim$[ʂ] rule   & —  &joʂta\\
+  f. &surface representation        &[joʐi] &[joʂta]\\
+\end{tabular}
+
+\z}
+
+The last step of a derivation is the surface representation,\is{surface representation!derivation} telling how the word is pronounced. This means that underlying representations are not intended to be pronounced. Trying to pronounce an underlying representation without checking the rules of the language (as proposed by the linguist), means you will be saying something that speakers may never ever say. Underlying representations relate to pronunciations once you know the rules.
+
+Unfortunately, many works describing a language introduce complementary distribution and alternations in the language, and then go on to represent examples in terms of underlying representations rather than pronunciations. It is a shorthand of convenience for the author but can be misleading and frustrating for the language worker who needs to know how the words are to be said. Since both underlying and surface representations use IPA symbols, the unsuspecting reader may be confused, thinking that the underlying representation shows the pronunciation directly, not indirectly.\is{derivation|)}\is{underlying representation|)}
+
+\begin{miscbox}{Generative phonology and optimality theory}{}
+    
+You may read something that talks about \textit{\gls[format=textib]{generative phonology}}.\is{generative phonology} This is a model of how phonologies are structured and it makes use of underlying and surface representations related to each other by rules. The basic idea is that the rules \textit{generate} the surface representation from the underlying representation.
+
+You may also come across reference to \textit{\gls[format=textib]{optimality theory}}.\is{optimality theory} This is another model of how phonologies are structured. Optimality theory uses the terms \textit{\gls[format=textib]{input}} and \textit{\gls[format=textib]{output}} instead of underlying representation and surface representation. Inputs and outputs are related to each other by general principles which result in multiple contending outputs; constraints stating preferred sound sequences in the language determine the best of the outputs for a given input.
+\end{miscbox}
+
+\section{An alternation that is not based on complementary distribution} \label{sec:alternation-no-comp-dist}
+
+Alternations that result from complementary distribution are explained in terms of a phonological pattern, ensuring that words are phonologically well-formed when morphemes are put together. Not all alternations involve straightforward phonological well-formedness. In our examples showing [ʐ]$\sim$[ʂ] alternants, we also saw that one form of the root ended with a vowel, \textit{wari} [\tcg{waʐ}{i}] `run'. The other form ended with a consonant ([\tcg{wa}ʂ-] in \textit{warta} [waʂta] `run fast'). We can now understand this as yet another alternation, one with a vowel and the other without the vowel. 
+
+\is{alternation!V$\sim$0 alternation}This kind of alternation is called a V$\sim$0 alternation (`V-zero alternation'). The expression {V$\sim$0 alternation}  refers to an alternation where one form of a morpheme has a vowel (`V') which is missing in the other form of the morpheme (hence ``zero''). In our example, we see the ``V'' alternant in  [\tcg{waʐ}{i}] and the ``0'' alternant in [\tcg{waʂ}] (where the entire form is in gray text because the vowel is missing).
+
+\subsection{The Hopi alternation between V and nothing}
+There are several  Hopi verbs that end in a short vowel, like \textit{wari} [\tcg{waʐ}{i}] `run'; two more are  shown in the \textsc{nonfut} column in (\ref{ex:Hopi-CVC-ni}). We see a difference when a suffix with the shape CV is added, such as the suffix \textit{-ni} [-ni] \textsc{fut}. In this case, the root is consonant-final, not vowel-final. In (\ref{ex:Hopi-CVC-ni}), the final sounds in each root are highlighted by keeping them in black text. (Recall that a hyphen separates morphemes, as in [{so}{m}{-ni}] `tie-\textsc{fut}'.)
+
+ \protectedex{ \ea \et{Verb roots that alternate}\label{ex:Hopi-CVC-ni} %\citet[p. 246]{Jeanne:1982}
+
+\begin{tabular}{l ll ll ll ll}
+     &\multicolumn{2}{l}{\textsc{nonfut}}    &\multicolumn{2}{l}{\textsc{fut}}   \\
+    a. &\textit{soma}&[\tcg{som}{a}] ~ ~ &\textit{somni} &[\tcg{so}{m}\tcg{-ni}] &`tie'\\
+    b. &\textit{so'a} &[\tcg{soʔ}{a}]  &\textit{so'ni} &[\tcg{so}{ʔ}\tcg{-ni}]  &`die.\textsc{pl}'\\
+\end{tabular}
+\z }
+
+We see that these verbs have both a vowel-final allomorph and  a consonant-final allomorph —  [soma] and [som] `tie'. The vowel-final allomorph is used at the end of a word while the consonant-final allomorph is used before the \textsc{fut} suffix. 
+
+If this alternation is a general phonological pattern, we expect that every verb would follow this pattern. But this is not the case. Some verbs only have vowel-final forms, highlighted in (\ref{ex:Hopi-CVCV-ni}). 
+
+ \protectedex{ \ea \et{Verb roots that don't alternate }\label{ex:Hopi-CVCV-ni} %\citet[p. 248-249]{Jeanne:1982}
+
+\begin{tabular}{lllllll}
+     &\multicolumn{2}{l}{\textsc{nonfut}}   &\multicolumn{2}{l}{\textsc{fut}}   \\
+     a.&\textit{maqa}&[\tcg{maq}a] ~ ~ &\textit{maqani}&[\tcg{maq}a\tcg{-ni}] &`give'\\
+     b.&\textit{öki}&[\tcg{ʔœk}i]   &\textit{ökini} &[\tcg{ʔœk}i\tcg{-ni}] &`arrive.\textsc{pl}'\\
+\end{tabular}
+\z }
+
+We have an interesting situation: Some CVCV verbs show the V$\sim$0 alternation, but others do not. The only way to tell whether a verb has the V$\sim$0 alternation is to hear the two forms and remember that the verb alternates. 
+
+Whether a verb alternates or not cannot be determined by any phonological property of the verb. In cases like this, linguists will talk about {\glspl{lexical class}}\is{lexical class|(} —  classes of words with a phonological behavior that must be memorized for that class. Fluent speakers of Hopi have learned which verbs show the alternation and which ones do not. When learning a language with lexical classes, students must simply memorize which class a word belongs to.  Fortunately, it is often the case that there is one lexical class that is larger than any of the other classes. Once learners know the common pattern, the focus  shifts to remembering which words are different, learning which words are in which of the small classes.
+
+The advantage of lexical classes is that once you know what the alternations are that define a class, when you learn a new word, you may also have a clue about its class because of its behavior. And we know the different forms to use in different contexts. For instance, in Hopi, once a verb root is identified as an alternator, we know to use a form without the final vowel when the \textsc{fut} suffix is attached. The learning challenge is to remember which items belong to the alternating lexical class.
+
+\qa{In Chapter \ref{ch:ingredients} \sectref{sec:ZC-lexical-class-completive}, we saw that Zenzontepec Chatino\il{Zenzontepec Chatino!lexical classes|(}\is{lexical class!in Zenzontepec Chatino|(} has at least three different prefixes to mark the \textsc{completive}:
+
+\begin{tabular}{lllll}
+    {[ŋɡu-]} &\textit{in}   &[{ŋɡu}-\tcg{tõõ}] &`\textsc{completive}-stand'\\
+{[ŋɡʷī-]}& \textit{in} &[{ŋɡʷi}-\tcg{tʲẽẽ}]  &`\textsc{completive}-carry'\\
+{[ŋɡa-]} &\textit{in} &[{ŋɡa}\tcg{tāá}] &`\textsc{completive}-give'
+\end{tabular}\medskip
+
+\textit{Does  Zenzontepec Chatino have lexical classes to show \textsc{completive}?}
+}
+
+\begin{answerbox}{Here's our answer}{}
+It looks like Zenzontepec Chatino has lexical classes, where the classes each have a different \textsc{completive} prefix. The alternative would be that there is some phonological property which determines which prefix is used. But when we look at the different verbs to which the prefixes are attached (including those  in Chapter \ref{ch:ingredients} \sectref{sec:morph-analysis-testing}), we see that there are verbs with the same initial consonant in the different classes, and verbs with the same vowel. So the sounds don't appear to provide clues for which prefix to use. Prefix choice must be memorized for each verb, the hallmark of lexical classes.\il{Zenzontepec Chatino!lexical classes|)}\is{lexical class!in Zenzontepec Chatino|)}\is{lexical class}
+\end{answerbox}
+
+
+\subsection{Phonological vs. morpho-phonological alternations}
+
+This section extends the concept of alternations —  morphemes with more than one allomorph —  to alternations occurring within a lexical class.
+
+\is{alternation!phonological}Alternations driven by complementary distribution are \textit{\glspl[format=textib]{phonological alternation}} because the alternations make a word conform to the general phonological properties of a language, properties that we've established in our understanding of the distribution of sounds in a language.
+
+\is{alternation!morpho-phonological}Regular alternations restricted to a lexical class are \textit{\glspl[format=textib]{morpho-phonological alternation}}. The \textit{morpho-} part refers to the alternation being restricted to a lexical class; the \textit{phonological} part tells us that the alternation can be characterized phonologically (such as the relation between the presence and absence of a vowel). So morpho-phonological alternations are phonological alternations that take place in a lexical class, a learned subset of the words of the language. In Hopi, the V$\sim$0 alternation is a morpho-phonological alternation.
+
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:paradigm-alternation}
+
+ The task here is to examine some affixes in your language to search for alternations in the affixes or in the roots to which the affixes attach. 
+ 
+Start with your answer to the Language Exploration on p. \pageref{mylang:paradigms}, showing a paradigm in your language. There are three steps in this task.
+
+\begin{enumerate}
+    \item Add three more roots to the paradigm, making sure that each begins or ends with a different sound.  (Tip: If your paradigm uses prefixes, you want different sounds at the start of the roots; if your paradigm uses suffixes, you want different sounds at the end of the roots.)
+    \item Add the correct form of the affix(es) in your paradigm to each of those roots.
+    \item Do any roots alternate to accommodate the affix? Or do any affixes alternate to accommodate the roots? List the allomorphs.
+\end{enumerate}
+ 
+ If you have found allomorphs, you have found an alternation. If not, there may be no alternation. On the other hand, there may be an alternation with a sound or sound class you haven't considered yet. 
+ \end{mylangbox}
+
+
+\subsection{Analyzing alternations}
+In our discussion to this point, you may have identified some clues to finding an alternation. 
+
+\is{alternation!analysis|(}\is{analysis!alternation|(}You can start with known complementary distribution and distributional patterns  because  distribution  often results in alternations when morphemes are combined into words. Knowing the patterns of your language means you can test what happens when the morphology could create a form that doesn't meet the phonological requirements of the language.
+
+You can also  observe your language, to spot a pair of words that seem like they are morphologically related, yet subtractive analysis results in more than one allomorph for a particular morpheme. 
+
+If you find either of these in your language, you may have found an alternation to explore.
+
+You may have recognized the steps to figuring out the dimensions to an alternation —  what sounds alternate, what features stay the same, whether there is a critical context. These steps may be familiar to you from earlier chapters —  they are essentially the same steps used in identifying the dimensions of variation in Chapter \ref{ch:variation}, of distribution in Chapter \ref{ch:distribution-only}, and of complementary distribution in Chapter \ref{ch:complementary-distribution}. These steps are summarized in Figure \ref{ex:alternation-statements}.
+
+When you work through  Figure \ref{ex:alternation-statements}, it should feel fairly familiar. The step of identifying classes of sounds by similar features and determining which features are different was introduced with our discussion of variation in Chapter \ref{ch:variation} and has been used throughout the subsequent chapters. Figuring out  the context for a pattern is familiar not only from looking at variation but also from finding complementary distribution in Chapter \ref{ch:complementary-distribution}. Using features to identify classes began in Chapter \ref{ch:signals} and is used in every kind of phonological analysis. The challenge with alternation is integrating these several different types of analysis, but the types themselves are familiar.
+
+\begin{figure} \caption{Determining the dimensions of alternation} \label{ex:alternation-statements}
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/Alternation.png}
+\end{center}
+\end{figure} 
+\is{alternation!analysis|)}\is{analysis!alternation|)}
+
+\section{Putting morpho-phonological alternations together}\label{sec:morpho-phono-alternations}
+
+Hopi has another morpho-phonological alternation, an alternation between long and short vowels —  a VV$\sim$V alternation. In this section, we see how the VV$\sim$V alternation interacts with the morpho-phonological V$\sim$0 alternation and with the phonological  [ʐ]$\sim$[ʂ]  alternation —  three alternations that interact with each other.
+
+\subsection{The Hopi alternation between VV and V}
+
+Hopi vowels can be either long or short. Interestingly, verb roots with long vowels can also be members of the V$\sim$0 {lexical class}. 
+
+That said, we might expect a verb like \textit{aasi} [ʔaːsi] `wash hair' to show up in the future as [{ʔaːs}\tcg{-ni}]. But no. What we see is [{ʔas}\tcg{-ni}] —  not only is the final vowel missing, but the long vowel is missing as well, and there is a short vowel in its place.  The allomorphs are [ʔaːsi] and [ʔas] `wash hair'. See the examples in (\ref{ex:Hopi-CVVCV-but-CVC-ni}).
+
+ \protectedex{\ea \et{Vowel length alternations}\label{ex:Hopi-CVVCV-but-CVC-ni} % \citet[p. 246]{Jeanne:1982}
+
+\begin{tabular}{l ll ll ll}
+     &\multicolumn{2}{l}{\textsc{nonfut}}   &\multicolumn{2}{l}{\textsc{fut}}   \\
+   a.   &\textit{aasi}&[ʔaːsi]&\textit{asni}&[ʔas\tcg{-ni}]    &`wash hair'\\
+    b.   &\textit{mooki}&[moːki] &\textit{mokni} &[mok\tcg{-ni}]  &`die'\\
+\end{tabular}
+\z }
+
+If we simply add the \textsc{future} suffix \textit{-ni} [-ni] to [ʔaːsi], we expect *[ʔaːsi{-ni}], a CVVCVCV sequence. That is incorrect for [ʔaːsi], but it is exactly the right thing with some verbs, as seen in (\ref{ex:Hopi-CVVCV-ni}). 
+
+ \protectedex{ \ea \et{Suffixes and verb roots with long vowels, no alternations}%, \citet[p. 248]{Jeanne:1982}}
+ \label{ex:Hopi-CVVCV-ni}
+
+\begin{tabular}{l ll ll ll}
+     &\multicolumn{2}{l}{\textsc{nonfut}}   &\multicolumn{2}{l}{\textsc{fut}}   &  \\
+     a. &\textit{tuuva}&[tɯːva]  &\textit{tuuvani}&[tɯːva-ni]    &`throw away'\\
+     b. &\textit{peena}&[peːna]  &\textit{peenani}&[peːna-ni]    &`write'\\
+\end{tabular}
+\z }
+
+We conclude that the VV$\sim$V alternation is morpho-phonological, just like the V$\sim$0 alternation. And we also see that a single word can participate in both morpho-phonological alternations at the same time. (You might have noticed that the long vowel appears in an open syllable and the short vowel appears in a closed syllable. This is often the case with VV$\sim$V alternations, but it is not the case in Hopi, since Hopi has long vowels in closed syllables.) 
+
+Just for fun, we next take a  quick look at forms that participate in \textit{three} alternations at once —   both of the morpho-phonological alternations, VV$\sim$V and V$\sim$0, as well as the familiar phonological alternation, [ʐ]$\sim$[ʂ] illustrated in example (\ref{ex:Hopi-s/z-complementary-distribution}). 
+
+\begin{trythisbox}
+    \textit{Try this.} Before reading further, what do you think will happen with such words? (Our answer is in the next section. But think about it first.)
+\end{trythisbox}
+
+\subsection{Three alternations in the same word!}
+
+In this section, we show that all three alternations, VV$\sim$V and V$\sim$0, and [ʐ]$\sim$[ʂ], can be found in the same word. To do this, we introduce another way morphology works, \textit{\glspl[format=textib]{compound}}.\is{compound!in Hopi|(}
+
+\newpage
+In addition to adding affixes to roots, Hopi words can be made by combining two nouns into a single word. The resulting word type is called a compound (in this case, a compound noun). The Hopi word for `crow' is \textit{angwusi} [{ʔaŋwɯs}{i}], and the word for `feather' is \textit{masa} [masa]. In \textit{angwusmasa} [ʔaŋwɯs{masa}] `crowfeather'  %\\%Hill p. 28, 
+we see compound nouns where the first noun is a bird name —  \textit{angwusi} [{ʔaŋwɯs}{i}] `crow'  —  and the second noun is \textit{masa} [masa] `wing, feather'.  
+
+Sometimes when  two nouns are compounded in Hopi, we see a V$\sim$0 alternation: There is a final vowel when the noun stands alone, but that vowel is missing in the middle of the compound. We see this  with the final vowel of \textit{angwusi} [{ʔaŋwɯs}{i}] `crow', which is missing in \textit{angwusmasa} [{ʔaŋwɯs}{masa}] `crowfeather'. The same pattern is also seen with the final [o] in \textit{koyongo} [{kojoŋ}{o}]  `turkey', missing in the middle of \textit{koyongmasa} [{kojoŋ}{masa}] `turkey  feather'.%Hill$+$ 155
+
+With bird names that have a long vowel, we see both  the V$\sim$0 alternation at the end of the noun and the VV$\sim$V alternation in the first syllable, (\ref{ex:Hopi-r-s-z-VV-V-alternations}). Consider the word \textit{kyaaro}  `parrot'. The word has a long vowel by itself, but when it appears in a compound, \textit{kyarmasa}  `parrot wing', the final [o] is missing (the V$\sim$0 alternation) and the first vowel is short [a], not long [aː] (the VV$\sim$V alternation). 
+
+Now, if you haven't picked up on it already, notice the last consonant in \textit{kyaaro}  `parrot'. It is spelled \textit{r}. Remember from our earlier discussion that in Hopi writing, \textit{r} corresponds to both sounds [ʐ]~\sim~[ʂ], sounds that are in complementary distribution with each other (\sectref{sec:Hopi-cd}). As shown by the words  (\ref{ex:Hopi-r-s-z-VV-V-alternations}), we find the [ʐ]~\sim~[ʂ] alternation in words that have both the  V$\sim$0 alternation  and the VV$\sim$V alternation, three alternations in one word: [ʐ] is found at the beginning of syllables and [ʂ] at the end of syllables. The alternating consonant is exactly what the complementary distribution pattern leads us to expect.
+
+ \protectedex{\ea \et{V$\sim$0, VV$\sim$V, and [ʐ]$\sim$[ʂ] alternations in one word!} 
+\label{ex:Hopi-r-s-z-VV-V-alternations}
+
+ \begin{tabular}{llllll ll}
+
+a.   &\textit{kyaaro}&[\tcg{kʲaː}{ʐ}\tcg{o}] &`parrot'   \\&\textit{kyarmasa}&[\tcg{kʲa}{ʂ}\tcg{masa}] &`parrot wing'\\
+ b.   &\textit{tsooro}&[\tcg{ʦoː}{ʐ}\tcg{o}] &`bluebird'   \\&\textit{tsormasa}&[\tcg{ʦo}{ʂ}\tcg{masa}] &`bluebird wing'\\
+\end{tabular}
+\z }
+
+The words in (\ref{ex:Hopi-r-s-z-VV-V-alternations}) suggest that there is no limit on how many alternations can show up in a single word. Alternations are observed if the context is right, and some words contain the contexts for more than one alternation.\is{compound!in Hopi|)}
+
+\begin{mylangbox}{Exploring my language}{}
+
+Does your language have compound nouns or compound verbs? Try to find two.
+
+Note: Compounds\is{compound!neologism}\is{neologism} are very useful if your language needs a word for some novel meaning (a \gls{neologism}). By putting two existing words together, the result fits in with the language's history. Watch out for alternations, so you can be sure to make the appropriate adjustments.
+    
+\end{mylangbox}
+
+\subsection{Dictionaries and lexical classes}
+
+\is{dictionary-making!lexical classes|(}When you encounter lexical classes in your language and are putting together a dictionary,\is{dictionary-making!in Hopi|(} it is very helpful to the user if you figure out a way to consistently show the lexical classes in dictionary entries. Ken Hill and colleagues faced this problem when putting together the entries for \citet{Hill+:1998-Hopi}. Before we continue to morphological alternations (\textit{suppletion}), we digress to briefly explore how the Hopi Dictionary Project handled the lexical class challenge.
+
+Non-alternating roots are listed with their single form, such as non-alternating \textbf{maqa} `give', with a short vowel, and non-alternating \textbf{tuuva} `throw', with a long vowel.
+Alternating verbs are shown with the  symbol | (called a ``pipe'') to indicate that the final vowel can be omitted in certain contexts: Contrast  alternating \textbf{som~|~a} `tie' with non-alternating \textbf{maqa} `give'. Additionally,  a separate entry gives ``\textbf{som-} \textit{comb. of} \textbf{soma}''.%230 maqa; 518 soma.
+
+Alternating roots with long vowels are treated somewhat differently.  Since the dictionary alphabetizes long vowels differently from short vowels, a root that has the VV$\sim$V alternation has two separate entries in the dictionary. Helpfully, each refers to the other, the entry ``\textbf{ööyi} \textit{comb.} \textbf{öy-}'' `get full'  and ``\textbf{öy-} \textit{comb. of} \textbf{ööyi}'' are each found, alphabetized appropriately.%691 throw; ööyi 363; öy- 366
+
+This  convention encodes information about the V$\sim$0 and VV$\sim$V alternations, so that dictionary users can create appropriate words when combining entries with affixes. The dictionary uses other such conventions as well, explained carefully in \citet[xvii-xviii]{Hill+:1998-Hopi}.\is{dictionary-making!in Hopi|)}\is{dictionary-making!lexical classes|)}
+
+\begin{mylangbox}{Exploring my language}{}
+
+Does your language have lexical classes determined by whether sounds alternate? If you have found lexical classes, try one of these.
+
+\begin{enumerate}
+    \item Work on your language description: Make a table for each lexical class, showing how the classes differ, like the two tables in (\ref{ex:Hopi-CVVCV-but-CVC-ni}) and (\ref{ex:Hopi-CVVCV-ni}).  Add a statement describing the pattern for each class. Finally,  list the roots you know that belong to each class. 
+    \item Work on a dictionary entry: Think about ways to show the lexical class alternation in a dictionary entry, and write down entries for a member of each class. What works well? What might be confusing?
+    \item Work on a lesson plan: How would you teach the lexical class  differences to students? Would you start with one pattern, then on another day show them the other pattern? Or would you do both patterns on the same day? Why do you think your method would be effective?
+\end{enumerate}
+    
+\end{mylangbox}
+
+\subsection{Summary}
+
+An important subtext of this discussion of alternations is that each alternation is fairly straightforward by itself. 
+
+With the V$\sim$0 alternation, there is a lexical class whose final vowel is missing when there is a following morpheme in the same word. We saw this with verbs and suffixes and we saw it with nouns and compounding. 
+
+With the VV$\sim$V alternation, in that same lexical class,  VV in an \gls{open syllable}  alternates with V in a \gls{closed syllable}.
+
+Finally, with the [ʐ]$\sim$[ʂ] alternation, we find allomorph pairs where syllable-initial [ʐ]  corresponds to syllable-final [ʂ].
+
+Individually, each pattern is relatively easy to describe and understand. It becomes complicated when we look at word pairs like  \textit{tsooro} [{ʦoː}{ʐ}{o}] `bluebird' and \textit{tsormasa} [{ʦo}{ʂ}{masa}] `bluebird wing', where all three alternations together distinguish the allomorph [{ʦoː}{ʐ}{o}] from [{ʦo}{ʂ}]. Understanding the three  separate alternations shows that the quite disparate allomorphs are related in a regular way.
+
+
+\section{Completing the continuum: Related forms without phonological similarity} \label{sec:suppletion}
+
+\is{suppletion|(}We have looked at phonological alternations, where a phonological pattern is driven by the phonological form. We have also looked at morpho-phonological alternations, where a phonological pattern is driven by a particular morphological context. We now turn to cases where there is no phonological pattern —   everything is driven by the morphology.
+
+In Hopi, if the subject of the verb is either one or two \glspl{actor} ({singular} or {dual}), there is usually no marker added to the verb. When there are three or more actors, a plural suffix \textit{-ya} [-ja] `\textsc{plural.subject}' is added. Examples are given in (\ref{ex:Hopi-pl-sub-ja}): Subtractive analysis shows the final [-ja] in the plural column.
+
+\protectedex{\ea \et{Subject number is marked on verbs if \textsc{plural}} \label{ex:Hopi-pl-sub-ja}
+
+ \begin{tabular}{lllllp{1in}}
+ &\multicolumn{2}{l}{\textsc{singular/dual}}&\multicolumn{2}{l}{\textsc{plural}}\\
+ a.  &\textit{aniwna}&[ʔaniwna] &\textit{aniwnaya}&[\tcg{ʔaniwna}{ja}]  &`raise, perfect'\\%Hill 877
+ b.   &\textit{wuuwa}&[wɯːwa]&\textit{wuuwaya}&[\tcg{wɯːwa}{ja}]  &`think, consider'  \\%Hill 877
+  c.  &\textit{ipwa}&[ʔipwa] &\textit{ipwaya}&[\tcg{ʔipwa}{ja}]   &`take out (plural object)'\\%Hill 877
+ \end{tabular}
+\z }
+
+Once you've figured out the \textit{-ya} [-ja] suffix to mark plural actors, if you hear the verb \textit{pitu} [pitɯ] `arrive', you might reasonably use \textit{pituya} [pitɯja], intending to mean `they arrive'. You would be wrong. The verb \textit{pitu} [pitɯ] `arrive' is unusual in that there is a completely different, unrelated verb form used when the subject is plural. We call this \textit{\gls[format=textib]{suppletion}}. A few examples of  suppletive verbs from Hopi are given in (\ref{ex:Hopi-pl-suppletion}). 
+
+\protectedex{\ea \et{Subject number is marked on verbs} \label{ex:Hopi-pl-suppletion}
+
+ \begin{tabular}{lllllll}
+  &\multicolumn{2}{l}{\textsc{singular/dual}}&\multicolumn{2}{l}{\textsc{plural}}\\
+ a.   &\textit{pitu}&[pitɯ]&\textit{öki}&[ʔœki]   &`arrive'\\%Hill 877
+  b.  &\textit{wunima}&[wunima]&\textit{tiiva}&[tiːva]&`be dancing'\\%Hill 877
+ c.  &\textit{qatu}&[qatɯ]    &\textit{yeese}&[jeːse] &`sit, dwell'\\%Hill 877
+ \end{tabular}
+\z }
+
+The [-ja] suffix leads us to expect forms like *\textit{pituya}  *[pitɯja] when multiple people are arriving; instead Hopi speakers use the word \textit{öki} [ʔœki]. (You may recall from Chapter \ref{ch:distribution-only} \sectref{sec:CV-shorthand} that a * in front of a form means it is not a form used in the language by fluent speakers.) There is no phonological connection between the two forms —   [pitɯ] and  [ʔœki] are unrelated as far as sounds are concerned. We can say the same thing about \textit{vunima} [wunima] and \textit{tiiva} [tiːva] `be dancing'  and about \textit{qatu} [qatɯ]  and \textit{yeese} [jeːse] `sit, dwell'. There is no phonological relation between the singular/dual and plural forms of these verbs.
+
+Reflecting on our discussion of Hopi up to this point,  we can see that there is a continuum in the phonology-morphology interface. At one end, the role of morphology is to put morphemes together and the role of phonology, through distribution patterns, is to ensure that the combination is phonologically well-formed. In the middle of  the interface between morphology and phonology are the morpho-phonological patterns. Morphemes are put together and phonology determines well-formedness within each lexical class. At the other end of the spectrum we find \textit{suppletion}, where the role of morphology is to put morphemes together and there is no role for phonology.
+
+\is{lexical class}In a sense, suppletion  carries lexical classes to the morphological edge. When we encounter suppletive elements, the morphemes have to be memorized individually to know what sounds to use to express a particular  meaning. Both lexical classes and suppletive pairings have to be memorized. With lexical classes, a group of morphemes shares a pattern while with suppletion, there is no pattern.\is{suppletion|)}
+
+
+\begin{mylangbox}{Exploring my language}{}
+
+List examples of suppletion in your language that you know of. Keep adding to the list as you learn more about your language.
+    
+\end{mylangbox}
+
+
+
+\begin{miscbox}{The \textit{domain} of a phonological pattern}{} \label{box:alternations:derived-environments}
+
+\is{domain|(}So far, we have looked at phonological patterns in words. Another way of saying this is that the \textit{domain} for the pattern is the word —  we find the pattern inside a word.  There are other domain types, and each of these categories can be limited to some lexical class.
+
+\begin{itemize}
+    \item \textit{Domain = word.} The pattern holds within words, regardless of internal morphological structure —  that is, you see the pattern whether the context is contained wholely within one morpheme or the context is created when two morphemes come together.
+    \item \textit{Domain = morpheme.} The pattern holds within individual morphemes but does not result in alternations. You may see this kind of pattern referred to as a \textit{\gls[format=textib]{morpheme structure condition}}. In these cases, you can get sequences that violate the pattern if the sequence is created by two morphemes coming together.
+    \item \textit{Domain = derived forms.} A \textit{\gls[format=textib]{derived form}} is a form composed of two or more morphemes. When the domain of a pattern is derived forms, the pattern holds only when the context is created by two morphemes coming in contact. It does not hold within morphemes themselves. You may see this kind of pattern referred to as a \textit{\gls[format=textib]{derived environment condition}}. You don't see this pattern within morphemes themselves, but when two morphemes come together, they may create the appropriate context for the pattern.
+\end{itemize}\is{domain|)}
+\end{miscbox}
+
+
+\section{Other kinds of alternations you might find} \label{sec:other-alternation-types}
+
+There is a lot of exuberance in the way sounds behave when morphemes are combined to make words, sometimes in surprising ways. This section sketches a few of the permutations that languages make use of. You might want to skim the first paragraph of each section, to determine whether the type of pattern discussed is relevant in your language.
+
+\subsection{Let's do it again! Reduplication}\label{sec:alt-reduplication}
+
+\is{reduplication|(}Some morphemes don't have a particular shape of their own that is independent of the stem they are attached to. Instead, they take their phonological form from the stem itself. This general class of ``self-affixation'' is called \textit{\gls[format=textib]{reduplication}}. Examples of one kind of Hopi reduplication are shown in (\ref{ex:Hopi-reduplication}). The base word has a long vowel with a low tone in the first syllable, as in  [{kìː}\tcg{si}] `things that make shade'. (Vowels marked with a \textit{grave accent}, like \textbf{ì} in [\tcg{k}ìː\tcg{si}] have a falling tone in the Third Mesa dialect, going from a higher pitch to a lower pitch; other dialects treat these vowels differently (\citealt[864]{Hill+:1998-Hopi}).)
+
+The \textsc{distributive} \textsc{plural} form of this word is \textit{kiikìisi} [kiːkìːsi]. Subtractive analysis shows us that the prefix is [kiː-], since that is what differentiates [kìːsi] and [kiː\tcg{kìːsi}]. When we look at another word of this class, we might expect the \textsc{distributive plural} to add the prefix [kiː-], but this is not what happens. Instead, with \textit{ùutsi} [{ʔùː}ʦi] `partition', the \textsc{distributive plural} is \textit{uu'ùutsi} [{ʔuː}\tcg{ʔùːʦi}], not *[kiː\tcg{ʔùːʦi}]. Subtractive analysis says the prefix is [ʔuː-], not [kiː-].\is{reduplication|)}
+
+
+\protectedex{\ea \et{One way of making plurals in Hopi}\label{ex:Hopi-reduplication}
+
+\begin{tabular}{ll ll ll}
+   &\multicolumn{2}{l}{singular}&\multicolumn{2}{l}{plural/distributed}\\
+   a. &\textit{kìisi} &[{kìː}\tcg{si}] &\textit{kiikìisi}&[{kiː}\tcg{kìːsi}]&`things that make shade'\\%Hill$+$ 138
+   b. &\textit{ùutsi}&[{ʔùː}\tcg{ʦi}]&\textit{uu'ùutsi}&[{ʔuː}\tcg{ʔùːʦi}]&`partition'\\%Hill$+$ 182
+\end{tabular}\z}
+
+We see that the form of the plural is dependent on the form of the stem —  it is a copy of the first syllable (but without the  tone). Subtractive analysis shows us the syllabic shape of the prefixes; the stem shows us what the segments of each prefix will be. This class of affixation is called \textit{reduplication}. 
+
+Reduplication can take many forms. In Hopi alone, there are several other ways to reduplicate words. For instance, some words that are like \textit{kìisi} and \textit{ùutsi} in having a long initial syllable  have the same kind of reduplicated prefix but when that syllable is added, there is a short vowel in the base word: \textit{leena} [leː\tcg{na}]   `flute' has a long vowel in the prefix —  \textit{leelena}  [{leː}\tcg{lena}] —  but a short vowel in the stem —  [\tcg{leː}le\tcg{na}]. Yet another option is to simply  add a short syllable, as in \textit{kikìipo} [{ki}\tcg{kìːpo}] `\textsc{plural}.attack'. (We hope you are thinking ``more lexical classes in Hopi''.) Hopi also has a number of ways to reduplicate stems that have an initial short vowel. In some languages, reduplication involves suffixation instead of prefixation. (Reduplicated forms  can also have many different meanings. \Gls{plural} and \gls{distributive} are common meanings. In Hopi, \textsc{plural} means 3 or more; \textit{\gls[format=textib]{distributive}} means something like `in multiple places'.)
+
+\begin{mylangbox}{Exploring my language}{}
+
+Does your language make use of reduplication? If you answer ``yes'', list several forms that show the pattern —  or patterns, putting each different pattern type in its own list.
+    
+\end{mylangbox}
+
+\subsection{Are all phonological word components morphological? }\label{sec:alt-empty-morphs}
+
+\is{augment|(}\is{dummy syllable|(}Hopi has several short words that end with the syllable [hɯ] which is not present when the word is suffixed: \textit{soohu} [soːhɯ] `starlight' but \textit{sootu} [soːtɯ] (not *[soːhɯtɯ]) `starlight.\textsc{plural}'. Subtractive analysis might suggest suffixes [-hɯ] and [-tɯ]. The meanings indicate that  [-tɯ] means `\textsc{plural}' —  there is both a change in meaning and in form. But what about [-hɯ]? There is no meaning attached to this syllable.
+
+\protectedex{\ea \et{Meaningless syllables} \label{ex:Hopi-hu}%Hill$+$875
+
+\begin{tabular}{ll ll ll}
+    &orthography    &IPA    &gloss\\%Hill p. 875
+    a. &\textit{kiihu} &[\tcg{kiː}{hɯ}]&`house'  \\
+     &\textit{kii'at}&[kiː-ʔat]&`his/her house' &(\textit{not} [\tcg{kiː}{hɯ}-\tcg{ʔat}])\\
+     b.&\textit{pöhu}&[\tcg{pœ}{hɯ}]&`road'\\
+     &\textit{pö'at}&[pœ-ʔat]&`his/her road'&(\textit{not} [\tcg{pœ}{hɯ}-\tcg{ʔat}])\\
+\end{tabular}
+\z }
+
+Some languages, and Hopi appears to be one of them, avoid words that are ``too short''. Languages differ in what ``too short'' can mean: In Hopi it appears to be a single syllable (whether a \gls{heavy syllable} or a \gls{light syllable}). Languages also deal with this limitation in different ways. Some languages simply do not have monosyllabic words. It looks like Hopi speakers attach a phonological syllable to monosyllabic nouns. When a suffix is added, the word is disyllabic without the extra syllable, so the additional syllable need not be added. 
+
+Stems with two or more syllables are long enough that there is no need to augment their length. 
+
+\protectedex{\ea \et{Longer roots don't need \textit{-hu}}
+
+\begin{tabular}{ll ll ll}
+    &\textit{tsoongo} &[ʦoːŋo] &`smoking pipe'&(\textit{not [\tcg{ʦooŋo}{hɯ}])}\\
+    & \textit{tsoongo'at}&[ʦoːŋo-ʔat] &`his/her smoking pipe'\\
+\end{tabular}
+\z }
+
+These added syllables look like morphemes, but don't have any meaning attached to them. They  fulfill a phonological well-formedness condition, not for morphological purposes. So even though they look like morphemes, they are not. If you read about ``dummy syllables'' or ``augments'', it might be referring to this kind of pattern.\is{augment|)}\is{dummy syllable|)}
+
+\subsection{Is there variation with alternation?}
+\label{sec:alt-Hopi-p/v} \label{sec:Hopi-p-v}
+
+\is{variation!alternation|(}\is{alternation!variation|(}Speakers in different social groups sometimes have their own dialect (recall \gls{variation}, discussed in Chapter \ref{ch:variation}). One kind of {variation} is how a particular group uses an alternation. In Hopi, there is a [p]$\sim$[v] alternation that is used differently by speakers depending on their age.
+
+In Hopi, the sound [p] is found after consonants and the sound [v] is found between vowels. This is a morpho-phonological alternation, not the result of complementary distribution. According to \citet{Jeanne:1982}, the [p]$\sim$[v] alternation is found in the speech of all Third Mesa speakers  when either V$\sim$0 (and VV$\sim$V) or reduplication results in the consonant of some morpheme being either intervocalic [v] or post-consonantal [p]. 
+
+With the possessive prefixes, however, we see a generational difference.  The prefix meaning `my' is vowel-final: Adding \textit{i-} [ʔi-] `my' to \textit{sipmasmi} [sipmasmi] `bracelet' gives us \textit{isipmasmi} [{ʔi}\tcg{-sipmasmi}] `my bracelet'. 
+
+The prefix \textit{i-} [ʔi-] `my' ends with a vowel. What happens when it is added to a word that generally starts with [p]? Examples are given in (\ref{ex:Hopi-p-v-old-age-possessive})  and (\ref{ex:Hopi-p-v-young-age-possessive}) to show what older and younger speakers do. 
+
+\begin{trythisbox}
+    \textit{Try this.} Can you find the [p]$\sim$[v] difference between the speech of older and younger people?
+\end{trythisbox}
+
+
+\protectedex{\ea \et{Older speakers}%, \citet[p. 263]{Jeanne:1982}} CONSTRUCTED ITALICS BASED ON HILL$+$ (no initial ' [ʔ])
+\label{ex:Hopi-p-v-old-age-possessive}
+
+\begin{tabular}{lll lll}  
+a.  &`eye'      &\textit{poosi} &[{p}\tcg{oːsi}]\\
+    &`my eye'    &\textit{ivosi}&[\tcg{ʔi}{v}\tcg{osi}]\\
+b.  &`knife'    &\textit{poyo}  &[{p}\tcg{ojo}]\\
+    &`my knife'  &\textit{ivoyo}&[\tcg{ʔi}{v}\tcg{ojo}]\\
+\end{tabular}
+\z }
+
+\protectedex{\ea \et{Younger speakers}%, \citet[p. 263]{Jeanne:1982}} CONSTRUCTED ITALICS BASED ON HILL$+$ (no initial ' [ʔ])
+\label{ex:Hopi-p-v-young-age-possessive}
+
+\begin{tabular}{lll lll}
+a.  &`eye'      &\textit{poosi} &[{p}\tcg{oːsi}]\\
+    &`my eye'  &\textit{iposi}&[\tcg{ʔi}{p}\tcg{osi}]\\
+b.  &`knife'    &\textit{poyo}  &[{p}\tcg{ojo}]\\
+    &`my knife' &\textit{ipoyo}&[\tcg{ʔi}{p}\tcg{ojo}]\\
+\end{tabular}
+\z }
+
+Comparing (\ref{ex:Hopi-p-v-old-age-possessive}) and (\ref{ex:Hopi-p-v-young-age-possessive})  shows us that younger speakers use [p] in all these words. It is only the older speakers who show the alternation. For older speakers, the {Hopi morpho-phonological [p]$\sim$[v] alternation} is relevant whenever morphemes are put together to make words. For younger speakers, the alternation is not relevant  for the possessive prefixes.
+
+There are different lessons from this story. One lesson is that different social communities can use alternations in different ways, contributing to the systematic differences in the way speakers of each community sound —  defining part of their phonology by the alternations they use. 
+
+\is{variation!alternation|)}\is{alternation!variation|)}
+
+\begin{miscbox}{A Mesa dialect difference}{}
+   \citet{Jeanne:1982} and \citet{Hill+:1998-Hopi} focus on Third Mesa Hopi,\il{Third Mesa Hopi!dialect} with brief mention of dialects spoken on the other mesas. Jeanne notes that  Second Mesa Hopi\il{Second Mesa Hopi!dialect} speech is marked by the lack of the [p]$\sim$[v] alternation. Where Third Mesa speech has \textit{hepni}  [\tcg{he}{p}\tcg{ni}]  `will seek', Second Mesa speakers have \textit{hevni} [hevni]. This is another example of variation.\is{variation}
+\end{miscbox}
+
+\subsection{Are alternations limited to segments? }\label{sec:alt-Hopi-stress}
+
+While most of our attention has been on segmental patterns, it is possible for \gls{suprasegmental} properties to be involved in alternations as well. Hopi has a regular stress pattern within words. What this means is that the location of a word's stress is calculated over the word, not over specific morphemes within the word. Consequently, if affixes change the length of the word, the location of the stress may shift with respect to the stem or root on which the word is built.\is{stress!alternation|(}
+
+The essence of the Hopi stress pattern ensures that each word has one stressed syllable. Generally, stress falls on one of the first two syllables of the word. If the first syllable is a \gls{heavy syllable} —  CVV or CVC (remember Chapter \ref{ch:syllables}?) —  it is stressed, as in  \textit{Weenima} [ˈ{weː}.{ni.ma}] (place name) and \textit{pàngqawu'u} [{ˈpàŋ}.{qa.wɯ.ʔɯ}] `say it like that'. (The stressed syllable is marked by a preceding ˈ. Syllables are separated by dots.) Otherwise, stress is on the second syllable, as in \textit{nonani} [g{no}.ˈ{na}.{ni}] `badger' and \textit{kawayom} [{ka}.ˈ{wa}.{jom}] `horses'. Our focus is on regular stress in words with three or more syllables. Stress is rarely found on the final syllable.  This means that in words of two syllables, the first syllable is stressed regardless of the syllable type, as in \textit{sino} [ˈ{si}.{no}] `person' and \textit{Hopìit} [ˈ{ho}.{pìːt}] `Hopis'.
+
+Since stress falls on one of the first two syllables of a word, adding a prefix can change stress in the stem. Stress is on the second syllable, [saː], of the stem \textit{pösaala'at} [{pœ}.ˈ{saː}.{la.ʔat}] `his/her blanket'. 
+
+\protectedex{\ea \et{No prefix, stress on second syllable of stem}  \label{ex:Hopi-stress-shift-saa}
+
+\begin{tabular}{ll ll ll l}
+    &\textit{pösaala'at}&[{pœ}.ˈ{saː}.{la.ʔat}] &`his/her blanket'  %Hill 872
+\end{tabular}
+\z} 
+
+When a CV- prefix is added as in (\ref{ex:Hopi-stress-shift-my-blanket}), stress shows up on the second syllable of the word, as per usual in Hopi. The word's second syllable is the first syllable of the stem, so it looks like the stress shifts. In a way it does, if you focus on the stem alone. But if you look at the whole word, which is the domain\is{domain!stress} of stress, we see that the location of stress is found exactly where we expect it —  on the second syllable when the first syllable is light, as with the prefix [ʔi-] `my'. (Notice we also see the [p]/[v] alternation here. This was discussed in \sectref{sec:Hopi-p-v}.)
+
+\protectedex{\ea \et{CV prefix, stress on first syllable of stem}  \label{ex:Hopi-stress-shift-my-blanket}
+
+\begin{tabular}{ll ll ll l}
+    &\textit{ivösaala}&[{ʔi}.ˈ{vœ}.{saː.la}]&`my blanket' %Hill 872
+\end{tabular}
+\z} 
+
+We know that stress falls on the initial syllable of words which begin with a heavy syllable. So we expect that if a prefix has a heavy syllable, that prefix will be stressed and all syllables in the stem will be unstressed. This is exactly what happens in Hopi, which has CVV prefixes, like [ʔɯ́ː-] `your (sg.)', shown in (\ref{ex:Hopi-stress-shift-your-blanket}).
+
+\protectedex{\ea \et{CV prefix, stress on first syllable of stem}  \label{ex:Hopi-stress-shift-your-blanket}
+
+\begin{tabular}{ll ll ll l}
+
+    &\textit{ùupösaala}&[ˈ{ʔɯ́ː}.{pœ.saː.la}]&`your (sg.) blanket' \\%Hill 872
+\end{tabular}
+\z} 
+
+The Hopi example shows one way that stress patterns and morphological combinations interact. There are many other ways. We included this example as a reminder that there can be interaction and to give some ideas about how to sort out the patterns.\is{stress!alternation|)}
+
+\begin{mylangbox}{Exploring my language}{}
+
+Do you suspect that your language has an alternation involving stress or tone? If you answer ``yes'', list several forms that lead you to this suspicion. These forms can be the beginning of an analysis of a suprasegmental alternation in your language.
+\end{mylangbox}
+
+\subsection{Summary}
+\largerpage
+This section looked at a few of the surprising ways that alternations show up in languages:
+\begin{itemize}
+    \item reduplication in \sectref{sec:alt-reduplication}
+    \item augments (or ``dummy syllables'') in \sectref{sec:alt-empty-morphs}
+    \item variation between older and younger speakers in \sectref{sec:alt-Hopi-p/v}
+    \item  a suprasegmental alternation in \sectref{sec:alt-Hopi-stress}
+\end{itemize}
+
+Alternations show up in a lot of different ways in languages. The sketches here cover only a small fraction of them.
+
+\section{Discussion} \label{sec:alternation-discussion}
+
+We looked at \glspl{alternation} in this chapter, where a morpheme identified by subtractive analysis has two (or more) different forms, or \glspl{allomorph}. Sometimes the different allomorphs are the result of a \gls{phonological alternation}, due to following the phonological dictates of the language —  \gls{complementary distribution}, \gls{syllable} structure, and other distributional patterns. In other cases, the different allomorphs are due to a sound difference that occurs in a context that is, at least in part, morphologically defined, the \glspl{morpho-phonological alternation}. In the case of \gls{suppletion}, the different allomorphs are not related phonologically; we simply memorize which allomorph to use in which context —  a purely morphological alternation. 
+
+
+With your understanding of this chapter, you are equipped to tackle alternations —  the phonological consequences of morphological analysis. You have learned how all the skills developed in this book work together to bring you to this point. You know how to identify and understand  the sounds of your language, their overall distribution in terms of inventories, syllables, and complementary distribution, and how they get put together to make words, through morphemic composition, sometimes with accompanying alternation. By stepping through these different aspects of phonological systems, you have learned the analytic skills necessary for each, and you've seen in this chapter how those same skills are used in  understanding alternation.  The questions we ask to determine which type of alternation we are looking at are summarized in Table \ref{ex:alternations}.
+
+\begin{figure} \caption{Types of alternation} \label{ex:alternations}
+
+\begin{center}
+%DOUBLE CHECK FIGURE\includegraphics[width=\linewidth]{figures/Alternations.png}
+\includegraphics[width=\linewidth]{figures/alternations.pdf}
+\end{center}
+\end{figure}
+
+\subsection{Resolving the puzzle}
+
+We can now see how to resolve the puzzle from the introduction.
+
+\begin{puzzlebox}
+{Is it normal for languages to have two almost-identical morphemes meaning exactly the same thing?} \end{puzzlebox}
+
+We now know that this is a completely normal situation. The two ``almost-identical morphemes meaning exactly the same thing'' are allomorphs, forms which differ from each other phonologically but with no meaning difference. Allomorphs arise due to both phonological considerations (like complementary distribution, syllable structure,  other distributional effects) and morphological considerations (where a lexical class of morphemes follow some phonological pattern that is not general in the language). 
+
+In addition to knowing that this is completely normal, you also know how to carry out an analysis so that you can precisely describe each pattern of allomorphy.  
+
+\subsection{Welcome to the world of alternations!}
+
+We chose to stick with one language in this chapter, to provide a sense of how a whole language fits its sounds and morphemes together. This necessarily limited the types of patterns to those that are found in Hopi. But even if we had used a different language in each section, we could not do justice to the range found in the world's languages.
+
+For segmental alternations, ours in this chapter involved the voiced/voiceless pair [ʂ]$\sim$[ʐ] and the oral labial consonants, [p]$\sim$[v]. Reflecting back on Chapter \ref{ch:signals}, we know that languages have far more than one or two pairs of consonants; Chapter \ref{ch:distribution-only} showed us that not only pairs of sounds (vowels as well as consonants) but pairs of \textit{sets} of sounds can appear in patterns (see, for example, Nakoda voiced and voiceless stops in \sectref{sec:Nakoda-voiced-stop-class}). Any of these can be involved in an alternation —  vowels, consonants, pairs, sets. And, as seen with complementary distribution in Chapter \ref{ch:complementary-distribution}, those sounds or sets can define a context for a pattern as well as define the pattern itself (see, for example, the role of [$+$round] vowels in determining the complementary distribution of labial affricates in Djeoromitxí, in \sectref{sec:Dj-comp-dist-p-pf}).
+
+For suprasegmental alternations, some involve syllable structure like the V$\sim$0 and VV$\sim$V alternations in Hopi. Syllable-based alternations can affect consonants (for example, a C$\sim$0 alternation) or both vowels and consonants (for instance, CC can alternate with CVC). Some involve stress, as we saw with Hopi. Still others involve tone. Essentially, any sounds organized in some way in a language are fair game for alternation, either for the context or for the alternation itself.
+
+With this much variety, identifying and analyzing alternation can feel daunting. But we've worked through the necessary steps already. For phonological background, it helps to know the sounds of our language, the syllables, and complementary distribution. It also helps to understand the morphemes in words, which we get by subtractive analysis. If subtractive analysis shows you that you have an alternating morpheme, the first thing to do is to try to find the same type of affixation or compounding in a word pair \textit{without} alternation, if possible. When there is no alternation, you have a baseline for understanding the relation between roots and affixes. With that in hand, you can then turn to pairs differing by one alternation, to determine properties of that single alternation. Where more than one alternation occurs in a  word, it is easiest to sort out the individual pieces before tackling the complex form. (A word of warning: Languages can be tricky, and it may be difficult or even impossible to find relevant forms without any alternations.)
+
+\subsection{Using my hard-earned knowledge}
+
+ Let's now consider some of the ways that understanding alternations can be used in community language work.
+
+\medskip
+
+\noindent\textbf{Language learning.}\is{language learning|(} Each time a general pattern is learned, there is a leap in what a student can do. If words are taught one at a time, every word is an individual object to be learned, independent of all other words in the language. When a teacher shows how relations within words create relations between words —  the common morphological structures —   then students see the flow of their language fitting together. We know now that morphological structure can be obscured by alternations. With this chapter, a teacher can unravel the sound patterns for their students. Teachers have the skills to differentiate the one-off suppletive forms from the general patterns of alternation. Teachers are able to identify the in-between lexical class patterns as well —  those that appear in one set of words, but not in all words. And so the teacher is better prepared to design class materials.
+
+Where there is an alternation, a teacher might choose to begin with forms which to do not show the alternation, so that students are comfortable with the morphological pattern. Once the general morphology is understood, forms with alternations can be introduced —  a teacher might even present the alternation as a puzzle for their class to figure out. These patterns can be drilled, so that students become automatic in using the patterns. Where appropriate, a teacher might then bring up more affixes that follow the same alternation to make it clear that what the student has just learned will extend beyond  one affix or affix class. With lexical classes, the challenge for students will be to remember which class a word belongs to; once class membership is known, the phonological part is an easy pattern. 
+
+A teacher can play word games with their class in different ways. Students can fill in a word missing from a sentence, where the missing word involves an alternation.  Students can be challenged to change a word or sentence by one morpheme; the teacher can choose the morpheme so that an alternation is introduced.  Students can be challenged to create new words from familiar morphemes —  and get the sounds right because they know the alternation patterns.  The imagination is the only limit on word play of this sort that can enliven the classroom while challenging the students.\is{language learning|)}
+
+
+\medskip
+
+\noindent\textbf{Language resources —  dictionaries, grammars, orthographies.}\is{language resources|(} There is an incredible number of decisions to be made when developing language resources; in this chapter we have introduced the concepts of lexical classes and alternations, two more decision-types, and we have shown how these concepts relate to complementary distribution from Chapter \ref{ch:complementary-distribution}. With these tools, the language worker can make informed decisions about how —  or whether —  to show each in their dictionaries, grammars, and orthographies.
+
+\is{orthography|(}It can be very helpful to have a grammar sketch as part of a dictionary.\is{dictionary-making} Dictionary makers rely on an orthography —  either one that they create or one that already exists. That orthography will treat complementary distribution either phonetically or phonemically.
+
+\is{dictionary-making|(}A grammar sketch can explain what the pattern is and how it is being represented in the orthography and in dictionary entries. The grammar sketch can include a discussion of word formation —  how affixes are put together with roots to make words. This explanation is useful in explaining how polymorphemic words are represented in the dictionary. Alternations can also be included in a grammar sketch, with examples to illustrate the patterns. (It works best to find forms illustrating only one alternation if possible.) The discussion of alternations is a background for explaining how alternations are represented in the dictionary.
+
+Be aware that not everyone will read the grammar sketch or read the explanation of how entries are presented. This creates a risk if the orthographic system is phonemic rather than phonetic, because users will assume that the phonemic orthography represents how words sound. If your language uses a phonemic writing system, you may wish to include reminders  about the pronunciation of words throughout the resource rather than just at the beginning.\is{orthography|)}\is{dictionary-making|)}\is{language resources|)}
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}\is{language documentation and description} If alternations are left out of the description of a language, then the description is difficult to use as a guide to the language. For example, if you had a ``description'' of Hopi that made no mention of the V$\sim$0 alternation, you would be studying about something that wasn't quite Hopi. Your speech would be quite puzzling to fluent speakers.
+
+\begin{miscbox}{Who was it written for?}{}
+    The issue of studying a source that does not directly show how words are pronounced may arise when using materials created by linguists for linguists, not for communities. Many linguistic descriptions, especially from the 1960s onwards, simply assume the concept of \gls{underlying representation}. But you now know that underlying representations are not spoken forms —  they are proposed as a common skeleton from which all spoken forms of a word can be determined. The underlying representations have to be translated back into \glspl{surface representation} to show how they are pronounced —  by adding in sound properties determined by complementary distribution and by alternations. 
+\end{miscbox}
+
+
+\medskip
+
+\noindent\textbf{Language revitalization.}\is{language revitalization} Revitalizing a language may involve nurturing a language based on very few written records —  records that don't do justice to the richness the language enjoyed. When the materials available do not include words for actions or objects that the community wishes to be able to talk about, the community may choose to create new words, i.e. \glspl{neologism}.\is{neologism} Knowing how to put words together by combining morphemes is an important step that was introduced in Chapter \ref{ch:ingredients}; doing so while using the sounds of the language in their correct distribution was discussed in Chapters \ref{ch:contrast} —  \ref{ch:complementary-distribution}. This chapter brings in the last piece: Incorporating any relevant alternations into \gls{polymorphemic} neologisms, so the words sound right. This means that a community can experience rapid vocabulary expansion while sounding more like fluent speakers. Where words are completely missing from the vocabulary, it is possible to propose  new morpheme combinations (or even new morphemes) and combine them in ways that sound natural in the language because alternations are incorporated.
+
+
+
+\medskip
+
+\noindent\textbf{Reading linguist's resources about your language.}\is{linguistic resources} Linguists write a lot about alternations, because it is fascinating to see the many different ways that sounds are related to each other in different languages. The concepts of \gls{underlying representation}, \gls{surface representation}, and \gls{derivation} figure prominently in writings by linguists (or the concepts of \gls{input} and \gls{output}; see \sectref{sec:ur-deriv} for a review of the four terms). The discussion in this chapter gives you some tools for understanding technical writings that assume familiarity with these concepts.
+
+As we have noted, there are some works that present most words in terms of underlying representations (without surface representations), and it is important to understand the allomorphy patterns if you wish to pronounce the words fluently. And you have now learned what is needed in order to do this.
+
+
+\section{Conclusion}
+
+Descriptions of languages may refer to alternations; by working through this chapter, you have an understanding of what an alternation is in general. You also understand the details of  several specific alternations in Hopi.
+
+Through this, you  now have different tools to use in understanding the specifics of alternation in your language. You know that you start with morphemic analysis and that you  need to identify patterns of complementary distribution. With that background, you are in position  to determine whether a pattern of complementary distribution affects the pronunciation of individual morphemes, leading to allomorphs. You know that this kind of pattern is called a \gls{phonological alternation}.
+
+You know that some alternations between sounds are not purely phonological, but occur only in certain morphological contexts. So if you discover a morpheme with different pronunciations, and see that the differences are not due to complementary distribution, you do not give up in despair. Rather, you  look systematically at the morphology of your language to determine the contexts where the pattern occurs and does not occur. Sometimes these are morphological, sometimes phonological, and sometimes both: You know that a \gls{morpho-phonological alternation} includes elements of both.
+
+And you know that there are suppletive forms, where the alternants are lexical and there is no (morpho-)phonological alternation involved at all.
+
+That is the new information in this chapter. But you also now know that you can bring the skills and strategies that you honed in the previous chapters to the analysis of alternations. You are able to identify the sounds of your language, its syllable structure, the patterns of complementary distribution, and its morphological structure, using the same analytic steps introduced in Chapters \ref{ch:ingredients} —  \ref{ch:complementary-distribution}, and  then, with this background, you are able to turn those same skills to understanding alternation in your language.
+% \printbibliography[heading=subbibliography,notkeyword=this]
+
+\end{document}
+

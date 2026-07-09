@@ -1,0 +1,1387 @@
+
+%\newcommand{\cyword}{lihimka}
+
+%\ilas{Observations, not rules/restrictions/constraints, esp. in introductions.}
+
+\ilas{Kevan: Maybe move this up to signals, syllables, variation, morphemes}
+
+\ak{TODO find stress related phonotactics related to syllable weight}
+
+\noindent{\textbf{\ilas{Conventions throughout book}}}
+
+\ilas{\begin{enumerate}
+    \item Use bolding in each chapter to highlight sounds that we want the reader to pay attention to. The first time it is used in each chapter, include a footnote saying that the key sounds are bolded to make them more obvious here and elsewhere. (We don't want to do this just once in the book in case some readers don't read the whole thing.)
+    \item Check throughout for symmetry in bold and italic headings.
+    \item Keep in mind -- sections/subsections no more than 2 pages long. Bite-sized sectioning.
+    \item Form of data entries: italics for orthography, IPA in square brackets, italicized square brackets for IPA that we created based on sources, until we can check it with author, glosses in single quotes. Use `quote', not 'quote' (check code to understand.).
+\end{enumerate}}\vspace{10pt}
+
+
+\begin{miscbox}{Useful conventions}{}
+\da{Alice, you can delete this or incorporate this as you see fit. It may be irrelevant to you. I had it in Ch 6 (complementary distribution) but think it isn't needed there any more.}
+
+ In (\ref{ex:Nakoda-plosives-table}), we adopted some shorthand conventions to show where in words the voiced and voiceless consonants are found.  The letter V (typically capitalized) stands for ``vowel'' while the letter C (not ``c''.) stands for ``consonant''. The symbol \# indicates a word boundary. Finally, the underscore \underline{~ ~ ~} shows where the sound of interest is located. 
+ 
+ Putting these parts together, when you see ``\#\underline{~ ~ ~}'', you can interpret it as ``at the beginning of a word'',  also called \textit{word-initial position}. The \# marks the edge of a word;  the \underline{~ ~ ~} marks the location of the sound of interest, and immediately follows the \#, so the sound of interest immediately follows the edge of the word. The only way for that to be true is if  the consonant is at the start of the word.
+
+ It's useful to be aware of these conventions if you have access to a linguist's description of your language -- many linguists use these same conventions.
+
+ \end{miscbox}
+ 
+
+\noindent	\textbf{Here’s a puzzle.} Djeoromitxí is a Jabutí language spoken in Northwest Brazil. Suppose there’s a language worker working with archival data of Djeoromitxí. One day, she found a data containing a word list that may of may not belong to Djeoromitxí. The data did not contain any metadata, so she couldn’t rely on metadata to figure out what language the data is about. From the word list, she found a word [kanta]. Djeoromitxí has [k], [n], [t], and [a] sounds, so she could not tell from the sounds whether the word belongs to Djeoromitxí or not. However, as soon as she saw the word, she said “Aha, this is not Djeoromitxí data.”
+
+%Two languages, Ōlelo Hawai'i (Hawaiian language) and Kamsá, both include the sounds /a/, /e/, /i/, /l/, and /m/ in their phoneme inventories. These sounds combine to make words in each language:   [lei] `lei, garland, wreath' is a word in Ōlelo Hawai'i and [alma] `soul' is a word in Kamsá.\footnote{\slp{guessing this is a loanword from Spanish--just double-checking that it follows the native phonotactics of Kamsá?} \da{Alice, can we get a Kamsá word that is not likely a loanword?}} However, [alma] cannot be a word in Ōlelo Hawai'i and [lei] cannot be a word in Kamsá, even though the sounds making up these words are part of each language. % This means that the sound sequences themselves are perfectly fine, pronounceable combinations. 
+
+\begin{puzzlebox}
+{How did she figure out that the word [kanta] does not belong Djeoromitxí?}
+\end{puzzlebox}
+
+The answer is that she would have figured it out by looking at the way the sounds are combined. There is a unit called a \textit{syllable} that is bigger than a sound but is smaller than a word. Each language has a different way of combining sounds into a syllable, so it is possible to figure out if a word belongs to a language or not by analyzing the word into syllables. The language worker would have known that Djeoromitxí sounds are combined into a syllable by following either one of the two patterns: (1) a consonant and a vowel get combined to form a syllable, or (2) if there’s no consonant in front of a vowel, a vowel itself stands alone as a syllable. With the knowledge, she would have tried analyzing the word [kanta] into syllables that match the patterns. [k] and the first [a] can be combined into a syllable [ka] and [t] and the second [a] can be combined into another syllable [ta]. Nevertheless, a sound [n] cannot be formed into a syllable following the specified pattern — the sound does not have a vowel to be combined with, and it cannot stand alone as a syllable either as it is not a vowel. Therefore, she would have gotten to a conclusion that the word [kanta] does not belong to Djeoromitxí.
+
+% It would have been even clearer for her if she knew that Kamsá syllables can be formed with a consonant, a vowel, and another consonant, unlike Djeoromitxí. In Kamsá, it is possible that [k], [a], [n] sounds combine into a single syllable [kan]. Kamsá also has the two syllable types that Djeoromitxí has (i.e., (1) a consonant plus a vowel, and (2) just a single vowel), so it is also possible that the sounds [t] and [a] get combined into [ta]. The syllables, [kan] and [ta], can be combined into the word [kanta]. If she followed these steps, she would have been very confident that the word [kanta] belongs to Kamsá but not to Djeoromitxí.
+
+Syllable is the fourth major component of a language's unique phonology, along with variation, contrast and distribution. Generally speaking, syllables consist of a vowel and optional consonant(s) before and/or after the vowel. However, possible syllable structures vary by languages. We saw that Djeoromitxí attests only two syllable structures, a consonant plus a vowel or just a vowel, but there are languages that show far more variety in syllable structures than Djeoromitxí. In this chapter we will explore what a syllable is and how syllable structures can differ by languages. We will also learn how to analyze words into syllables.
+
+% However, the examples from Djeoromitxí and Kamsá illustrate that possible syllable structures can differ by languages. [kan] is a possible syllable in Kamsá, but it is not in Djeoromitxí. In this chapter we will explore what a syllable is and how syllable structures can differ by languages. We will also learn how to analyze words into syllables. 
+
+%The answer is that every language has allowable sound sequences, and other sequences that are not allowed by the structure of the language. %The sequence [alma] is not an acceptable sequence of segments in Ōlelo Hawai'i, and the sequence [lei] does not fit  the rules for combining segments in Kamsá.\footnote{Make sure ``segment'' is defined in chapter 2.} 
+%In Ōlelo Hawai'i  vowel sequences are allowed, such the [ei] sequence in [lei], but adjacent consonants are not allowed,  so the [lm] sequence in [alma] is not permitted given the structure of Ōlelo Hawai'i.  Kamsá differs from Ōlelo Hawai'i on both counts. Consonant sequences are common in Kamsá, allowing  [alma], but  vowel sequences do not occur, and so  words like [lei] are not found in Kamsá. %Ōlelo Hawai'i does not have the vowel sequence restriction, so [lei] is an acceptable sound sequence in the language.
+
+% These examples %from Ōlelo Hawai'i and Kamsá 
+% demonstrate that sounds do not  combine freely in languages. Generalizing about the allowable and unallowable sequences leads to statements that characterize words that are in alignment with the patterns of the language. Generalizations that restrict sound sequences are called \textit{phonotactics}. Phonotactics are the third major component of a language's unique phonology, along with sounds, and variation.
+
+%, and the restrictions are called \textit{phonotactic constraints}.
+%As illustrated from the Ōlelo Hawai'i and Kamsá examples, phonotactic constraints differ by language. A sound sequence allowed in one language may not be allowed in another language. 
+%The phonotactics of a language provide a deeper understanding of the words of a language. It is useful to know how to analyze the phonotactics of a language if you are interested in learning about the language, even if you are not a phonologist.
+
+
+% A draft before revision
+% Ōlelo Hawai'i, or Hawaiian language, has /l/, /i/,   /m/, /k/ and /a/ in its sound inventory, but the sequence [\cyword]  can’t be a word in Ōlelo Hawai'i. Similarly, Chukchansi Yokuts has /p/, /u/, and /a/ in its sound inventory, but the sound sequence [pua] can’t be a word in Chukchansi Yokuts. Interestingly, the sound sequences [\cyword] is a word in Chukchansi Yokuts (\citealt{Collard:}) and the sound sequence [pua] is a word in Ōlelo Hawai'i (\ilas{source}). This means that the sound sequences themselves are perfectly fine, pronounceable  combinations. Then why can’t [\cyword] be a word in Ōlelo Hawai'i and [pua] be a word in Chukchansi Yokuts?
+	
+% The answer is that the sound sequences [\cyword] and [pua] do not fit  permissable sound sequences in Ōlelo Hawai'i and Chukchansi Yokuts, respectively. Every language has its own restrictions for creating acceptable sound sequences. In Ōlelo Hawai'i, consonant sequences are not allowed at all. Because of this restriction, [\cyword] cannot be an acceptable sound sequence in Ōlelo Hawai'i. The consonant sequence [mk] is not allowed in Ōlelo Hawai'i. Chukchansi Yokuts does not have the consonant sequence restriction, so [\cyword] is an acceptable sound sequence. On the other hand, Chukchansi Yokuts has a vowel sequence restriction. No vowel sequences are allowed in Chukchansi Yokuts, so [pua] cannot be an acceptable sound sequence in the language. The vowel sequence [ua] cannot occur in Chukchansi Yokuts. Ōlelo Hawai'i does not have the vowel sequence restriction, so [pua] is an acceptable sound sequence in the language.
+
+% The examples from Ōlelo Hawai'i and Chukchansi Yokuts demonstrate that sound segments, even when they are in the phoneme inventory of a certain language, do not combine freely. There are certain restrictions applied to create a sound sequence allowed in a language. The study investigating these restrictions is called \textit{phonotactics}, and the restrictions are called \textit{phonotactic constraints}.
+
+% As illustrated by the Ōlelo Hawai'i and Chukchansi Yokuts examples, a sound sequence allowed in one language may not be allowed in another language. That means that the phonotactic constraints differ by language: phonotactics contribute to the unique phonology of a language. That makes it very useful to understand what phonotactics are and know how to analyze the phonotactics of languages if you are interested in learning about certain languages, even if you are not a phonologist.
+
+%As syllable structure is closely connected to phonotactics, we will look into syllable structures as well. Once the syllable structure and phonotactics are covered, we will look at the actual cases where such knowledge is applied in language works.
+
+
+% \ilas{Last paragraph of the ``Here's a puzzle'' section:} Syllables are the third major component of a language's unique phonology, along with contrast and variation. In this chapter, we explore  ... We discover ...
+\medskip
+
+\noindent \textbf{Here’s our promise.} After reading this chapter, you will be able to understand the concept of \textit{syllables}. You will also be able to analyze a language’s syllables by looking at language data. In addition, you will be able to see if a word can possibly belong to a language or not by analyzing the word's syllable structure as illustrated in the puzzle above. Moreover, you can use your knowledge and analytic skills to enhance language teaching/learning experience, create a dictionary with a better organization, develop an orthography system that better represents your language’s syllables, and be more effective in documenting your language. 
+
+These applications, and more, are discussed at the end of the chapter. Now let’s get started with our exploration of syllables.
+
+\begin{enumerate}
+    \item why do syllables matter? \\
+    -- teaching/learning: Sam \& Kevan -- long words, can break words apart\\
+    -- stress or accent \\
+    -- borrowing words -- understand adjustments that are made as those necessary to fit syllables of one's own language -- or, if not, recognize words as foreign due to syllable structure\\
+    -- creating words -- fit syllable structure of language
+    -- understanding linguistic literature
+    \item syllable structure -- onset, nucleus, (C)V; rime, coda -- defining and identifying parts \\TRANSITION: how do you identify the parts in a language? -- into ``syllabification how-to''
+    \item language specific constraints (e.g., onset-required, no-coda allowed, limits on what can be a coda)
+    \item syllabification how-to
+    \item stress systems? syllable weight (heavy vs. light, closed vs. open) (CV= light, open; CVV = heavy, open; CVVC = heavy, closed) CVC -- closed, can be heavy or light, depending on the way the language works)
+    \item how knowing about syllables can benefit language works (see the top list; we can brainstorm more too)
+\end{enumerate}
+
+% \noindent \textbf{Promises}
+
+% After reading this chapter, ...
+% \begin{itemize}
+% \item as a general reader, you would be able to…
+% \begin{enumerate}[a.]
+%     \item tell if a sound sequence can be a word in a language or not
+%     \item identify foreign/borrowed words by analyzing their sounds
+% \end{enumerate}
+
+% \item As a language learner/teacher, you would be able to…
+
+% \begin{enumerate}[a.]
+%     \item anticipate where a learner is likely experience difficulty, by comparing the phonotactics of the  language of instruction and those of the language being learned
+%     \item use phonotactic knowledge to aid in developing a curriculum sequence from easy to difficult words to pronounce %if you are a teacher, you will be able to better sequence the curriculum and/or teaching material by anticipated difficulty.
+%     \item explain why some sound sequences are not allowed in the language being learned%. If clear explanations are given, it would be much easier for students to remember disallowed sound sequences.
+% \end{enumerate}
+
+
+
+% \item as a lexicographer, you would be able to…
+% \begin{enumerate}[a.]
+%     \item better organize the structure of the dictionary
+%     \item  analyze which sound sequences are allowed and which sound sequences are not %in the language that you are planning to work on, and you can use that information to plan out the structure of the dictionary.
+% \end{enumerate}
+
+
+
+% \item as someone working on orthography development, you would be able to…
+% \begin{enumerate}[a.]
+%     \item develop an orthography system that better represents your language’s phonotactics and syllable structures
+% \end{enumerate}
+
+
+% \item as someone working on language documentation, you would be able to…
+
+% \begin{enumerate}[a.]
+%     %\item anticipate what you will be able to document and what not by reading existing literature for the language to be documented, if there’s any
+%     \item analyze  sound sequences into syllables and figure out the documented language’s phonotactic constraints from your documentation
+%     \item explain the documented language’s syllable structure and phonotactic constraints 
+%     \item understand literature on your language that is discussing syllables and phonotactics
+%     \item understand whether a word is likely to have been borrowed into your language from a language with different phonotactics
+% \end{enumerate}
+% \end{itemize}
+
+% Do any of the above items sound useful to you? Then let’s begin investigating phonotactics and syllable structures.
+
+\section{Introduction: What is a syllable?}\label{sec:what-is-a-syllable}
+
+From the puzzle we learned that [ka] and [ta] can be legitimate syllables in Djeoromitxí while [n] and [kan] are not, even though [n] is part of the Djeoromitxí’s sound inventory. That makes us wonder, what exactly is a syllable?
+
+A syllable is a linguistic unit that is bigger than a sound but is smaller than a word. We can combine sounds to create a syllable or divide a word into syllables. For example, we can combine [k] and [a] to create a syllable [ka] or divide a Djeoromitxí word [takahõ] into three syllables [ta], [ka], and [hõ]. Nevertheless, we can’t just combine any sounds nor can divide a word in a haphazard way. There are specific patterns that each language has for its syllables, so you need to find the patterns and follow them. One general rule of thumb is that syllables are composed of one vowel and optional consonant(s) before and/or after it.
+
+% \ak{To be more concrete, add examples. Instead of stating stuffs, show the stuffs. (use words from the language puzzle}
+
+% \ak{in revision, consider changing the order of the two sentences above; continue discussing syllable -> comparison to another chapter}
+
+% \ak{below paragraphs need to be revised once the subsections are completed}
+
+In the following sections we explore various syllable structures attested by different languages. We will see that each language has its own patterns for combining sounds into syllables. We will also learn how linguists analyze syllables into sub-parts and offer generalizable explanations to diverse syllable structures.
+
+We first turn to syllable structures that are simpler and more commonly found to discuss basics of syllable structure in section \ref{sec:syllable-basics}. Next we introduce more complex yet interesting syllable structures and show how we can analyze such structures to produce generalizable explanations in section \ref{sec:syllable-generalizations}.
+
+\section{Syllables with simple structures}\label{sec:syllable-basics}
+
+In this section, we see some simple syllable structures from Djeoromitxí, a Jabutí language spoken in Northwest Brazil, in the state of Rondônia on the Brazil-Bolivia border (de Castro, 2012). With the examples from Djeoromitxí, we discuss what the basic requirements of syllables are. We also identify sub-parts within syllables and define them with the terms linguists use. Lastly, we learn how to divide bigger units (e.g., phonological words) into syllables. 
+
+% \ak{show readers how to syllabify Djeromixí words in steps}
+
+\subsection{Djeoromitxí syllable structure}\label{sec:Djeoromitxí-syllable}
+
+Djeoromitxí has a fairly simple syllable structure. Its syllables can have either of the two forms: a single vowel (shortened as V) or a consonant and a vowel (shortened as CV). The example below shows the Djeoromitxí words and their syllable structures. The dots in IPA transcriptions show the syllable boundary.
+
+\protectedex{\ea \et{Djeoromitxí words and their syllable structures (de Castro, 2012)} \label{ex:Djeoromitxí-syllables}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{djiri}   &[d͡ʒi.ɾi]    &‘child’    &CV.CV \\
+    b.  &\textit{hau}     &[ha.u]     &‘lizard’   &CV.V \\
+    c.  &\textit{oo}      &[o.o]      &‘wind’     &V.V \\
+\end{tabular}
+\z }
+
+We can see that all the syllables in the examples are either V (a single vowel) or CV (a consonant and a vowel). [o] and [u] from (\ref{ex:Djeoromitxí-syllables}a) and (\ref{ex:Djeoromitxí-syllables}c) are V, and [d͡ʒi], [ɾi], and [ha] from (\ref{ex:Djeoromitxí-syllables}b) and (\ref{ex:Djeoromitxí-syllables}c) are CV.
+
+Generally speaking (not just in Djeoromitxí, but in other languages as well), a vowel (or a combination of vowels) is a necessary part of a syllable. Linguists refer to the vowel (or the combination of vowels) as \textit{nucleus} of the syllable.\footnote{The plural of \textit{nucleus} [nukliəs] is \textit{\glspl{nucleus}} [nukliai].} In Djeoromitxí, a vowel in each syllable is considered as nucleus of the syllable. For example, the nucleus of Djeoromitxí syllable [o] (from (\ref{ex:Djeoromitxí-syllables}a)) is the vowel ‘o’, and the nucleus of the syllable [\tcg{h}a] (from (\ref{ex:Djeoromitxí-syllables}c)) is the vowel ‘a’.
+
+The nucleus is the most sonorant part of the syllable.\footnote{\textit{Sonorant} sounds are the sounds that are resonant and continuous, produced without obstruction in the vocal tract. Vowels, nasals, glides, and liquids are considered sonorant sounds. See \ref{ch:signals} for further details.} In general, it is a vowel or a combination of vowels that makes up the nucleus, but in some languages, it is possible that sonorant consonants take the nucleus position.
+
+Syllables can have one or more consonant(s) before the nucleus. Any consonant(s) before the nucleus is called \textit{onset}. Djeoromitxí syllables can have one consonant before the nucleus. That one consonant is the onset. Take the syllables [d͡ʒi] and [ɾi] (from the word [d͡ʒi.ɾi]) for instance. Both syllables have one consonant before the nuclei, [d͡ʒ] and [ɾ]. [d͡ʒ] is the onset of the syllable [d͡ʒ\tcg{i}] and [ɾ] is the onset of the syllable [ɾ\tcg{i}].
+
+
+Even though it is not present in Djeoromitxí, there can be one or more consonant(s) after the nucleus. The consonant(s) is called \textit{coda}. Djeoromitxí syllables do not have coda, but many other languages have syllables with coda. For example, the word [kanta], which we saw from the puzzle in the beginning, has a syllable [kan]. [k] is the onset, [a] is the nucleus, and [n] is the coda of the syllable. 
+
+
+There is also a special term for nucleus plus coda. It is called \textit{rime}\footnote{You might see rime spelled as rhyme sometimes. When referring to a part of a syllable, it is more common to spell it as rime.}. In the syllable [kan], [an] is the rime of the syllable.
+
+
+Nucleus is a necessary part in all syllables, while onset and coda are not. It is possible that a syllable has only nucleus, but it is not possible that a syllable has only onset or coda. In some languages, onset can be also required. In some languages, coda can be prohibited. Djeoromitxí is one such example. Djeoromitxí syllables do not have coda in any case.
+
+\qa{\begin{enumerate}
+    \item Can you identify onsets and nuclei from the syllables within the following Djeoromitxí words? (The syllable boundaries are given as dots.)\label{qa:Djeoromitxí-syllable}
+
+    \begin{tabular}{ll ll ll ll}
+    a.  \textit{uhiri}       &[u.hi.ɾi]    &‘alligator’  \\
+    b.  \textit{kõaka}       &[kõ.a.ka]    &‘head’  \\
+    c.  \textit{takahõ}      &[ta.ka.hõ]   &‘stone, gravel’   
+    \end{tabular}
+    
+\end{enumerate}
+
+
+% }
+% {
+
+\medskip
+\ilas{ANSWER BELOW TO BE AT BACK OF CHAPTER; LEFT HERE FOR BETA READER'S CONVENIENCE.}
+\medskip
+
+\begin{enumerate}
+    \item 
+\end{enumerate}}
+
+\subsection{Syllabifying Djeoromitxí words}
+
+In the previous subsection, we saw that Djeoromitxí words can be divided into syllables with either of the two structures: V or CV. The process of dividing words into syllables is called \textit{syllabification}. In this subsection, we will learn how we can syllabify words with Djeoromitxí examples.
+
+
+\subsubsection{Syllabifying [d͡ʒiɾi]}
+\ak{make this into three smaller sections: one covering [d͡ʒiɾi], one covering [hau], and one covering [oo]; introduce a bit more complicated explanations at a time.}
+
+Let's see one of the examples from (\ref{ex:Djeoromitxí-syllables}) once again below, this time without syllabification.
+
+\protectedex{\ea \et{Djeoromitxí example (without syllabification; de Castro, 2012)} \label{ex:Djeoromitxí-syllables-wo-syllabifcation}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{djiri}   &[d͡ʒiɾi]   &‘child’ \\
+\end{tabular}
+\z }
+
+We’ve already seen how this word is syllabified, but we haven’t seen how the syllabification is done. So here, let’s suppose that we don’t know how this is syllabified and try to do the syllabification step-by-step.
+
+When trying to do the syllabification, the first thing you need to do is to identify all the vowels in the word you’re trying to syllabify. In the word [d͡ʒiɾi], there are two vowels: [i] and another [i] ([\tcg{d͡ʒ}\textbf{i}\tcg{ɾ}\textbf{i}]). These vowels would stand as nuclei of syllables.
+
+Once identifying vowels is finished, it’s time to connect consonants to the vowels. Let’s identify the consonants this time. There are two consonants in the word [d͡ʒiɾi]: [d͡ʒ] and [ɾ]. Now let’s connect the consonants with the vowels. [d͡ʒ] only has one adjacent vowel, the first [i], so we can safely connect those two to get [d͡ʒi]. On the other hand, [ɾ] has two adjacent vowels: the first [i] and the second [i]. Now the question is, where do we put [ɾ] - with the first [i] or the second [i]?
+
+In a situation like this, you can check if there’s any word that ends in a consonant in the language. You can refer to any language resources available (e.g., dictionary, grammar books) to find words ending in a consonant. If there’s any such case, it means that a syllable can have coda in the language. If it is difficult to find such a case, it is less likely that the language has a syllable with coda. Let's try finding words that end in a consonant in Djeoromitxí from the previously shown examples.
+
+\protectedex{\ea \et{Djeoromitxí words (without syllabification; de Castro, 2012)} \label{ex:Djeoromitxí-syllables-wo-syllabifcation2}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{djiri}    &[d͡ʒiɾi]     &‘child’ \\
+    b.  &\textit{hau}      &[hau]      &‘lizard’ \\
+    c.  &\textit{oo}       &[oo]       &‘wind’ \\
+    d.  &\textit{uhiri}    &[uhiɾi]    &‘alligator’ \\
+    e.  &\textit{kõaka}    &[kõaka]    &‘head’  \\
+    f.  &\textit{takahõ}   &[takahõ]   &‘stone, gravel’   
+\end{tabular}
+\z }
+
+We can see that no word in the example ends in a consonant. As the number of words in the example is limited, we cannot know for sure whether Djeoromitxí does not have a word ending in a consonant. Nevertheless, from the fact that all the words in the example end in vowels, we can figure out that the language favors words ending in vowels. Then, there’s a high probability that Djeoromitxí favors syllables without coda.
+
+Another thing we can check is whether there's any word-medial consonant cluster in the language. If there's such a case, it is more likely that the language has syllables with coda. However, if there's none, it is likely that the language does not have syllables with coda. Let's look at the example we have once more. We can see that there's no consonant cluster in any of words. Therefore, we can be more certain that Djeoromitxí syllables do not have coda.
+
+Yet another thing we can do is to refer to other people's description/intuition on the language's syllable structure. There can be resources describing the language's syllable structure. For example, de Castro (2012) describes the syllable structure of Djeoromitxí. It states that there are only two types of syllable in Djeoromitxí: V (a verb) and CV (a consonant and a verb). Based on this description, we can verify that the language does not have syllables with coda. Also, we can refer to fluent speakers' intuition on their language. We can ask fluent speakers to pronounce the word in question (i.e., [d͡ʒiɾi]) and see how they break the word. The place they break the word would mark the syllable boundary. If they break the word into [d͡ʒi] and [ɾi], it would be [d͡ʒi.ɾi], or if they break the word into [d͡ʒiɾ] and [i], it would be [d͡ʒiɾ.i]. 
+
+Now, we can return to our question - where should we put [ɾ], with the first [i] or second [i]? Through several processes we found that Djeoromitxí syllables do not have coda. If a coda is not allowed, we cannot put [ɾ] with the first syllable. Then the only possible option is to put [ɾ] with the second [i] to make it an onset of the second syllable.
+
+\da{Maybe comment on the prevalence of CV syllables over VC syllables leads many to assume VCV is syllabified V.CV without discussion -- maybe here or later in the chapter, like in the section on using the knowledge for when you read literature on you language.}
+
+After connecting consonants and vowels, we can check whether there are any consonants that are not connected to any vowel. In our case, all the consonants are connected to the vowels. (i.e., [d͡ʒi] and [ɾi]) As there’s no consonant left over, the syllabification is done. The final outcome of the syllabification is [d͡ʒi.ɾi].
+
+% \ak{move to hard-earned knowledge section.}
+% Generally speaking, in a situation like this, it is more likely that the consonant combines with the following vowel (in this case, the second [i]) to become an onset. In general, the onset position is more favored than the position after a nucleus. There are many languages where onsets are required for their syllables, but there is no language that is known to require the consonant after the nucleus. Also, there are languages in which syllables cannot have a consonant after the nucleus, but there is no language in which syllables cannot have an onset. Therefore, there is more chance that the consonant takes up an onset position.
+
+\qa{\begin{enumerate}
+    \item Can you syllabify the following Djeoromitxí words by following the steps explained above?\label{qa:Djeoromitxí-syllable} 
+    % \ak{consider using match when creating comprehension checks.}
+
+    \begin{tabular}{ll ll ll ll}
+    a.  \textit{hotõ}      &[hotõ]       &‘grandfather’  \\
+    b.  \textit{takahõ}    &[takahõ]     &‘stone, gravel’ \\
+    c.  \textit{bzirukuku} &[bziɾukuku]  &‘water’
+    \end{tabular}
+    
+\end{enumerate}}{
+\begin{enumerate}
+    \item 
+\end{enumerate}}
+
+\subsubsection{Syllabifying [hau]}
+
+Now let's see another Djeoromitxí word.
+
+\protectedex{\ea \et{Djeoromitxí example (without syllabification; de Castro, 2012)} \label{ex:Djeoromitxí-syllables-wo-syllabifcation}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{hau}   &[hau]   &‘lizard’ \\
+\end{tabular}
+\z }
+
+Let’s syllabify this word by following the steps previously described. The first thing we should do is to identify all the vowels from the word. There are two vowels in the word: [a] and [u]. This time, the vowels are adjacent to each other, without any intervening consonant. In the previous section, we learned that nucleus can be either one vowel or a combination of vowels. This means that there are two potential ways of syllabifying the word: 1) [a] and [u] as nuclei of two separate syllables or 2) [au] as a nucleus of one syllable. How do we decide between these two?
+
+One thing we can check in this case is whether one of the vowels can be stressed separately or not. If one of them can be stressed separately, they are nuclei of two separate syllables. If not, it is likely that the vowel combination works as a nucleus of a single syllable. In our case, we can check whether [a] or [u] can be stressed separately. The following is the data found from de Castro (2012).
+
+\protectedex{\ea \et{Djeoromitxí example (with stress; de Castro, 2012)} \label{ex:Djeoromitxí-syllables-wo-syllabifcation}
+
+\begin{tabular}{ll ll ll ll}
+    a.  \textit{hau}	[haˈu]	‘lizard’
+\end{tabular}
+\z }
+
+We can see that [u] is stressed separately in the data. This means that [a] and [u] are separate nuclei for two different syllables.
+
+Another thing we can check is other people’s description/intuition. Similarly to the previous case, we can refer to existing resources (e.g., grammars, dictionaries, etc.) to find out if the language allows a vowel combination to become a nucleus or not. We can also get help from fluent speakers of the language with their intuition. We can ask them to pronounce several words containing vowel combinations in a very slow way and see if they pronounce the vowel combinations in one step or two. Or we can ask them to break up the words into smaller pieces and see if they break up the words in between the vowel combinations or not.
+
+We found that the vowels [a] and [u] belong to two distinct syllables with the first check. Then we can proceed to the next step, which is to find consonants. In the word [hau], there is only one consonant, [h]. 
+
+Next we can connect the consonant with a vowel. The consonant [h] has only one adjacent vowel, [a], so we can connect those two. There is no consonant left to be connected, which means that the syllabification is finished. The final outcome is [ha.u].
+
+\qa{\begin{enumerate}
+    \item Can you syllabify the following Djeoromitxí words by following the steps explained above?\label{qa:Djeoromitxí-syllable} 
+    % \ak{consider using match when creating comprehension checks.}
+
+    \begin{tabular}{ll ll ll ll}
+    a.  \textit{hõä}       &[hõə]        &‘tapir’  \\
+    b.  \textit{kõaka}     &[kõaka]      &‘head’ \\
+    c.  \textit{hõäbzia}   &[hõəbzia]    &‘capybara’
+    \end{tabular}
+    
+\end{enumerate}}{
+\begin{enumerate}
+    \item 
+\end{enumerate}}
+
+% \ak{just make this as another comprehension check}
+% \subsubsection{Syllabifying [oo]}
+
+% Now it’s your turn. How would you syllabify another Djeoromitxí word, [oo]? Can you try syllabifying the word by following the steps that we learned from the previous two subsections? Pause here for five minutes and try it yourself before reading the next paragraph. If you need a little help, feel free to refer to the previous subsections or a recap of the steps provided below. \\
+
+% \begin{enumerate}
+%     \item Identify vowels
+%     \item See if there are any vowels next to each other. If so, check if the language allows a vowel combination to be a nucleus by following the steps below: \\
+%     \ak{}
+%     -- See if one of the vowels can be stressed separately \\
+%         -- If it is possible, each vowel is a nucleus for a separate syllable. \\
+%         -- If not, the vowel combination itself can be a nucleus for a single syllable.
+%     -- Refer to other people’s descriptions/intuitions
+%     \item Identify consonants
+%     \item Connect consonants with vowels. While connecting, see if there are any consonants that have two adjacent vowels. If there are any, follow the steps below to decide which vowels to put the consonants with: \\
+%     -- Check if there’s any word that ends in a consonant in the language \\
+%         -- If there’s any, it means that the language allows coda. \\
+%         -- If there’s none, it is highly unlikely that the language allows coda. \\
+%     -- Check if there’s any word-medial consonant cluster in the language \\
+%         -- If there’s any, it is likely that the language allows coda. \\
+%         -- If there’s none, it is unlikely that the language allows coda.
+%     \item Refer to other people’s descriptions/intuitions
+%     \item Check if there’s any consonant that is left unconnected to any vowel \\
+%     -- If there’s any, return to step 4 and try to connect the consonant with an appropriate vowel. \\
+%     -- If there’s none, syllabification is done. \\
+% \end{enumerate}
+
+% Did you try it yourself? How was it? Now let’s try it together and see if we got the same syllabification.
+
+% First step would be to identify vowels from the word. The word [oo] has two vowels: first [o] and second [o]. 
+
+% Next let’s see if there are any vowels that are next to each other. We can see that the two vowels ([oo]) are next to each other. Then we’ll go through several steps to figure out if the vowel combination [oo] is a nucleus of a single syllable or each vowel (first [o] and second [o]) is a nucleus of a separate syllable. For [oo] case, there is no example where either of the vowels gets stressed separately, so there’s a possibility that the vowel combination itself is the nucleus of a syllable. However, as this can be an accidental gap, we need to verify this further with other steps. For verification, we can refer to the description from de Castro (2012) below: \\
+
+% There are no syllabic consonants, no diphthongs, and no long vowels. [...] A word in Djeoromitxí can have one or more syllables, the onset can be filled or not, and the nucleus can only be occupied by a vowel. \\
+
+% The description from de Castro (2012) states that there are no diphthongs and no long vowels, and the nucleus can only be occupied by a vowel. From this statement, we can figure out that the vowel combination [oo] cannot be a nucleus for a syllable. Each vowel (i.e., first [o] and second [o]) is a nucleus for a separate syllable. We can confirm this with fluent speakers of Djeoromitxí, if we know any. We can ask them to pronounce the word very slowly, or ask them to break up the words into smaller pieces and see if they break up the words in between the first [o] and the second [o] or not.
+
+% Next step is to identify consonants. The word [oo] does not have any consonant. Therefore, there is no need for connecting consonants and vowels. As there is no consonant to be connected to vowels, syllabification is done. The final outcome is [o.o]. Did you get the same outcome when you did it by yourself? If not, feel free to go back and check where the difference came about.
+
+\subsubsection{Summary}
+
+In this section, we learned what syllable is and how it is structured. A syllable is a linguistic unit that is bigger than a sound and smaller than a phonological word. It is generally composed of one vowel (or a combination of vowels) and consonants before and/or after the vowel. 
+
+We also learned some special terms linguists use to describe syllable structures. 
+A vowel (or a combination of vowels) in a syllable is called “nucleus”, and the consonant(s) before the vowel is called “onset”. The consonant(s) after the vowel is called “coda”, and “nucleus” and “coda” together is called “rime”. 
+
+Another thing that we learned is how to do syllabification. Syllabification is to divide a phonological word into syllables. We can follow the following steps to do syllabification. 
+
+First, we need to identify vowels from the word you want to syllabify. We should also see if there are any vowels adjacent to each other. If so, we need to check if the language allows a vowel combination to be a nucleus. We can figure this out by checking if one of the vowels can be stressed separately or referring to other people’s descriptions/intuitions. Once we are finished with this, we have all the syllable nuclei from the word. 
+
+Next step is to identify all the consonants. After the identification is done, we need to connect each consonant to one of the nuclei. While connecting, we need to see if there are any consonants that have two adjacent vowels. If there are any, we need to figure out which vowel the consonant should be attached to. We can use the following measures to make the decision: 1) check if there’s any word that ends in a consonant in the language, 2) check if there’s any word-medial consonant cluster in the language, and 3) refer to other people’s descriptions/intuitions.
+
+Finally, we can check if there’s any consonant that is left unattached to any nucleus. If there’s any, we should return to the previous step and connect the consonant to the appropriate nucleus. If there’s none, syllabification is finished.
+
+Different languages can have different syllable structures. We saw two different syllable structures from Djeoromitxí (V and CV), but different languages can show more varied syllable structures. In the next section, we will learn some more about syllables by looking at a language with more complex syllable structures, Tutelo-Saponi.
+
+\begin{mylangbox}{Exploring my language}{} \label{explore:V-CV-syllables}
+    Does your language have both V and CV syllables? Can you list some words that contain each syllable type? 
+\end{mylangbox}
+
+\subsection{Tutelo-Saponi syllable structure}\label{sec:Tutelo-Saponi-syllable}
+
+Tutelo-Saponi () is a language of the Virginia branch of the Siouan family that was historically spoken by tribes and bands of people who lived in what is now Virginia and North Carolina, USA. (Roberts, 2020) In Tutelo-Saponi, syllables are composed of one vowel and zero or more consonants. The examples below demonstrate syllable structures attested by Tutelo-Saponi. 
+
+% \ref{ex:Tutelo-Saponi-syllables}
+\protectedex{\ea \et{Tutelo-Saponi syllable structures (Roberts, 2020; Roberts, p.c.)} \label{ex:Tutelo-Saponi-syllables-1}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &V      &[õ:]         &‘do, make’ \\
+    b.  &CV     &[te:]        &‘die, be dead’ \\
+    c.  &CVC    &[hu:k]	      &‘all’ \\
+    d.  &CCVC   &[ste:k]      &‘island’ \\
+   
+\end{tabular}
+ \ak{ask Corey about the vowel length and see if I should add words with short vowels} \\
+ \ak{it seems like there are phonemic difference between long vowels and short vowels; would it be better to just replace this section with another language? (e.g., Nakoda?)}
+\z }
+
+The examples above show four different syllable types: V, CV, CVC, and CCVC. We already saw the first two syllable structures from Djeoromitxí, but the third and the fourth syllable structures are newly introduced here As we briefly mentioned in the previous section, syllables can have a consonant after the nucleus. This consonant is called “coda”. In (\ref{ex:Tutelo-Saponi-syllables-1}c) and (\ref{ex:Tutelo-Saponi-syllables-1}d), [k] is the coda of the syllable. Not all the languages attest syllables with coda, but there are many languages that have syllables with coda. Djeoromitxí is an example of the former, while Tutelo-Saponi is an example for the latter.
+
+Another thing to notice is that the example (\ref{ex:Tutelo-Saponi-syllables-1}d) contains two consonants in an onset position. Unlike Djeoromitxí, Tutelo-Saponi syllables can take up to two consonants in the onset position. From this difference we can see that what’s allowed in the onset position can differ by languages.
+
+% The examples above show four different syllable types: V (\ref{ex:Tutelo-Saponi-syllables-1}a), CV (\ref{ex:Tutelo-Saponi-syllables-1}b), CVC (\ref{ex:Tutelo-Saponi-syllables-1}c), CCVC (\ref{ex:Tutelo-Saponi-syllables-1}d). Here we can spot two differences between Tutelo-Saponi and Djeoromitxí syllables. First, Tutelo-Saponi syllables can have a consonant after the nucleus (i.e., vowel) unlike Djeoromitxí syllables as demonstrated by (\ref{ex:Tutelo-Saponi-syllables-1}c, d). Second, Tutelo-Saponi syllables can have more than one consonants at the onset (i.e., before vowel) position while Djeoromitxí syllables can have only one consonant at the onset position (cf. (\ref{ex:Tutelo-Saponi-syllables-1}d) vs. (\ref{ex:Djeoromitxí-syllables}b, c)).
+
+% Let's discuss the first difference in depth. We observed from the examples that Tutelo-Saponi syllables can have a consonant after the nucleus, unlike Djeoromitxí syllables. Linguists call this consonant (or any consonants after the nucleus in a syllable) as \textit{coda}. In (\ref{ex:Tutelo-Saponi-syllables-1}d), [k] is the coda of the syllable. Linguists have a special term for nucleus plus coda. The combination of nucleus and coda is called \textit{rime}. In (\ref{ex:Tutelo-Saponi-syllables-1}d), [e:k] is the rime of the syllable.
+
+% \ak{make a note that we'll not discuss rime in the main section, but state that you might find the term from literatures discussing your language. Maybe discuss poetry as potential application of rime in the hard won knowledge section.}
+
+
+% \ak{try relating the discussion with language works/applications}
+
+% You can see that Tutelo-Saponi words can be composed of just one vowel, as in \ref{ex:Tutelo-Saponi-syllables-1}a. We can tell from this example that it's possible for Tutelo-Saponi syllables to be just composed of a single vowel (V). The example \ref{ex:Tutelo-Saponi-syllables-1}b demonstrates that Tutelo-Saponi words can be created with a consonant and a vowel. As it is generally the case that each syllable has one or more vowels in it, it would be more natural to think of [te:] as one syllable, rather than to syllabify it as [t] and [e:]. Then we can state that Tutelo-Saponi syllables can be in a CV (consonant-vowel) form. We can also find a word that has a consonant, a vowel, and then another consonant in \ref{ex:Tutelo-Saponi-syllables-1}c. As there is only one vowel in this example as well, we would syllabify it as CVC (consonant-vowel-consonant), rather than to syllabify it as C.V.C, CV.C, or C.VC. Similarly, in \ref{ex:Tutelo-Saponi-syllables-1}d, we would syllabify it as a single syllable CCVC (consonant-consonant-vowel-consonant).
+
+% From the examples above, we learned three things about the Tutelo-Saponi syllables. First, it is possible that a Tutelo-Saponi syllable only contains a vowel (e.g. (\ref{ex:Tutelo-Saponi-syllables-1}a)). Second, Tutelo-Saponi syllables can have a consonant before (e.g. (\ref{ex:Tutelo-Saponi-syllables-1}b)) or after the vowel (e.g. (\ref{ex:Tutelo-Saponi-syllables-1}c)). Lastly, Tutelo-Saponi syllables can have two consonants before a vowel (e.g. (\ref{ex:Tutelo-Saponi-syllables-1}d)). Until now we've observed four possible syllable structures for Tutelo-Saponi: V, CV, CVC, and CCVC. We want to know if these are the only possible syllable structures in Tutelo-Saponi. Let's look at some more examples from Tutelo-Saponi below.
+
+% \ref{ex:Tutelo-Saponi-syllables}
+\protectedex{\ea \et{Tutelo-Saponi words (Roberts, 2020; Roberts, p.c.)} \label{ex:Tutelo-Saponi-syllables-2}
+\begin{tabular}{ll ll ll ll}
+    a.  &[akˈstéh]   &‘cheek’ \\
+    b.  &[ĩ:kʃe:]	   &‘he/she laughs (verb), laugh (noun)’ \\
+    % c.  &CCVC   &[lut͡ʃkĩ́k]   &‘to wrench’ \\
+\end{tabular}
+\z }
+
+The examples above shows the words with more complicated structures. Both of them contain more than one vowel, and the vowels are separated by multiple consonants. We can figure out from these facts that the words are composed of multiple syllables. How do we know where the syllable boundaries are when there are more than one syllable in a word? For instance, how should we syllabify the word [akˈstéh] in (\ref{ex:Tutelo-Saponi-syllables-1}a)? Would it be [a.kˈstéh] (V.CCCVC), [ak.ˈstéh] (VC.CCVC), [akˈs.téh] (VCC.CVC), or [akˈst.éh] (VCCC.VC)?
+
+When there are multiple ways of syllabifying a word as in this case, first thing we can do is to check if there are any candidates that follow the pattern that we've identified from the previous examples. We learned from the previous examples that Tutelo-Saponi syllables can have zero to two consonants before the vowel and zero to one consonant after the vowel. Among the candidates we have, there is only one candidate that follows this pattern: [ak.ˈstéh] (VC.CCVC). In this case, it is natural to conclude that the word [akˈstéh] would be syllabified as [ak.ˈstéh] (VC.CCVC), following the pattern identified from the previous examples. Here we identified a new syllable structure that is possible in Tutelo-Saponi: VC.
+
+Now let's consider the second example, [ĩ:kʃe:]. The word can also be syllabified in several ways. It can be [ĩ:.kʃe:] (V.CCV), [ĩ:k.ʃe:] (VC.CV), or [ĩ:kʃ.e:] (VCC.V). If we check these candidates against the patterns that we've identified previously, we can rule out [ĩ:kʃ.e:] (VCC.V) as we've not seen any Tutelo-Saponi syllable having two consonants after the vowel. The other two candidiates, [ĩ:.kʃe:] (V.CCV) and [ĩ:k.ʃe:] (VC.CV), both follow the patterns identified from the previous examples. What should we do if this is the case?
+
+\ak{TODO: Ask Diana if these are reasonable suggestions \\
+1. Ask native speakers, or rely on one's intuition if he/she is a native speaker \\
+2. See if the language in question prefers one pattern over the other (e.g., a consonant cluster in onset position might be preferred over having a coda) \\
+3. See if there's any phenomenon that works with syllable (e.g., reduplication?) in the language and test with the phenomenon \\
+...Anything else?}
+
+\ak{TODO: ask Corey for more Tutelo-Saponi words in surface forms}
+
+\qa{\begin{enumerate}
+    \item Can you syllabify the following Tutelo-Saponi words? Why did you think they are syllabified in that way? \label{qa:tutelo-saponi-syllable}
+\end{enumerate}}{
+\begin{enumerate}
+    \item 
+\end{enumerate}}
+
+As we saw from the Tutelo-Saponi examples, syllables are combinations of consonants and vowels. Linguists use special terms to refer to the consonants and vowels in a syllable based on their position in the syllable. In general, syllables contain one or more vowels. The vowel(s) is called \textit{nucleus} of the syllable. Any consonant(s) before the nucleus is called \textit{onset} and any consonant(s) after the nucleus is called \textit{coda}. There is also a special term for nucleus plus coda. It is called \textit{rime}\footnote{You might see rime spelled as rhyme sometimes. When referring to a part of a syllable, it is more common to spell it as rime.}. In Tutelo-Saponi word [hu:k], ‘h’  is onset, ‘u:’ is nucleus, ‘k’ is coda, and ‘u:k’ is rime.
+
+% Syllables usually start with a consonant followed by one vowel, giving a CV sequence. The consonant is called the \textit{onset} and the vowel is called the \textit{nucleus}. 
+
+
+\qa{Can you identify the onset, nucleus, coda, and rime in the following Tutelo-Saponi syllables? \label{qa:tutelo-saponi-onset,nucleus,coda,rime} \\
+    \begin{tabular}{lll}
+    a.  &[õ:]    \\     
+    b.  &[te:]   \\     
+    c.  &[ste:k] \\
+    d.  &\ak{TODO: add more examples here} \da{Add glosses; but a comment (percent mark) showing page number and source where each item is found so we can easily check later if there is a question.}
+   \end{tabular}
+
+
+% }
+% {
+
+\medskip
+\ilas{ANSWER BELOW TO BE AT BACK OF CHAPTER; LEFT HERE FOR BETA READER'S CONVENIENCE.}
+\medskip
+
+\begin{enumerate}
+    \item \ak{TODO: write the answer.}
+\end{enumerate}}
+
+Nucleus is the only required part of the syllable. In many languages, onset and coda are optional parts of the syllable. Nucleus is the most sonorant\footnote{\textit{Sonorant} sounds are the sounds that are resonant and continuous, produced without obstruction in the vocal tract. Vowels, nasals, glides, and liquids are considered sonorant sounds. See \ref{ch:signals} for further details.} part of the syllable. It is generally a vowel or a combination of vowels that consists nucleus, but in some languages, it is possible that sonorant consonants take the nucleus position.
+
+In Tutelo-Saponi, both onset and coda are optional. Tutelo-Saponi syllables can 
+
+
+
+% \ak{TODO: leave a footnote about rime and rhyme}
+% \ak{sonority and sonorant consonants - just list them and tell readers to refer to Chapter \ref{ch:signals} for what "sonority" or "sonorant consonants" means}
+
+
+\subsection{The syllable structure of Pareci-Haliti}
+
+\ak{key idea: Paresi-Haliti: explanation of syllable and no-coda constraints \\
+Explanation of syllable, syllable structure, syllabification \\
+QA: syllabification on Paresi-Haliti examples \\
+No syllables with coda in Paresi-Haliti \\}
+
+%examples from p. 11
+Examples from \citet{Brandao:2010} and \citet{Brandao:2014}.
+
+\protectedex{\ea \et{Pareci-Haliti syllable structure (C)V(V)}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &ka.mai    &[ka.mai]      &‘sun’ \\
+        &CV.CVV \\
+    b.  &eˈ.θoa    &[e.ˈðoa]      &‘He fell’ \\
+        &V.CVV \\
+    c.  &ma.ˈna.ha  &[ma.ˈna.ha]   &‘centipede’ \\
+        &CV.CV.CV \\
+    d.  &ˈoi.na    &[ˈui.n\textsuperscript{j}a]  &‘be thirsty’ \\
+        &VV.CV \\
+\end{tabular}
+\z }
+
+\ak{key idea: Kamsá: explanation of different syllable structure \& no diphthongs in nucleus \da{Diphthongs are mentioned in chapter \ref{ch:contrast} (4-05 as of July 7), referring back to this chapter to say that a diphthong is within a single syllable. Please make sure there is a section labeled sec:diphthongs in this chapter.} 
+Explanation of Kamsá’s syllable structure \\
+No diphthongs in nucleus \\
+Codas are allowed \\
+Box: diphthongs vs. vowels + glides? \\}
+
+Examples from \citet{OBrian:2018}.
+
+\protectedex{\ea \et{Kamsá syllable structure (C)(C)\{V,C\}(C)(C)}
+
+%\ak{syllabification was added by me - and I'm unsure about the data (d) - j vs. y and whether ʃ would count as consonant nucleus}
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{kan.ta}    &‘four’ \\
+        &CVC.CV \\
+    b.  &\textit{sto.noj}    &‘behind’ \\
+        &CCV.CVC \\
+    c.  &\textit{u.ta}      &‘two’ \\
+        &V.CV \\
+    d.  &\textit{ʃ.bwa.ya}  &‘hunter’ \\
+        &C.CCV.CV \\
+    e.  &\textit{mal.lajk.(ta)}  &‘very, much’  \\
+        &CVC.CVCC.(CV) \\
+\end{tabular}
+\z }
+
+\ak{key idea: Chol: explanation of different syllable structure \& onset-required constraints \\
+Explanation of Chol’s syllable structure \\
+Onset-required in Chol’s syllables \\
+Box: difference between sound and orthography (Chol’s case; ax vs. [ʔax]) \\}
+
+%examples from p. 46
+Examples from \citet{Alvarez:2011}.
+
+\protectedex{\ea \et{Chol syllable structure (C)CV(C)(C)}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{wiñik}    &[wi.ɲikʰ]    &‘man’ \\
+        &CV.CVC \\
+    b.  &\textit{kpam}      &[kpam̥]      &‘my forehead’ \\
+        &CCVC \\
+    c.  &\textit{mujk}      &[muxkʰ]      &‘navel’ \\
+        &CVCC \\
+    d.  &\textit{ax}        &[ʔax]        &‘a type of fruit’ \\
+        &CVC \\~\\
+\end{tabular}
+
+
+\begin{tabular}{ll ll ll ll}
+    a.  &CV.CVC &\textit{wiñik}    &[wi.ɲikʰ]    &‘man’ \\
+        
+    b.  &CCVC&\textit{kpam}      &[kpam̥]      &‘my forehead’ \\
+         
+    c.  &CVCC&\textit{mujk}      &[muxkʰ]      &‘navel’ \\
+         
+    d.  &CVC&\textit{ax}        &[ʔax]        &‘a type of fruit’ \\~\\
+\end{tabular}
+
+%ak{start from simple ones and then expand more on that}
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{wiñik}    &[wi.ɲikʰ]    &‘man’ &CV.CVC \\
+        
+    b.  &\textit{kpam}      &[kpam̥]      &‘my forehead’ &CCVC\\
+         
+    c.  &\textit{mujk}      &[muxkʰ]      &‘navel’ &CVCC\\
+         
+    d.  &\textit{ax}        &[ʔax]        &‘a type of fruit’ &CVC\\
+         
+\end{tabular}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &\textit{wiñik}    &[wi.ɲikʰ]  &CV.CVC  &‘man’ \\
+        
+    b.  &\textit{kpam}      &[kpam̥]      &‘my forehead’ &CCVC\\
+         
+    c.  &\textit{mujk}      &[muxkʰ]      &‘navel’ &CVCC\\
+         
+    d.  &\textit{ax}        &[ʔax]        &‘a type of fruit’ &CVC\\
+         
+\end{tabular}
+\z }
+
+\ak{key idea: Calunga: Consonant restrictions on coda \\
+Explanation of Calunga’s syllable structure \\
+Coda restricted to [s], [z], [ɻ] in Calunga \\
+}
+
+%examples from p. 91
+Examples from \citet{Byrd:2005}.
+
+\protectedex{\ea \et{ Consonant restrictions on coda ([s], [z], [ɻ])}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &os. ca.ma.no    &[us.ka.ˈmã.nũ]    &‘the men’ \\
+        &VC. CV.CV.CV \\
+    b.  &oz. gum.bo      &[uz.ˈgũm.bu]      &‘(the) days’ \\
+        &VC. CVC.CV \\
+    c.  &ma.vero.         &[ma.ˈviɻ.(u)]      &‘white, milk’ \\
+        &CV.CVC. \\
+        \ak{ask Rosalia if she wants to/can write a box about final vowel deletion/devoicing and how it affects syllabification}
+        %\ak{should I explain the vowel deletion in example (c)?
+        % add another IPA with u and explain in the text}
+\end{tabular}
+\z }
+
+\ak{key idea: Chol - consonant restrictions on complex coda\\}
+
+%examples from p. 47
+Examples from \citet{Alvarez:2011}.
+
+\protectedex{\ea \et{In complex codas, the first consonant is limited to the fricative j [x]}
+
+\begin{tabular}{ll ll ll ll}
+    a.  &ch’ujm.          &[ʧ’uxm̥.]          &‘pumping’ \\
+        &CVCC. \\
+    b.  &tyujb.           &[t\textsuperscript{j}uxb̥]      &‘spit’ \\
+        &CCVCC. \\
+    c.  &ch’ajb.         &[ʧ’axb̥]      &‘to follow a diet’ \\
+        &CVCC. \\
+    d.  &k’ujts.         &[k’uxts\textsuperscript{h}]      &‘cigar’ \\
+        &CVCC. \\
+\end{tabular}
+\z }
+
+\ak{key idea: QA about syllable structure and syllable-related constraints \\
+Below examples will be incorporated into the QA \\}
+
+Examples from \citet{Chacon:2012}.
+
+%examples from p. 45 \& p. 53
+\protectedex{\ea \et{Kubeo  syllable structure (C)V(V)}
+
+\begin{tabular}{ll ll ll ll}
+     a. &hio-i	      &[ˈhio.i]      &‘in the plantation’\\
+        &CVV.V &&\\ 
+     b. &a-be-ako	  &[a.ˈbea.ko]  &‘she never tells’ \\
+        &V.CVV.CV \\
+     c. &'ẽ-awɨ̃	      &[ˈẽɑ̃.wɨ̃]	     &‘it was burnt’ \\
+        &VV.CV\\
+\end{tabular}
+
+\z  }
+
+Examples from \citet{Cumberland:2005}.
+
+%examples from p. 45 \& p. 53
+\protectedex{\ea \et{Nakoda - (C)(C)V(C), no complex coda}
+
+\begin{tabular}{ll ll ll ll}
+     a. &í	      &‘mouth’\\
+        &V. \\ 
+     b. &hí	      &‘tooth, teeth’ \\
+        &CV \\
+     c. &s̆má	  &‘deep’ \\
+        &CCV\\
+     d. &én	      &‘at, to’ \\
+        &VC \\
+     e. &hį́k	  &‘and’ \\
+        &CVC \\
+     f. &s̆tén	  &‘when’ \\
+        &CCVC \\
+\end{tabular}
+
+\z  }
+
+%\ak{I'm not sure about the example below - it seems a little too complicated to be given as QA.}
+
+Examples from \citet{de-jong-Bouereault:2009}.
+
+%examples from p. 75
+\protectedex{\ea \et{Sierra Popoluca - (C)CV(:)(ʔ)(C)(C), onset required}
+
+\begin{tabular}{ll ll ll ll}
+     a. &kɨ:.pi	  &[ˈkɨ:.piʰ]    &‘firewood’\\
+        &CV:.CV \\
+     b. &pak	  &[ˈpakʰ]       &‘bone’ \\
+        &CVC \\
+     c. &hu:tʲ	  &[ˈhu:tʲʰ]     &‘where’ \\
+        &CV:C\\
+     d. &ʔa.sɔʔps.pa    &[ʔa.ˈsɔʔps.paʔ]   &‘it tires me’ \\
+        &CV.CVʔCC.CV \\
+     e. &kruʔj.tʲi	    &[ˈkruʔj.tʲiʔ]     &‘quail’ \\
+        &CCVCC.CV \\
+\end{tabular}
+
+\z  }
+
+\section{Segment-related phonotactic constraints}
+
+\ak{key idea: Mamainde: labials do not occur before certain vowels \\
+/p/ do not occur before /u/, /iu/, or /eu/ \\
+/m/ do not occur before /o/, /ao/, /iu/, or /eu/ \\
+/w/ do not occur before /u/, /o/, or /iu/ (use as comprehension check?) \\
+ \\}
+
+Examples from \citet{Eberhard:2009}.
+
+%examples from p. 58-9
+%\ak{should I include phenetic transcriptions as well? wouldn't it just complicate the examples?}
+%\ak{get rid of underlying forms and try finding orthographic forms instead. get rid of allophonic representations (e.g., ones with b and ɓ) and add footnotes to explain that.}
+
+\protectedex{\ea \et{Mamaindê - /p/ does not occur before certain vowels (/u/, /iu/, or /eu/)}
+
+\begin{tabular}{ll ll ll ll}
+     a. &/\textbf{paa}h/    &[ˈpaah]-[ˈbaah]-[ˈɓaah]   &‘two’\\
+     b. &/\textbf{pau}/	    &[ˈpau]-[ˈbau]-[ˈɓau]      &‘to make dirty’ \\
+     c. &/\textbf{pa}nʔ-tu/ &[ˈpa\textsuperscript{d}nʔdu]-[ˈba\textsuperscript{d}nʔdu]-[ˈɓa\textsuperscript{d}nʔdu] &‘frog: type’ \\
+     d. &/\textbf{po}-tu/	&[ˈpoɾu]-[ˈboɾu]-[ˈɓoɾu]   &‘bird: uirapuro (Pt.)’ \\
+     e. &/\textbf{po}nʔ-tu/ &[ˈpo\textsuperscript{d}nʔdu]-[ˈbo\textsuperscript{d}nʔdu]-[ˈɓo\textsuperscript{d}nʔdu] &‘frog: type’ \\
+     f. &/\textbf{pi}-k\textsuperscript{h}i-tu/	&[ˈpi:k\textsuperscript{h}iɾu]-[ˈbi:k\textsuperscript{h}iɾu]   &‘bird: curió (Pt.)’ \\
+\end{tabular}
+
+\z  }
+
+%\ak{use below as QA?}
+\protectedex{\ea \et{Mamaindê - /m/ does not occur before certain vowels (/o/, /ao/, /iu/, or /eu/)}
+
+\begin{tabular}{ll ll ll ll}
+     a. &/\textbf{ma}mãinsi-tu/	 &[maˈmãintʃiɾu]      &‘the Mamaindê people’ \\
+     b. &/\textbf{mãi}nki-tu/    &[ˈmãiŋgiɾu]         &‘cashew’\\
+     c. &/\textbf{mi}h-tu/       &[ˈmi:ɾ̥u]            &‘rain’ \\
+     d. &/\textbf{mĩ}ni-tu/	     &[ˈmĩːniɾu]          &‘father’ \\
+     e. &/ta\textbf{mu}kʰi-tu/   &[ˈtaˈmu:kʰiɾu]      &‘jungle fowl: jacu’ \\
+     f. &/\textbf{mũ}n/	         &[ˈmũn]              &‘good’ \\
+\end{tabular}
+
+\z  }
+
+
+\ak{consider move the examples below to Chapter \ref{ch:complementary-distribution}, if it's not already there.}
+
+\protectedex{\ea \et{Chajul Ixil - nasal place assimilation}
+
+\begin{tabular}{ll ll ll ll}
+     a. &/n/ → [m] /\_ /p/   &/i-b’an-p/	 &[iˈɓãmpʰ]        &‘it was made’ \\
+     b. &/n/ → [m] /\_ /v/   &/aq’on-vil/    &[ˈʔa.q’õm.ˌbil]  &‘worker’\\
+     c. &/n/ → [ɳ] /\_ /tx/  &/in-txutx/     &[ĩɳ.ˈʈʂuʈʂ]      &‘my mother’\\
+     d. &/n/ → [ɳ] /\_ /x/   &/in-xiab’/	 &[ĩɳ.ˈʂi.aɓ̥̚ ]     &‘my comb’ \\
+     e. &/n/ → [ɲ] /\_ /y/   &/in-yol/       &[ĩɲ.ˈjol̥]        &‘my words’ \\
+     f. &/n/ → [ŋ] /\_ /k’/  &/jank’al/      &[ˈhãŋ.k’al̥]     &‘how much’ \\
+     g. &/n/ → [ŋ] /\_ /k/   &/van-kin/      &[ˈvãŋ.kĩn]       &‘large’ \\
+     h. &/n/ → [ɴ] /\_ /q’/  &/in-q’ab’/     &[ĩɴ.ˈq’aɓ̥̚ ]      &‘my hand’ \\
+     i. &/n/ → [ɴ] /\_ /q/   &/q-itz’in q-atzik/  &[ˈqi.ts’ĩɴˈqa.tsikʰ]   &‘our people’ \\
+\end{tabular}
+
+\z  }
+
+\ak{TODO: find examples for Chicontepec Nahuatl: homorganic glide-vowel sequences or replace with another language}
+
+\ak{make a table with all the possible vowel sequences and show that there are some gaps (e.g., *o...i). see Chapter \ref{ch:complementary-distribution} p. \pageref{ex:Nakoda-grid} for making tables}
+
+\protectedex{\ea \et{Arapaho - i~u vowel harmony}
+
+\begin{tabular}{ll ll ll ll}
+     a. &/cew-i-see/    &\textit{cebísee-}   &‘to walk (along)’\\
+     b. &/oow-i-see/    &\textit{hoowúsee-}  &‘to walk downward’\\
+     c. &/biin-ín/      &\textit{beniinín}   &‘you are giving it to me’\\
+     d. &/nóóhow-ín/    &\textit{nonóóhowún} &‘you see me’ \\
+     e. &/cih/biin/í/   &\textit{cíhbiiní}   &‘give it to me!’ \\
+     f. &/bíxooɜ/í/     &\textit{bíxooxú}    &‘love me!’ \\
+\end{tabular}
+\z  }
+
+%\ak{find another example that's more relevant to phonotactics}
+%\ak{Are these suitable for explaining phonotactics?}
+\protectedex{\ea \et{Yurakare -tA vowel assimilation}
+
+\begin{tabular}{ll ll ll ll}
+     a. &\textit{sibë-të}    &‘something that functions as a house’\\
+     b. &\textit{kojyo-to}   &‘to scratch oneself’\\
+     c. &\textit{ewe-te}     &‘broom’\\
+     d. &\textit{shila-ta}   &‘traditional music and dance’ \\
+     e. &\textit{mashi-ta}   &‘rain’ \\
+     f. &\textit{süyü-ta}    &‘refresh oneself’ \\
+     g. &\textit{ëlu-ta}     &‘to lick oneself’ \\
+\end{tabular}
+\z  }
+
+\ak{Phonotactics and borrowings}
+
+\protectedex{\ea \et{Yurakare foreign consonant and syllable adaptation}
+
+\begin{tabular}{ll ll ll ll}
+     a. &\textit{poɹ̝opesor}  &< Sp. profesor  &‘teacher’\\
+     b. &\textit{pidejo}     &< Sp. fideo     &‘pasta’\\
+     c. &\textit{peɹ̝eha}     &< Sp. fregar    &‘break’\\
+     d. &\textit{kiɹ̝inku}    &< Sp. gringo    &‘white man’ \\
+\end{tabular}
+\z  }
+
+\ak{TODO: find more examples for QA in Yurakare}
+
+
+
+\ea \et{Concepts}
+\begin{enumerate}[a.]
+    \item Syllables
+    \begin{itemize}
+        \item possible and impossible words in some language -- example with a CV or CVC language and words with clusters -- maybe show epenthesis or deletion in borrowed words to emphasize that CCV is not an ok syllable -- or VCC.
+    \item Conceptual: words are composed of sequences of well-formed words
+    \end{itemize}
+    \item Sequences
+    \begin{itemize}
+        \item CC, VCV, etc.
+    \end{itemize}
+\end{enumerate}
+\z
+
+\section{Syllables}
+
+\da{Alice, I forgot the section headings that you'd proposed, so just put some in randomly.}
+
+\section{Sequences}
+
+\section{\ilas{other??}}
+
+
+
+
+\section{Discussion}
+
+\subsection{(a question about syllables in general)}
+
+\subsection{Using my hard-earned knowledge}\label{sec:syllables-use}
+
+
+\da{intro -- see models in other chapters}
+
+\da{The headings below (with the medskip, inindent, and textbf) are ones that are used at the ends of other chapters. Text starts immediately after the bold-faced title, not on a new ling.\\~\\You don't have to have something to say about each of these -- and you can add other topics if you think of them. But this gets you started, and keeps the format the same throughout the book.}
+
+\medskip
+
+\noindent\textbf{Language learning.} 
+
+
+\medskip
+
+\noindent\textbf{Language resources -- dictionaries, grammars, orthographies.} 
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}
+
+\medskip
+
+\noindent\textbf{Language revitalization.} 
+
+
+\medskip
+
+\noindent\textbf{Reading existing resources about your language.} 
+
+\section{Conclusion}
+
+
+
+% \da{Thinking while typing... The word-internal consonant discussion can show how VC*V sequences can support hypotheses about onsets and codas, but the discussion leaves us with a question of where the syllable boundaries are found. The word-internal VV and Vː discussion also can support ideas about whether onsets are required or not. Both leave us with the question of \textit{where are the boundaries inside of words?} I think we want these discussions to be shortened, because the points being made are pretty simple -- making the discussions long makes the ideas seem like they must be complex.}
+
+% However, words like these raise a question: \textit{are the vowels in the same syllable or are they in different syllables?} If they are in a single syllable, we can represent them as [.oo.] `wind' and [.hau.] `lizard', with the dots (.) on each side to show us that these are each one syllable. If they are in two separate syllables, we would separate the vowels with a dot, [o.o] `wind' and [ha.u] `lizard'. How do we know which syllable structure is correct for the language?
+
+% \da{transition needed}
+
+% In section \ref{sec:vv-syllables} in this chapter, we talked about syllables which have a long vowel or a vowel sequence in the nucleus. In order to figure out whether this is possible or not, we can check if there's any vowel sequence or long vowel in the middle of the words. If there's any vowel sequence or long vowel, there is a chance that they can take up the syllable nucleus position. Let’s have a look at some Chol words. This time, we focus on the vowels.
+
+% \protectedex{\ea \et{Chol word list, repeated from (\ref{ex:chol-word-list-a}), (\ref{ex:chol-word-list-b}), (\ref{ex:chol-word-list-c}), (\ref{ex:chol-word-list-d})} \label{ex:chol-word-without-vv}
+
+% \begin{tabular}{lllll}
+% a.  &\textit{wiñik}    &[\tcg{w}i\tcg{ɲ}i\tcg{kʰ}]    &‘man’ \\
+% b.  &\textit{kpam}      &[\tcg{kp}a\tcg{m̥}]      &‘my forehead’ \\
+% c.  &\textit{mujk}      &[\tcg{m}u\tcg{xkʰ}]      &‘navel’ \\
+% d.  &\textit{ax}        &[\tcg{ʔ}a\tcg{x}]        &‘a type of fruit’ \\
+% e.  &\textit{ixik}      &[\tcg{ʔ}i\tcg{ʃ}i\tcg{kʰ}]	&‘woman’ \\
+% f.   &\textit{ok}       &[\tcg{ʔ}o\tcg{kʰ}]	&‘feet’\\
+% g.  &\textit{jiñku}    &[\tcg{x}i\tcg{ŋk}u]    &‘yes, it is’ \\
+% h.  &\textit{bajläm}    &[\tcg{b}a\tcg{xl}ɨ\tcg{m̥}]    &‘jaguar’ \\
+%  \end{tabular}
+
+% \z}
+
+% The words above do not have any vowel sequences nor any long vowels. Based on these words, we can assume that Chol syllables can only have a single short vowel (V) in the nucleus. This aligns with the Chol syllable structure that we've posited in the previous section (repeated below), so there is no need to revise the syllable structure.
+
+% \protectedex{\ea \et{Chol syllable structure, repeated from (\ref{ex:Chol-syllable2})} \label{ex:Chol-syllable3}
+
+%    Chol syllable structure: (C)CV(C)(C)
+
+% \z}
+
+% This time, let's have a look at some Arapaho words. Again, we will try to find any long vowel or vowel sequence from the words.
+
+% \protectedex{\ea \et{Arapaho word list} \label{ex:arapaho-word-with-vv}
+
+% \begin{tabular}{lllll}
+% a.  &\textit{néécee}    &[\tcg{n}ɛ́:\tcg{t͡ʃ}ɛ:]  &‘chief’ \\
+% b.  &\textit{híísi}    &[\tcg{h}í:\tcg{sɪ}]    &‘day’ \\
+% c.  &\textit{hou}      &[\tcg{h}ou]            &‘blanket’ \\
+%  \end{tabular}
+
+% \z}
+
+% All the words in the list contain a vowel sequence or a long vowel. (\ref{ex:arapaho-word-with-vv}a, b) contain long vowels and (\ref{ex:arapaho-word-with-vv}c) contains a vowel sequence. Given these words, it is likely that Arapaho syllables can have a long vowel or a vowel sequence as their nuclei. If a long vowel or a vowel sequence can be a syllable nucleus, it is usually denoted by `VV' in the syllable structure. As Arapaho syllables can have both a short vowel (V) and a long vowel/vowel sequence (VV) as their nuclei, we can write the Arapaho syllable structure as below. As we didn't go through onset tests or coda tests, we cannot make a certain statement about Arapaho onset or coda. The onset and the coda are represented with ellipsis (...) to mark that they are not done yet. 
+
+% \protectedex{\ea \et{Arapaho syllable structure (preliminary)} \label{ex:arapaho-syllable-structure}
+
+%    Arapaho syllable structure: ...V(V)... 
+
+% \z}
+
+% The mere existence of a vowel sequence does not guarantee that the language's syllable can have VV as its nucleus, though. This is because there are cases where a vowel sequence is in fact two separate syllable nuclei. Let's have a look at the Arapaho and Djeoromitxí words below.
+
+% \protectedex{\ea \et{[oo] in Arapaho and Djeoromitxí (repeated from \ref{ex:syllabifying-oo})} \label{ex:arapaho-and-djeoromitxi}
+
+% \begin{tabular}{llllll}
+% a. &Arapaho         &\textit{hó.coo}    &[\tcg{hó.t͡ʃ}oː]    &`steak'\\%14, 114
+% b. &Djeoromitxí     &\textit{o.o}       &[o.o]        &`wind'
+%  \end{tabular}
+
+% \z}
+
+% We've seen these words already, and we know that in Arapaho, a long vowel [oː] is a nucleus for a single syllable [t͡ʃoː] while in Djeoromitxí, a vowel sequence [oo] is split into two separate syllable nuclei (two syllables: [o] and [o]).
+
+% Let's consider the Djeoromitxí and the Paresi-Haliti words below, too.
+
+% \protectedex{\ea \et{[ao] in Djeoromitxí and Paresi-Haliti (repeated from \ref{ex:two-separate-vowels-or-diphthong})} \label{ex:djeoromitxi-and-paresi-haliti}
+
+% \begin{tabular}{lllll}
+% a. &Djeoromitxí     &\textit{baodü}    &[\tcg{β}a.o\tcg{.dʉ}]    &`sloth'\\
+% b. &Paresi-Haliti   &\textit{kaoka}     &[\tcg{'k}ao\tcg{.kɐ}]     &`arrive'
+%  \end{tabular}
+
+% \z}
+
+% Both words have the same vowel sequence [ao], but in Djeoromitxí, it is split into two separate syllable nuclei ([βa] and [o]) while in Paresi-Haliti, it is a nucleus of one syllable ([kao]).
+
+% From the cases shown above, we can learn two things. First, existence of vowel sequences does not mean that vowel sequences can be syllable nuclei. Even though Djeoromitxí words have vowel sequences in them, Djeoromitxí syllables do not have vowel sequences as their nuclei. Second, when there is a vowel sequence, it can be difficult to determine the syllable boundary. This is because a vowel sequence can be syllabified into two ways: a vowel sequence as a nucleus of a single syllable or two separate vowel sounds as nuclei of two syllables. As it is not always straightforward to figure out the syllable boundary, there are some methods that we can use in such cases. The methods will be discussed in the section \ref{sec:syllable-boundary}.
+
+% \ak{@Diana, you can read up to this point. In the upcoming section, I'll explain the methods that can be used to determine the syllable boundary (basically all the things that we discussed today). Next section will be syllabification (which I believe will be brief, as we already discussed figuring out possible syllable structures and syllable boundary). The section after that will be epenthesis/deletion/shortening/lengthening. The following section will be syllable weight and stress, and finally, there will be discussion and conclusion. I really hope that this chapter does not go over 50 pages.}
+
+% \subsubsection{Sonority Sequencing Principle}\label{sec:syllabification-sonority-sequencing}
+
+% \textit{\Gls[format=textib]{sonority}} is a term linguists use to represent how sonorous (or loud, to put it roughly) a sound is relative to other sounds. Linguists established a hierarchy among sounds using the concept of sonority. This hierarchy is called \textit{\gls[format=textib]{sonority hierarchy}} or \textit{\gls[format=textib]{sonority scale}}. Below shows the sonority hierarchy universally accepted by linguists. \citep{Parker:2002}
+
+% \protectedex{\ea \et{Universal sonority hierarchy (minimal version; \citealt{Parker:2002})} \label{ex:universal-sonority-hierarchy}
+
+% \medskip
+
+% \begin{center}
+% \textbf{vowels > liquids > nasals > obstruents}
+% \end{center}
+% \z}
+
+% Vowels are considered the most sonorous while the obstruents are considered the least sonorous. There is a general tendency in the world's languages that the sonority of sounds increase as they get closer to the syllable nucleus, which is the peak of the sonority. This tendency is called \textit{\gls[format=textib]{Sonority Sequencing Principle}}. 
+
+% Sonority Sequencing Principle can be used to determine syllable boundaries, as it dictates how the sounds in a syllable should be aligned. Let's illustrate this with an example from Huehuetla Tepehua. Huehuetla Tepehua is a Totonacan language spoken in Huehuetla, Hidalgo and Mecapalapa Puebla in Mexico. \citet{Kung:2007} Below is a word from Huehuetla Tepehua that contains a consonant cluster.
+
+% \protectedex{\ea \et{A Huehuetla Tepehua word with a consonant cluster} \label{ex:huehue-tepehua-with-consonant-cluster}
+
+% \begin{tabular}{llllll}
+% a. &\textit{teensuun}    &[ˈteːnsuːn]    &`goat'\\ %94
+%  \end{tabular}
+
+% \z}
+
+% Huehuetla Tepehua syllables can have one or two consonants in onset and up to three consonants in coda. Onset is required in Huehuetla Tepehua, so every syllable should begin with a consonant. Given this syllable structure, the word [ˈteːnsuːn] can be syllabified into two different ways, as shown below.
+
+% \protectedex{\ea \et{Two different ways to syllabify a word [ˈteːnsuːn]} \label{ex:two-different-ways-to-syllabify-te:nsu:n}
+
+% \begin{tabular}{llllll}
+% a. &[ˈteː.nsuːn]    &CVV.CCVVC \\ %94
+% b. &[ˈteːn.suːn]    &CVVC.CVVC \\ %94
+%  \end{tabular}
+
+% \z}
+
+% Consonant clusters in Huehuetla Tepehua conform to the Sonority Sequencing Principle. With this information, we can rule out (\ref{ex:two-different-ways-to-syllabify-te:nsu:n}a) from the possibilities. This is because having the consonant cluster [ns] in a syllable onset violates the Sonority Sequencing Principle. A nasal sound [n] should be closer to the syllable nucleus [uː] than an obstruent sound [s], according to the Sonority Sequencing Principle. However, in (\ref{ex:two-different-ways-to-syllabify-te:nsu:n}a), an obstruent sound [s] is closer to the syllable nucleus [uː] than a nasal sound [n]. Since this is not an acceptable sequence, we can be certain that (\ref{ex:two-different-ways-to-syllabify-te:nsu:n}a) is not the correct syllabification.
+
+% Sonority Sequencing Principle can also play a role in determining the syllable boundary within a vowel sequence. Within vowels, it is generally considered that low vowels have a higher sonority than mid vowels, and mid vowels have a higher sonority than high vowels (low vowels > mid vowels > high vowels). It is more common to see a diphthong that have vowels with big sonority difference (e.g., a high vowel and a low vowel) than the ones with small sonority difference (e.g., a mid vowel and a high vowel). Therefore, it is more likely that a vowel sequence [ia] ([i] is a high vowel and [a] is a low vowel) belongs to a same syllable than a vowel sequence [eu] ([e] is a mid vowel and [u] is a high vowel) does. We can use this general tendency when determining a syllable boundary within a vowel sequence.
+
+% \ak{Sonority hierarchy can be relevant to vowels too -- e.g., [ia] is more common diphthong than [eu]}
+
+% Assiniboine (p.33-34)
+
+% \subsubsection{Vowels}
+
+% \ak{If vowels are addressed in each subsubsection, remove this part}
+
+% \ak{todo: don't forget to discuss word-internal codas in the subsequent section - how consonant clusters can occur in the word-internal position + length (maybe sound chapter have a short section on this) might be helpful (long vowel + onset or short vowel + coda) => maybe give a short explanation on vowel length before going into the nuclei secion and refer to the sound section in Chapter \ref{ch:sound} section \ref{sec:vowel-long}.}
+
+
+% There are four syllables shown in (\ref{ex:chol-possible-syllabification-in-cv}), CV [xi] and CCV [ŋku] in (\ref{ex:chol-possible-syllabification-in-cv}a), and CVC [xiŋ] and CV [ku] in (\ref{ex:chol-possible-syllabification-in-cv}b). Each of these four syllables are well-formed syllables in Chol. (If you want to check if this is true, check the Chol syllable structure expansion in \ref{ex:Chol-syllable-expansion}.) In a case like this (where we have more than one possible syllabification), we cannot be certain where the syllable boundary is.
+
+% The problem is worse with Chol words with a sequence of three consonants, like  \textit{majchki} ‘who’. 
+
+% \protectedex{\ea \et{Chol word with a word-internal cluster with three consonants} \label{ex:chol-word-with-word-internal-ccc}
+
+% \begin{tabular}{lllll}
+% a.  &\textit{majchki}    &[\tcg{ma}xt͡ʃk\tcg{i}]    &‘who’ \\%39
+% \end{tabular}
+
+% \z}
+
+% \begin{trythisbox}
+%     \textit{Try this.} If you are ready to test yourself, try to create a figure like (\ref{ex:chol-possible-syllabification-in-cv}) for the word [maxt͡ʃki] before you read any further.
+% \end{trythisbox}
+
+% This time, there are three consonants ([xt͡ʃk]) in the middle of the word. It is also challenging to determine the syllable boundary in this case, as there are two possible syllabifications for the word as shown in (\ref{ex:chol-possible-syllabification-in-CCC}): (a) [max.t͡ʃki] and (b) [maxt͡ʃ.ki] -- we don't include [maxt͡ʃk.i] because the final syllable has no onset. We again include a schematic for each syllabification, using Cs and Vs.
+
+% \protectedex{\ea \et{Possible syllabifications of [maxt͡ʃki] in the CV notation} \label{ex:chol-possible-syllabification-in-CCC}
+
+% \begin{tabular}{lllll}
+% a.  &[max.t͡ʃki]    &CVC.CCV \\%49
+% b.  &[maxt͡ʃ.ki]    &CVCC.CV \\%49
+% \end{tabular}
+
+% \z}
+
+% There are four syllables shown in (\ref{ex:chol-possible-syllabification-in-CCC}): CVC [max] and CCV [t͡ʃki] in (\ref{ex:chol-possible-syllabification-in-CCC}a), and CVCC [maxt͡ʃ] and CV [ki] in (\ref{ex:chol-possible-syllabification-in-CCC}b). All of these syllables conform to Chol's syllable structure, meaning that both syllabifications in (\ref{ex:chol-possible-syllabification-in-CCC}) are made up of well-formed syllables in Chol. Without further information, we cannot know for sure where the syllable boundary lies.
+
+%As we saw from Chol, 
+
+
+
+% \subsubsection{Preference for onsets}
+
+% As we discussed in the earlier section, there is a general tendency among the world’s languages that onset is preferred over coda. Therefore, when a consonant is in between two vowels, it is generally the case that the consonant becomes the onset of the second syllable rather than the coda of the first syllable. Let’s consider the Djeoromitxí and Chol words below.
+
+% \protectedex{\ea \et{Djeoromitxí and Chol words revisited} \label{ex:djeoromitxi-and-chol-words-revisited}
+
+% \begin{tabular}{llllll}
+% a. &Djeoromitxí &\textit{takahõ}    &[takahõ]    &`stone, gravel'\\
+% b. &Chol        &\textit{chikiñ}    &[t͡ʃikiɲ̥]    &`ear'
+%  \end{tabular}
+
+% \z}
+
+% We already discussed both languages’ syllable structures, but let’s suppose for now that we don’t have any information about the languages. When you don’t have any information about the languages’ syllable structures, it is safe to assume that the consonant in between two vowels would be the onset of the second syllable. With this in mind, can you try syllabifying the words?
+
+% If you assume that all the consonants in between two vowels become the onset of the latter syllable, you would have gotten [ta.ka.hõ] and [t͡ʃi.kiɲ̥]. As a result of our earlier discussion on Djeoromitxí and Chol syllable structures, we know that they are correct syllabifications. Djeoromitxí syllables do not have coda and Chol syllables always start with onset, so they are the only possibilities for each case. As you saw from these cases, when you are in doubt about a consonant in between two vowels, it is generally correct if you assume that it's the onset of the latter syllable rather than the coda of the former syllable.
+
+% Let’s illustrate this with Nakoda data. Nakoda has a phonotactic constraint about possible codas. Out of 27 consonants, only nine consonants ([p], [t], [c], [k], [ȟ], [s], [š], [m], and [n]) can become syllable codas. We can use this phonotactic constraint to determine the syllable boundaries more easily. Let’s consider the words below.
+
+% \protectedex{\ea \et{Nakoda words with [cʰ] and [z]} \label{ex:nakoda-phonotactics}
+
+% \begin{tabular}{llllll}
+% a. &\textit{cacʰa}    &[kacʰa]    &`wrong'\\ %41
+% b. &\textit{kų́za}    &[kų́za]    &`pretend to' %41
+%  \end{tabular}
+
+% \z}
+
+% The words above can be syllabified into two ways: [kacʰ.a] vs. [ka.cʰa] and [kų́z.a] vs. [kų́.za]. Which do you think is the correct syllabification for each word?
+
+% The correct syllabification is the second one for both words ([ka.cʰa] and [kų́.za]). We can figure this out with the Nakoda phonotactic constraint about possible codas. According to the Nakoda phonotactic constraint, [cʰ] and [z] are not possible syllable codas. Therefore, we can safely rule out [kacʰ.a] and [kų́z.a].
+
+% Nakoda also has a phonotactic constraint about possible onset clusters. Below table shows which onset clusters are allowed in Nakoda.
+
+% [table?] \p.34
+
+% As you can see, there are several consonant clusters that cannot occur in the onset position in Nakoda. If these clusters are present in the middle of a Nakoda word, we can be sure that they are not onset clusters. For example, let’s have a look at the words below.
+
+% \protectedex{\ea \et{Nakoda words with consonant clusters} \label{ex:nakoda-phonotactics-consonant-clusters}
+
+% \begin{tabular}{llllll}
+% a. &\textit{ųkʔų́pi}    &[ųkʔų́b\textsuperscript{i}]    &`we use it, wear it'\\
+% b. &\textit{minkašʼį}    &[minkašʼį]    &`boning knife'
+%  \end{tabular}
+
+% \z}
+
+% The words above contain consonant clusters [kʔ] and [nk]. As Nakoda syllables can have up to two consonants in the onset position, it is possible for these clusters to be onset. However, we learned that only certain clusters can occur in the onset position in Nakoda. The clusters [kʔ] and [nk] are not the ones that can be onset, so we can be sure that they are not onset clusters. As Nakoda syllables do not have coda clusters, we can figure out that the syllable boundary lies in between [k] and [ʔ] in the first word (i.e., [ųk.ʔų́b\textsuperscript{i}]) and in between [n] and [k] in the second word (i.e., [min.kašʼį]).
+
+% \ak{Check if there's any phonotactics related to vowels (e.g., no two mid vowels in sequence?)}
+
+% In the previous section, we discussed how a vowel sequence [aa] can pose a syllabification challenge. It can be either a single long vowel ([aː]) or two subsequent short vowels ([a] and [a]). The following shows the two possible syllabifications of the word \textit{taNˈpyaa}.
+
+% \protectedex{\ea \et{Two different ways to syllabify a word \textit{taNˈpyaa}.} \label{ex:two-different-ways-to-syllabify-tanpyaa}
+
+% \begin{tabular}{llllll}
+% a. &[\tcg{tam.}ˈpʲaː]     &\tcg{CVC.}CVV \\ %75
+% b. &[\tcg{tam.}ˈpʲa.a]     &\tcg{CVC.}CV.V \\ %75
+%  \end{tabular}
+
+% \z}
+
+% The vowel sequence [aa] can be syllabified as a nucleus of a single syllable as in (\ref{ex:two-different-ways-to-syllabify-tanpyaa}a) or nuclei of two separate syllables as in (\ref{ex:two-different-ways-to-syllabify-tanpyaa}b). Without any further information, it is impossible to rule out one of the possibilities because V, CV, and CVV are all possible syllable structures in Ashéninka Perené. However, if we know the language's stress pattern, we can easily rule out one of the possibilities.
+
+%As discussed in section \ref{sec:syllable-weight-and-stress-asheninka-perene}, in Ashéninka Perené, primary stress is assigned to the heaviest syllable in a word. CVV and CVC syllable are both heavy, but CVV is heavier than CVC in Ashéninka Perené. Given this information, we can rule out (\ref{ex:two-different-ways-to-syllabify-tanpyaa}b) because it does not conform with the Ashéninka Perené stress pattern. The syllable [pʲa] (CV) cannot be assigned a stress if there is a heavy syllable [tam] (CVC). But the syllable [pʲaː] (CVV) can be assigned a stress even when there is a heavy syllable [tam] (CVC), because it is heavier. Therefore, we can conclude that the correct syllabification of the word is [tam.ˈpʲaː]. 
+
+%As demonstrated by the Ashéninka Perené example, a language's stress pattern can give you a hint for determining syllable boundaries.
+
+
+
+%Ashéninka Perené is one of the languages that can have a vowel sequence as a syllable nucleus. As briefly discussed in \ref{sec:syllabifying-asheninka-perene}, Ashéninka Perené syllable can have either a single vowel (V) or a vowel sequence (VV) as its nucleus. The word below demonstrates this.
+
+% \da{Better: start with a word with a diphthong - a case where the vowels are different. [a], [u], [au] for example -- is it [a.u] or [au]? If onsets are required, we know is is [au]. If onsets are optional, then we are wondering. Once the diphthong case is introduced, turn to the question of [o.o] or [oː].} \da{Be sure to use `ː' and not the colon `:' for length.}
+
+% \protectedex{\ea \et{Ashéninka Perené word with a single vowel and a vowel sequence} \label{ex:asheninka-perene-word-with-v-and-vv}
+
+% \begin{tabular}{llllll}
+% a. &\textit{intsoNpoi}    &[ɪn.t͡sʰom.poi]    &`inside'\\%72
+%  \end{tabular}
+ 
+% \z}
+
+% The word above contains three syllables [ɪn], [t͡sʰom], and [poi]. The last syllable has a vowel sequence ([oi]) as its nucleus while the other two syllables have a single vowel ([ɪ] and [o]) as their nuclei. This suggests that both a single short vowel (V) and a vowel sequence (VV) can be a syllable nucleus in Ashéninka Perené. Now, with this in mind, let's consider another Ashéninka Perené word below.
+
+% \protectedex{\ea \et{Ashéninka Perené word with a vowel sequence [oɪ]} \label{ex:asheninka-perene-word-with-oi}
+
+% \begin{tabular}{llllll}
+% a. &\textit{poinirotsa}    &[\tcg{p}oɪ\tcg{nɪɾot͡sʰa}]    &`yacón (tree sp.)'\\%72
+%  \end{tabular}
+ 
+% \z}
+
+% Where do you think the syllable boundary could be in the word in (\ref{ex:asheninka-perene-word-with-oi})? Try to answer this question before reading on. 
+
+% The word in (\ref{ex:asheninka-perene-word-with-oi}) contains a vowel sequence [oɪ]. There are two possibilities for this case: (1) [\tcg{p}o.ɪ\tcg{.nɪ.ɾo.t͡sʰa}], and (2) [\tcg{p}oɪ\tcg{.nɪ.ɾo.t͡sʰa}]. As we saw in (\ref{ex:asheninka-perene-word-with-v-and-vv}), [o] and [ɪ] can each become a syllable nucleus (e.g., [t͡sʰom] and [ɪn]). So it is possible that the word is syllabified as [\tcg{p}o.ɪ\tcg{.nɪ.ɾo.t͡sʰa}], with [o] and [ɪ] being separate syllable nuclei. However, as suggested by the syllable [poi] in (\ref{ex:asheninka-perene-word-with-v-and-vv}), it is also possible that a syllable has a vowel sequence as its nucleus. Therefore, we cannot exclude the possibility that the word is syllabified as [\tcg{p}oɪ\tcg{.nɪ.ɾo.t͡sʰa}], with a single vowel sequence [oɪ] as a syllable nucleus. As both of these syllabifications are possible, we cannot rule out any of them without further information.
+
+% Similarly with a diphthong, a long vowel can also introduce challenges to syllabification. Let's have a look at another Ashéninka Perené word below.
+
+% \protectedex{\ea \et{Ashéninka Perené word with a long vowel [aː]} \label{ex:asheninka-perene-word-with-long-a}
+
+% \begin{tabular}{llllll}
+% a. &\textit{naaka}    &[\tcg{n}aː\tcg{ga}]    &`I'\\%58
+%  \end{tabular}
+ 
+% \z}
+
+% We already know that Ashéninka Perené has long vowels and they can become a syllable nucleus. Therefore, we represented the word with a long vowel [aː]. However, if we did not have that information and had to syllabify a word by listening to a recording, it could be difficult to distinguish between a long vowel [aː] and a two consecutive short vowels [a.a]. In that scenario, two possible syllabifications would be [\tcg{n}aː.\tcg{ga}] and [\tcg{n}a.a.\tcg{ga}]. To distinguish between those two possibilities, we would need further information. In the next section, we will discuss some methods that can be used when you encounter a syllabification challenge.
+
+
+% Vowels are considered the most sonorous while the obstruents are considered the least sonorous. There is a general tendency in the world's languages that the sonority of sounds increase as they get closer to the syllable nucleus, which is the peak of the sonority. This tendency is called \textit{\gls[format=textib]{Sonority Sequencing Principle}}. 
+
+% Sonority Sequencing Principle can be used to determine syllable boundaries, as it dictates how the sounds in a syllable should be aligned. 
+
+% vowels $>>$ sonorants $>>$ obstruent continuants $>>$ obstruents
+
+
+%For example, suppose you are working with Chol. You encounter the word \textit{majchki} ([maxt͡ʃki]), and wonder whether it is syllabified into [max.t͡ʃki] or [maxt͡ʃ.ki]. You might ask some Chol  speakers to pronounce the word very slowly and see if they put a pause in between [x] and [t͡ʃ] or [t͡ʃ] and [k]. A pause  between [x] and [t͡ʃ] suggests  that the word is syllabified into [max.t͡ʃki]. On the other hand, a pause  between [t͡ʃ] and [k], suggests that the word is syllabified into [maxt͡ʃ.ki]. 
+
+%49%49
+% \protectedex{\ea \et{Chol word with a word-internal consonant} \label{ex:chol-word-with-word-internal-cc}
+% \begin{tabular}{lllll}
+% a.  &\textit{jiñku}    &[\tcg{xi}ŋk\tcg{u}]    &‘yes, it is’ \\%49
+% \end{tabular}
+% \z}
+% This word has a word-internal consonant cluster [ŋk]. There are two possible syllabifications for this word, shown in (\ref{ex:chol-possible-syllabification-in-cv}): (a) [xi.ŋku] and (b) [xiŋ.ku]. (The syllabifications are also shown schematically with Cs and Vs. In linguistic writings, you will often find only the schematic representations with Cs and Vs.) Both syllabifications  align with Chol syllable structure.  Are both good syllabifications for this word, or is one better than the other?
+% \protectedex{\ea \et{Possible syllabifications of [xiŋku]} \label{ex:chol-possible-syllabification-in-cv}
+% \begin{tabular}{lllll}
+% a.  &[xi.ŋku]    &CV.CCV \\%49
+% b.  &[xiŋ.ku]    &CVC.CV \\%49
+% \end{tabular}
+% \z}
+
+% \subsection{Onset-first principle}
+
+% \da{the Chol example in (\ref{ex:chol-word-internal-single-consonant}). Change intro to this example. Remind us of the Chol syllable summary: (C)CV(C)(C)}
+
+% %\subsection{Boundary issues}
+
+% %In the previous section, we saw how consonant clusters and/or vowel sequences can arise as a result of two syllable meeting each other. When there is any word-internal consonant cluster and/or vowel sequence, it can be difficult to figure out where the syllable boundary is. In this section, we'll see why this is the case.
+
+% %\subsection{Boundaries in consonant sequences}
+
+% %Figuring out syllable boundaries can be tricky if there are consonant sequences within a word. We will illustrate this with Chol words. Let's first consider the word below.
+
+
+
+% \protectedex{\ea \et{Chol word with a word-internal consonant} \label{ex:chol-word-internal-single-consonant}
+
+% \begin{tabular}{lllll}
+% a.  &\textit{chikiñ} &[\tcg{t͡ʃi}k\tcg{iɲ̥}] &`ear'\\%p. 39
+% \end{tabular}
+
+% \z}
+
+% % \ak{In this section, I'm using a term `syllabification'. But we haven't gotten into syllabification yet. Do you think the term should be introduced? If so, would it be better if I add a section that introduces syllabification with a simple example? (I was going to do a whole section about syllabification after this section) Or would it be better if I just replace the term with another term...? Please let me know if you have any other suggestion for this.} \da{See above.}
+
+% The word contains a single consonant in the middle of the word ([k]). Here, we have two possible syllabifications: (1) [t͡ʃi.kiɲ̥] and (2) [t͡ʃik.iɲ̥]. In a case like this, it is relatively easy to figure out where the syllable boundary is. When there is a single consonant in between two vowels, it is highly likely that the consonant becomes onset rather than coda. There is a very strong general tendency that when there is a choice, onsets are preferred over codas. We call this the \gls[format=textib]{Onset First Principle}.
+
+% In the case of Chol, we have  good reason to syllabify the word as [t͡ʃi.kiɲ̥]. As we discussed in (\ref{ex:Chol-syllable2}), Chol syllables always begin with onset. If we syllabify the word [t͡ʃikiɲ̥] as [t͡ʃik.iɲ̥], it contradicts our finding because the second syllable -- [\tcg{t͡ʃik}.iɲ̥] -- does not begin with onset. Therefore, we can be certain that the word is syllabified as [t͡ʃi.kiɲ̥]. 
+
+
+ %These consonants cannot become onsets, as Ashéninka Perené syllables can have at most one consonant in the onset position. Instead, they can become codas as Ashéninka Perené syllables can have one nasal consonant in their coda position. Since [ŋ] and [n] are both nasal consonants, they can be connected to the syllable nuclei that are in front of them and become their codas. The figure below shows the result of the connection.
+
+
+ %Ashéninka Perené syllables can have the following template: (C)V(V)(N).\footnote{N stands for nasal sounds here. For an explanation of nasal sounds, see Chapter \ref{ch:signals}, section \ref{sec:nasal-oral}.} You know how to expand this template: syllables can have zero or one consonant in the onset, either a short vowel (V) or a long vowel/diphthong (VV) as a nucleus, and up to one nasal consonant in the coda. 
+
+%  When there are word-internal consonant clusters, figuring out the syllable boundaries can be tricky. To demonstrate this, let's have a look at the Chol case. We know that Chol syllables can have one or two consonant(s) in the onset and zero to two consonant(s) in the coda. Based on this syllable structure, Chol words in the example \ref{ex:chol-word-internal-cc} can be syllabified in more than one way.
+
+% \protectedex{\ea \et{Possible syllabifications for the Chol words} \label{ex:possible-syllabifications-chol-word} \vspace{0.3in}
+
+% \begin{tabular}{ll|l|l}
+%     & word             & possible syllabification 1 & possible syllabifcation 2 \\
+% \hline
+% a.  &\textit{jiñku}    &[xiŋ\textbf{.}ku]    &[xi\textbf{.}ŋku] \\
+% b.  &\textit{bajläm}    &[bax\textbf{.}lɨm̥]    &[ba\textbf{.}xlɨm̥] \\
+% \end{tabular}
+% \z}
+% % \ak{I tried making more spaces between the title and the table, but I failed. What's the magic spell?}
+
+%\da{I think it has to do with LaTeX trying to get everything on one page -- not something you controlled directly. Not sure though.}
+
+% In the first version of syllabification (i.e., possible syllabification 1), syllable boundaries exist in between the two consonants so that the consonant in the front becomes coda for the first syllable and the consonant in the back becomes onset for the second syllable. In the second version of syllabification (i.e., possible syllabification 2), both consonants become the onset of the second syllable. These two versions are both possible, because they follow the Chol syllable structures. CV ([ku], [xi], [ba]), CVC ([xiŋ], [bax], [lɨm̥]), CCV ([ŋku]), and CCVC ([xlɨm̥]) are all possible syllable structures of Chol. 
+
+% In such cases, we need more information than the language's syllable structure to figure out the syllable boundary. There are some methods that we can use to figure out where the syllable boundary is. We will discuss the methods later in this section.
+
+
+
+%If you find a word-internal consonant cluster from your language data, you can check if the maximum number of consonants in the word-internal consonant cluster is the same or smaller than the addition of the maximum number of consonants found from the onset and the coda. If it is the same or smaller, it is likely that we’ve correctly identified the maximum number of consonants allowed in the onset and the coda. 
+
+
+ % This exceeds the number of consonants a single Nakoda syllable can have as onset or coda. However, it is possible for a Nakoda word to have three consonants in a row. This can happen when a syllable that has one consonant in its coda (e.g., [\tcg{pʰe}n]) meets another syllable that has two consonants in its onset (e.g, mn\tcg{á}).
+
+% \ak{todo: need to check orthography}
+
+% What are the shapes of the two syllables in the word [\tcg{pʰe}n.mn\tcg{á}]? Can you write them in terms of Cs and Vs, with a dot (.) separating the syllables?\footnote{The syllable shapes are CVC and CCV, making a CVC.CCV word. Remember that just because a syllable in Nakoda can be as big as CCVC, many syllables are smaller. The first syllable has a smaller onset, just one consonant, and the second syllable has no coda.}
+
+%If we have two syllables in a word, it is possible that the first syllable ends with the longest possible coda and that the second syllable ends with the longest possible onset. That means the sequence of consonants in the middle of a word can be longer than either the longest possible coda or the longest possible onset --
+
+%Unlike word edges, which are inevitably syllable edges, it is not always obvious where the boundary is between two syllables. In this section, we see what word-internal syllables can teach us about syllables in general.%word-medial sequences don't  present more complex patterns. In the middle of words, two syllables can meet each other and display patterns that we didn't encounter when we only looked at word edges.  Additionally, when two syllables meet each other inside a word, we want to know where the dividing line is between the syllables. %We can learn more about syllables by examining these patterns.%We will see some tricky cases that need further investigation. 
+
+%\subsection{Relating word-edge information and word-internal information}\label{sec:relating-word-edge-and-word-internal}
+
+%In the previous section, we learned about word-edge tests which we can use to figure out information about syllable onsets and codas. In this section we focus on word-internal sound sequences. First, we  look at word-internal consonant clusters. By looking at the word-internal consonant clusters, we can verify our findings from word-edge tests and get further information about the syllable onset and coda. Next, we  look at word-internal vowel sequences. We  see how a vowel sequence can (and sometimes cannot) occur when two syllables meet. 
+
+
+
+
+% \subsubsection{Summary}
+
+
+
+% In this section, we learned how word-internal consonant clusters and vowel sequences can be a challenge when determining syllable boundaries within a word. When there is a consonant cluster or a vowel sequence, it is likely that there are more than one possibility of syllabifying a word. In a case like this, we need further information in addition to the language's syllable structure to determine the syllable boundaries. In the following section, we will cover some techniques that can be used to figure out syllable boundaries when there are more than one possibility of syllabifying a word.
+
+% \label{sec:figure-syl-boundaries}
+
+%Looking at the syllable structure shows that  [ˈpoː\tcg{.ti}], [ˈkiɬ\tcg{.nḭ}], and [\tcg{ka̰ ː.}ˈta\tcg{.nḭ}] have a final light CV syllable, and it is the next-to-last syllable that is stressed. The final syllable is stressed in both [\tcg{tin.}ˈt͡seː] and [\tcg{qeː.}ˈla̰t], where the  final syllable is heavy  (CVV and CVC, respectively). The primary stress rule for Zihuateutla Totonac nouns is `stress the last syllable if it is heavy; otherwise, stress the next-to-last syllable'. 
+
+% \begin{trythisbox}
+%     \textit{Try this.} Here are two more nouns from Zihuateutla Totonac. 
+    
+%     \begin{tabular}{lllll}
+% a. &\textit{kokúj}      &[kokux]     &`sand'\\
+% b. &\textit{xwá:'ti'}   &[ʃwa̰:tḭ]     &`metate'\\
+%  \end{tabular}
+ 
+%  Try identifying the syllables and classing them as heavy or light. Once you've done that, see if you can assign stress to the correct syllable. 
+% \end{trythisbox}
+
+ 
+% We hope that you answered the syllables [ko] and [tḭ] are light while the other syllables [kux] and [ʃwa̰:] are heavy. Stress is found on final heavy syllables, so the first word has final stress:  [\tcg{ko}ˈkux]). The second word ends in a light syllable, so the primary stress is assigned to the syllable next-to-last syllable:  [ˈʃwa̰:\tcg{tḭ}].
+
+% The stress rule for Zihuateutla Totonac nouns shows us why syllable weight matters: without understanding syllable weight, it seems random whether the last or the next-to-last syllable has stress.  Zihuateutla Totonac  also shows us a language where syllables with codas, syllables with long vowels, and syllables with diphthongs all count as heavy. 
+
+% Zihuateutla Totonac does not make distinction between open and closed heavy syllables (CVV and CVC). It treats both types of syllables as equally heavy. However, some languages treat CVV syllables  CVV syllables as heavier than CVC syllables. Ashéninka Perené is one of these languages. Let's explore the syllable weight and stress system in Ashéninka Perené in the next section.
+
+% \subsubsection{Syllable weight and stress in Ashéninka Perené}\label{sec:syllable-weight-and-stress-asheninka-perene}
+
+% % Ashéninka Perené is an Arawak language of Southeastern Peru. \da{ADD SOURCE} -- done above.
+% Ashéninka Perené is a language with short vowels, long vowels, and diphthongs and with open and closed syllables,  illustrated in (\ref{ex:asheninka-perene-light-and-heavy}).
+
+% \begin{trythisbox}
+%     \textit{Try this.} Find the syllables in (\ref{ex:asheninka-perene-light-and-heavy}). Focus on the transcription and put dots between syllables to show where they are. (We give our answer in (\ref{ex:asheninka-perene-stress}).)
+% \end{trythisbox}
+
+% \protectedex{\ea \et{Ashéninka Perené words with light and heavy syllables} \label{ex:asheninka-perene-light-and-heavy}
+
+% \begin{tabular}{llllll}
+% a. &\textit{nihaa}   &[nihaː]     &`water' \\ % p.75 (Mihas 2010)
+% b. &\textit{naaka}   &[naːga]     &`I' \\ % p.58 (Mihas 2010)
+% c. &\textit{niNka}   &[niŋka]     &`who' \\ % p.75 (Mihas 2010)
+% d. &\textit{taNpyaa} &[tampʲaː]   &`wind' \\ % p.75 (Mihas 2010)
+% e. &\textit{aka}    &[aka]      &`here'\\%% p.75 (Mihas 2010)
+%  \end{tabular}
+
+% \z}
+
+% We hope you tried identifying the syllables from the words above. If you did, compare your answers to  (\ref{ex:asheninka-perene-stress}) to check whether you identified everything correctly. As you look at (\ref{ex:asheninka-perene-stress}), also focus on the syllables that are stressed (the ones that have a small vertical bar in front of it and are in black). Can you figure out the stress assigning pattern  for Ashéninka Perené?
+
+% \protectedex{\ea \et{Primary stress assignment in Ashéninka Perené words} \label{ex:asheninka-perene-stress}
+
+% \begin{tabular}{llllll}
+% a. &\textit{nihaa}   &[\tcg{ni.}ˈhaː]     &`water' &CV.ˈCVV\\ % p.75 (Mihas 2010)
+% b. &\textit{naaka}   &[ˈnaː\tcg{.ga}]     &`I' &ˈCVV.CV\\ % p.58 (Mihas 2010)
+% c. &\textit{niNka}   &[ˈniŋ\tcg{.ka}]     &`who' &ˈCVC.CV\\ % p.75 (Mihas 2010)
+% d. &\textit{taNpyaa} &[\tcg{tam.}ˈpʲaː]   &`wind' &CVC.ˈCVV\\ % p.75 (Mihas 2010)
+% e. &\textit{aka}    &[\tcg{a.}ˈka]      &`here'\\ % p.75 (Mihas 2010)
+%  \end{tabular}
+
+% \z}
+
+% Our first clue to the pattern is in the last word: when syllables are of equal weight, 
+
+% Ashéninka Perené is a quantity-sensitive language in which heavier syllables attract primary stress. To put it simpler, primary stress is assigned to the heaviest syllable in a word in Ashéninka Perené. As suggested by (\ref{ex:asheninka-perene-stress}a, b, c), both syllables with a long vowel (CVV) and closed syllables (CVC) are considered heavier than open syllables with a short vowel (CV) in Ashéninka Perené. In all three words, primary stress is assigned to either a CVV or CVC syllable rather than to a CV syllable.
+
+% You might have noticed that in (\ref{ex:asheninka-perene-stress}d), primary stress is assigned to a CVV syllable [pʲaː], not to a CVC syllable [tam]. This suggests that CVV syllables are heavier than CVC syllables in Ashéninka Perené. Unlike Zihuateutla Totonac which treats both CVV syllables and CVC syllables as equally heavy (CVV = CVC > CV), Ashéninka Perené makes a distinction between CVV syllables and CVC syllables, even though both are heavier than CV syllables (CVV > CVC > CV). This difference between Zihuateutla Totonac and Ashéninka Perené highlights how syllable weight systems can vary across languages. It also demonstrates that understanding a language's syllable weight system is crucial for determining its stress assignment pattern in quantity-sensitive languages.
+
+% In Menominee, syllables with a short vowel are all considered light syllables, while syllables with a long vowel or a diphthong are all considered heavy syllables. Even syllables with coda consonants are considered light ones if they do not have a long vowel or a diphthong. Let's look at the Menominee words that contain various types of syllables.
+
+% Menominee is a quantity-sensitive language, so only a heavy syllable can get primary stress in Menominee. In Menominee, primary stress is given to any heavy syllable followed by a light syllable or a heavy syllable that is right in front of the final syllable. The examples in (\ref{ex:menominee-stress}) show the primary stress assignment in the Menominee words provided earlier.
+
+% \da{We need other Menominee words. The critical point is that CVC syllables are not heavy. Heavy syllables are stressed before light syllables. We need a word with ...cvc.cv.X to show that the first CVC is not stressed, and we need ...CVV.cv.X to show that CVV is stressed in this context but cvc is not (CAPS show stress). Neither word has a cvc.cv.X sequence. And/or we need ...CVV.cv(x))] to compare with ...cvc.cv(x)] to show cvc is not stressed at the end of the word. Neither word does this -- they compare cv.cvc] and CCVV.cvc]. Doesn't show anything about pre-final cvc.}
+
+% \da{I'm not editing Menominee section further til we get the right words. We don't need to go into the rhythmic lengthening in Menominee -- too complex.}
+
+% It is noticeable that the syllables with the long vowels (e.g., [paː], [moːh], [piː], and [myaː]) are all given primary stress, while the syllables with the short vowels (e.g., [pe], [næ], [wak], [t͡se], and [tah]) are not given stress. This suggests that Menominee is a quantity-sensitive language and that in Menominee, vowel length is the only factor that determines syllable weight.
+
+% There is another ground that supports the fact that vowel length determines syllable weight in Menominee, but coda consonants do not. In Menominee, there is a rhythmic rule that restricts the beginning of the words to be either a heavy syllable or a sequence of a light syllable and a heavy syllable. Due to this rule, there are cases where a single morpheme displays different vowel lengths depending on its position within a word. 
+
+% % \ak{I'm a little concerned about the examples below for three reasons. First, the phonetic representations were not given in the original source, so I had to construct them myself based on its explanation, which I'm not sure if they are correct. Second, the orthographic representation for the long `ae' character is different in the original source, but I'm not sure how to make that. In the original source (Milligan, 2005, 15), the ā and ē are linked with one long macron. I couldn't figure out how to make that, so I just used two separates characters (ā and ē). Third, the morphemic representations did not get any explanation. They are not the focus of this example, but maybe I should at least add a footnote that contains a brief explanation?}
+% \protectedex{\ea \et{Menominee morpheme displaying different vowel lengths} \label{ex:menominee-different-vowel-length}
+
+% \begin{tabular}{lllll}
+% a. &\textit{\tcg{(ne.}pāē)mohnae\tcg{m}}   &[\tcg{(ne.}pæ:)mohnæ\tcg{m}]  \\
+%    &\tcg{nae-}    paemohnāē   \tcg{-m} \\
+%    &\tcg{1-}      walk.\textsc{ai}    \tcg{\textsc{-lcl}}\\
+%    &`I walk'\\
+% b. &\textit{(pe.mōh)nae\tcg{yan}}    &[(pe.moːh)næ\tcg{jan}] \\ 
+%    &paemohnāē   \tcg{-an} \\
+%    &walk.\textsc{ai}        \tcg{\textsc{-lcl.sg.conj}}\\
+%    &`when I walk'
+%  \end{tabular}
+
+% \z}
+
+% The two examples above contain the same morpheme paemohnāē (walk.\textsc{ai}). However, the way it is pronounced in the examples differs. In \ref{ex:menominee-different-vowel-length}(a), the first syllable of the morpheme is pronounced with a long vowel ([pæ:]) while in \ref{ex:menominee-different-vowel-length}(b), the second syllable of the morpheme is prononuced with a long vowel ([moːh]). 
+
+% This difference in pronunciation is due to the rhythmic rule in Menominee that restricts the beginning of words to be either a heavy syllable or a sequence of a light and a heavy syllable. In Menominee, only the syllables with a long vowel or a diphthong are considered heavy ones, so the vowels in the second position got lengthened to become heavy. As a result of this, [pæ] became [pæ:] and [moh] became [moːh], respectively. If a syllable with a coda consonant were considered heavy in Menominee, the vowel in the syllable [moh] wouldn't have had to be lengthened. The fact that the vowel in the syllable got lengthened demonstrates that vowel length is the only factor that determines the syllable weight.
+
+% In a language where a syllable with a coda consonant does not count as a heavy syllable, the coda consonant does not have mora. The figure below shows the moraic representations of the Sierra Popoluca syllable [jah] and the Menominee syllable [moh].
+
+% % \ak{Is this the correct moraic representation of light CVC syllable? I was confused if the coda should be linked to the mora of [o].}
+% \protectedex{\ea \et{Moraic representations of a heavy syllable [jah] and a light syllable [moh]} \label{ex:moraic-cv-cvv}
+
+% \begin{center}
+% \begin{tabular}{cccc}
+%     \includegraphics[scale=0.4]{figures/moraic-jah.png}& \includegraphics[scale=0.4]{figures/moraic-moh.png}\\
+%     Sierra Popoluca heavy syllable [jah] &Menominee light syllable [moh]\\
+% \end{tabular}
+% \end{center}
+% \z}
+
+% As you can see, the Sierra Popoluca syllable [jah] contains two morae while the Menominee syllable [moh] contains only one mora, even though they are both CVC syllables. In Sierra Popoluca, coda consonants take up one mora while in Menominee, they do not take any mora. 
+
+%Zihuateutla Totonac has open and closed syllables, and it has short vowels and long vowels. %These are illustrated in (\ref{ex:zihuateutla-totonac-light-and-heavy}). Can you identify the heavy and light syllables?
+
+% \protectedex{\ea \et{Zihuateutla Totonac nouns with light and heavy syllables} \label{ex:zihuateutla-totonac-light-and-heavy}
+
+% \begin{tabular}{lllll}
+% a. &\textit{pó:ti}   &[poːti]     &`boat'\\
+% b. &\textit{kílhni'}   &[kiɬnḭ]     &`mouth'\\
+% c. &\textit{tintzé:}     &[tint͡seː]    &`boss'\\
+% d. &\textit{qeːlát}     &[qeːla̰t]   &`wasp'\\
+% e. &\textit{ka:táni'}   &[ka̰ ːtanḭ]&`celebration'\\%p. 49
+%  \end{tabular}
+% \z}
+
+% The words in (\ref{ex:zihuateutla-totonac-light-and-heavy}a,b) have a heavy syllable followed by a light syllable: [poː.ti] and [kiɬ.nḭ]. The words in (\ref{ex:zihuateutla-totonac-light-and-heavy}c,d)  have two heavy syllables, [tin.t͡seː] and [qeː.la̰t]. The last word has three syllables, a heavy syllable followed by two light syllables: [ka̰ ː.tan.ḭ]
+
+% With all this variety of syllables, only the open syllables with short vowels are light. This difference is important in the stress pattern of Zihuateutla Totonac nouns. In general, stress is found on one of the last two syllables of a word. But which one is stressed? %In Zihuateutla Totonac, as with many other languages, some syllables are more prominent than others; they are called stressed syllables.  
+
+
+
+%Syllable weight is sometimes is very important in determining which syllables have stress. There are languages where heavier syllables have stress. These languages are considered \textit{\gls[format=textib]{quantity sensitive}}. 
+
+%In quantity-sensitive languages, figuring out what counts as heavy syllables is an important part of figuring out the  language's stress pattern. 
+
+%This is challenging in part because what counts as `heavy'  varies from language to language. In some languages, syllables with a coda consonant (CVC syllables) are considered just as heavy as syllables with a long vowel or a diphthong (CVV syllables). There are other languages where CVC syllables are considered lighter than CVV syllables. In this section, we will see an example of each type: Zihuateutla Totonac counts CVC syllables and CVV syllables as equally heavy, while Ashéninka Perené counts CVC syllables lighter than CVV syllables.\footnote{We started looking at Ashéninka Perené in section \ref{sec:syllabifying-asheninka-perene}; it is an Arawak language spoken in Southeastern Peru. Our source for Ashéninka Perené is \citet{Mihas:2010}. We looked at Zihuateutal Totonac already; Zihuateutla Totonac is a member of the Northern branch of the Totonacan (Totanac-Tepehua) language family and is spoken in Mexico; our source for Zihuateutla Totonac is \citet{Garcia-Vega:2022}.} By looking at the stress patterns in these two languages, we see that syllable weight is relevant to stress assignment; we also see that syllable weight is different in different languages.
+% \ak{todo: add sources for AP above, if they were not introduced yet.} -- done.
+
+%\subsubsection{Syllable weight and stress in Zihuateutla Totonac nouns}
+
+
+
+%\showallanswers
+
+%\appendix
+
+

@@ -1,0 +1,990 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona} and {Corey} {Roberts}\affiliation{Occaneechi Saponi and Elon University} and {Gaby G.} {Vargas Melgarejo}\affiliation{University of Arizona}}
+\abstract{\noabstract}
+
+\title[\distributiontitleshort]{\distributiontitleshort: \distributiontitle}
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+}{}
+
+\begin{document}
+
+\maketitle
+  \label{ch:distribution-only}
+
+\noindent \textbf{Here's a puzzle.} You are reading about Djeoromitxí,\il{Djeoromitxí!distribution puzzle|(} a Jabutí\il{Jabutí family} language of  the Brazilian state Rondônia. You find the statement that [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ], [d͡ʒ] ``are considered affricates, so they each constitute one consonantal segment'' (\citealt[33]{DeCastro:2012}). (If you are starting the book with this chapter, this may be the first time you've seen the \gls{tiebar} — the ~ ~͡~ ~ above two symbols to indicate that together they represent a single consonant. The tiebar is  the \gls{International Phonetic Alphabet} (IPA) \gls{diacritic} used to show that two symbols make a single sound.  On the IPA, see Chapter \ref{ch:signals}, Section \ref{sec:IPA}.)
+
+You're curious. You might have encountered affricates like [t͡ʃ] and  [d͡ʒ] before (see Chapter \ref{ch:signals} Section \ref{sec:affricate} if you need a review). The other three sounds may be new for you,  especially [p͡s] and  [b͡z]. (Affricates generally involve a very similar place of articulation, like the two labial sounds in [p͡ɸ], but [p͡s] and  [b͡z] are labial-coronal affricates.) Why does De Castro call these sounds ``one consonantal segment'' rather than a sequence of segments —  [p] and [ɸ] instead of [p͡ɸ], [p] and [s] instead of [p͡s], and [b] and [z] instead of [b͡z]?  
+
+You search through \citet{DeCastro:2012}, and find no explanation of the claim that the five sounds, [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ], [d͡ʒ], are affricates. Are they really acting like one consonant in the language? Or are they all two consonants? When you look at the way Djeoromitxí is written, you see that the writing system  uses two letters to represent certain affricates —  \textit{ps} for [p͡s], \textit{bz} for [b͡z], and \textit{tx} for [t͡ʃ] — but  uses one letter to represent other affricates — \textit{p} for [p͡ɸ] and \textit{c} for [t͡ʃ]. Could the writing system\is{orthography!of Djeoromitxí affricates} reflect speakers' knowledge, and some of these  be a single consonant and others be two consonants?
+
+\begin{puzzlebox}
+    {How can you determine whether sounds that are spelled with two letters (in writing for regular reading) count as one consonant or two in the way your language uses consonants in words?}
+\end{puzzlebox}
+
+The short answer is that each of these affricates appears in the same places that we see single consonants, not where we see two consonants. In other words, the \gls{distribution} of these sounds is the distribution of single segments, not of segment sequences. We can use distribution to help determine properties of the segment \gls{inventory} of a language, among other things. (See Chapter \ref{ch:contrast}, Section \ref{sec:inventories} on inventories.)\il{Djeoromitxí!distribution puzzle|)}
+
+Distribution is the fourth major component of a language's unique \gls{phonology}, along with variation, contrast, and syllables.  
+
+Usually when we start to think about the sounds of a language, our focus is on what the sounds are and how to pronounce them alone and in words. But simply knowing the sounds of a language and being able to pronounce them does not mean that any sequence of those sounds can be used as a word in that language. Rather, there are restrictions on where specific segments can appear in a word — some segments are found only at the start of a word, for example, or only between vowels. We use the term \textit{\gls[format=textib]{distribution}} to refer to where a sound can occur in a word of a specific language.  This may sound familiar to you from our discussion of syllables in Chapter \ref{ch:syllables}. Here we look at sequential restrictions on where sounds occur in words, which is similar to, yet different from, syllabic restrictions on where sounds are found.
+
+In this chapter, we explain the concept of distribution and show how to determine whether the distribution of some sound is limited in some way. This discussion is preparation  for Chapter \ref{ch:complementary-distribution}, where we explore \gls{complementary distribution}, a very important type of distribution in understanding how sounds are put together in making the words of a language.
+
+\medskip
+
+\noindent \textbf{Here's our promise.} After reading this chapter, you will be able to construct a distribution table for the segments of your language and you will know how to use that table to determine whether any specific segment has regular or limited distribution. This information can be useful in determining the inventory of segments in your language, a necessary precursor to determining whether a word belongs to a particular language, to creating new words, and to setting up a writing system. Knowledge of distribution also helps in understanding claims you might read or hear about the sounds of your language.
+
+We discuss these applications and more at the end of the chapter. But now, let's look at our plan, and then get on to distribution.
+
+
+\medskip
+
+\noindent \plan{\textbf{Here's our plan.}} We recommend that you start with sections \ref{sec:distribution} and \ref{sec:overview-distribution}, to get an introduction to the concept of limited distribution  and to the strategies for identifying distribution patterns. For some readers, this will be enough and they will jump right to the discussion in Section \ref{sec:distribution-discussion}. Other readers may choose to read more about the strategies for identifying patterns of distribution, for consonants in Section \ref{sec:general-distribution} and for vowels in \ref{sec:generic-V-dist}. Some readers may want to see examples putting the analytic pieces together — this is done in sections \ref{sec:dist-of-specific-sounds}—\ref{sec:Dj-C-dist}. These sections are particularly helpful if you want to do some analysis yourself. Read what matters most to you, and determine when it is best for you to skip ahead to the discussion of how to use knowledge about distribution, in Section \ref{sec:distribution-discussion}. You know you can always go back at another time to read a section you skipped.
+
+\begin{enumerate}
+    \item Section \ref{sec:distribution} gives useful symbols. You may already be familiar with consonants being represented as C and vowels as V, from Chapter \ref{ch:syllables}, Section \ref{sec:syllable}. This section introduces some new convenient symbols and explains how they are used in abbreviating statements about the distribution of particular segments.
+    \item \mainpoint{Section \ref{sec:overview-distribution} introduces the concept of limited distribution and shows the basic strategy for determining whether the distribution of some segment is limited, by examining the distribution of [ɾ] in Djeoromitxí. Some readers may want to skip ahead to the discussion section (Section \ref{sec:distribution-discussion}) at this time; other readers may want to read more of this chapter, in order to learn the strategies for identifying limited distribution.}
+    \end{enumerate}
+    The general strategy for determining whether distribution is limited for some segment is to compare its distribution to other segments in its class — to other consonants or to other vowels. 
+    
+    \begin{enumerate}[resume]
+    \item Section \ref{sec:general-distribution} shows how to determine the general distribution of consonants. We do this by looking at sequences, in Section \ref{sec:C-dist-sequences}, and  by looking at syllables,  in Section \ref{sec:C-dist-syllables}. 
+    \item Section \ref{sec:generic-V-dist} shows how to determine the general distribution of vowels.
+ 
+    \item Section \ref{sec:dist-of-specific-sounds} takes the next step in figuring out whether distribution is limited for some segment, by showing how to check the distribution of a particular sound against the distribution table for that class of sounds. This section answers the question of whether the sound chunk that is called an affricate is one segment or two in Djeoromitxí.
+    \item Section \ref{sec:Nakoda-C-distribution} puts all the pieces together through a case study of the limited distribution of voiced stops in Nakoda. This example shows how to go from finding limited distribution of one segment to checking limited distribution of a class of segments.
+    \end{enumerate}
+
+The next section presents another example of distribution, which you might want to read in order to solidify your own understanding. The example also shows how to determine whether some chunk of sound is one segment or two. If you are happy with your understanding after Section \ref{sec:Nakoda-C-distribution} and you don't need help in understanding how to test whether something is one or two sounds, you might want to skip ahead to the final discussion, in Section \ref{sec:distribution-discussion}.  
+    
+\begin{enumerate}[resume] 
+    \item A second case study is given in Section \ref{sec:Dj-C-dist}, where we show how distribution can be used to determine whether a stop-fricative sound series is a sequence of two consonants or is an affricate. 
+    \item The chapter ends with Section \ref{sec:distribution-discussion}, answering the puzzle, explaining a bit about why languages have patterns of limited distribution, and exploring ways to use patterns of limited distribution in community language work.
+\end{enumerate}
+
+
+\section{Introduction}\label{sec:distribution} 
+
+\label{sec:CV-shorthand}
+ 
+\is{linguistic notation|(}In reading linguistic descriptions of the distribution of segments in a language, it is common to see descriptions given in terms of the six  symbols: C, V, \#,  \uline{~ ~ ~}, /, and *. This common shorthand is widely used in all sorts of linguistic writings.\is{linguistic notation!C|(}C (consonant) and V (vowel)\is{linguistic notation!V|(} were already introduced in Chapter \ref{ch:syllables} Section \ref{sec:syllable}. This short section gives definitions and explains how to use the rest of these symbols.
+
+\is{linguistic notation!\#|(}The symbol {\#} stands for word edge, whether the beginning or the end of the word.
+ 
+ We can use the three symbols C, V, and \# to concisely describe the structure of words or parts of words. Instead of writing ``a word that is made up of a consonant followed by a vowel'', we can use the shorthand and say ``a CV word''. Instead of writing ``a cluster of two consonants'' or ``a sequence of two consonants'', we can write ``CC'' or ``a CC cluster'' or ``a CC sequence'' — they all mean the same thing. Instead of writing ``a consonant at the end of a word'' or ``a word-final consonant'', we can write ``C\#''.\label{shorthand}
+
+ \begin{trythisbox}\textit{Try this.} How would you write ``a consonant at the beginning of a word'' or ``a word-initial consonant''? (Both mean the same thing so the shorthand is the same.) Write down your answer before reading our answer.
+ \end{trythisbox}
+ 
+We hope you wrote  ``\#C'' for ``a consonant at the beginning of a word'' or ``a word-initial consonant''. If you had something else, try writing ``a vowel at the end of a word'' (or a ``word-final vowel'') in the shorthand.
+
+Did you come up with ``V\#''? (If you are still having trouble, we suggest you review this section before reading on.)
+
+Continuing with the symbols, the role of ``\uline{~ ~ ~}'' is to say ``this is the location of the segment we are focusing on''. If we want to say that a certain segment occurs at the beginning of a word, we can write ``\# \uline{~ ~ ~}''. To say that a segment is between two vowels, we can write ``V\uline{~ ~ ~}V'', and to indicate  that a segment is at the end of a word, we can write ``\uline{~ ~ ~}\#''.\is{linguistic notation!\#|)}\is{linguistic notation!C|)}\is{linguistic notation!V|)}
+
+\is{linguistic notation!/|(}Sometimes you will see a ``/'' used between a sound segment and a context, to tell us that the segment is found in the context that follows the ``/''. For example, the shorthand statement   ``[b] / V\uline{~ ~ ~}V'' is read as ``the segment [b] is found between two vowels''. The forward slash ``/'' corresponds to ``is found''.
+
+
+ \begin{trythisbox}\textit{Try this.} Write down the meaning of  ``[p] /\uline{~ ~ ~}\#''.
+ \end{trythisbox}
+
+Do you need to review ``\uline{~ ~ ~}'' and ``/'' or did you come up with  ``[p] is found at the end of a word''?
+
+Can you create a shorthand statement?
+
+ \begin{trythisbox}\textit{Try this.} Write down a shorthand version of ``the sound [ʃ] is found before the vowel [i]''. 
+ \end{trythisbox}
+
+ This might have been harder to do. We hope you came up with ``[ʃ] /\uline{~ ~ ~}[i]''.
+
+ We can also use features instead of segments: ``[ʃ] /\uline{~ ~ ~}[V, $+$high, $-$back]'' says ``[ʃ] is found before high front vowels''.  With a statement like this, we expect to see [ʃ] before any high front vowel that the language has, typically [i]. (If you need a list matching features and sounds, see Appendix \ref{Appendix-distinctive-features}; for discussion of features more generally, go to Chapter \ref{ch:signals}. Specific features, such as \gls{[high]} and \gls{[back]} are defined in the glossary of terms linguists use.)
+ 
+ \begin{trythisbox}\textit{Try this.} Write down your interpretation of `[ʃ] /\uline{~ ~ ~}[V, $+$high]'. Look at your statement. Do you expect to find [ʃ] before [i]? [u]? [o]?
+ \end{trythisbox}
+
+ The statement would be very similar to our first statement about [ʃ], with a slight difference — this time, [ʃ]  occurs before \textit{any} high vowel. That means we expect [ʃ]  before both [i] and [u] (but not before [o], because [o] is a mid vowel, not a high vowel). (This is dense material; go slowly and review if needed.)\is{linguistic notation!/|)}
+
+\is{linguistic notation!*|(}Finally, the asterisk ``*'' is used before something that does not occur. This is used in two ways. One is to negate a statement: ``*[p] / V\uline{~ ~ ~}V'' means ``[p] is not found between vowels''. It can also be used to say that a sequence of sounds does not form a word in a language. In Djeoromitxí,  which has only \glspl{open syllable}, a description might include ``*[paɾ]'', to say ``the sequence [paɾ] is not a word in Djeoromitxí''. (Syllables are discussed at length in Chapter \ref{ch:syllables}, if you need to remind yourself.) More generally, we might say ``in Djeoromitxí, *C]\down{σ}'' or ``in Djeoromitxí, *C~/~\uline{~ ~ ~}]\down{σ}'' to say `in Djeoromitxí, consonants are not allowed at the end of a syllable'. (Note that ``]\down{σ}'' is a different use of the square bracket, indicating the boundary of a syllable rather than that something is written in IPA symbols.)
+
+\begin{trythisbox}
+    \textit{Try this.} Write down the meaning of ``*[$-$voice] / V\uline{~ ~ ~}V''.
+\end{trythisbox}
+
+Here's our interpretation of ``*[$-$voice] / V\uline{~ ~ ~}V'' — this statement means that ``voiceless sounds are not found between vowels''.\is{linguistic notation!*|)}
+
+Before ending this section, we put these shorthand symbols and their definitions in a single figure in (\ref{ex:CV-shorthand}) for easy reference.\is{linguistic notation!list of symbols}
+
+\protectedex{\ea \et{Shorthand symbols} \label{ex:CV-shorthand}
+
+\begin{tabular}{llp{3.7in}}
+     a.&C&A consonant  \\
+     b.&V&A vowel\\
+     c. &\#&The edge of a word, either the beginning or the end.\\
+     d. &\uline{~ ~ ~}&The location where a segment of interest is found.\\
+     e. &/&``is found''. The symbol / is used between some segment and some context to say ``this segment is found in this context''.\\
+     f. &*  &``is not''. The ``*'' says that whatever follows is not accepted in the language.
+\end{tabular}
+\z}
+
+You've had some chances to test yourself already. If you need more practice, try the next Comprehension Check. Otherwise, read on.
+
+ \qa{If you want to practice a little more,  match the items in the two columns.
+ 
+\begin{tabular}{lp{.67in}rl}
+a. &/ \uline{~ ~ ~}\# &i. &a cluster of three consonants is not found\\
+b. &\uline{~ ~ ~}C &ii. &is found at the end of a word\\
+c. &*CCC &iii. &is found between a vowel and a consonant\\
+d.  &/ V\uline{~ ~ ~}C    &iv.&before a consonant
+ \end{tabular}
+}
+
+Write down your answers before looking at our explanations. If you get any wrong, please review this section before reading further, since we will use this shorthand a lot in the rest of the book.
+
+\begin{answerbox}{Here's our answer}{}
+
+\begin{enumerate}[a.]
+\item / \uline{~ ~ ~}\# matches ii. \textit{is found at the end of a word} (or \textit{word-final}). The forward slash ``/'' tells us that we are looking at the context where some sound is found. Since \# comes after the underscore, we know that the edge of the word immediately follows the location of the segment we are interested in — for that to be the case, the sound must occur at the end of a word.
+\item \uline{~ ~ ~}C matches iv. \textit{before a consonant} (or \textit{pre-consonantal}). The underscore is followed by a C, the symbol for a consonant, which means the sound we are interested in comes right before a consonant.
+\item *CCC matches i. \textit{a cluster of three consonants is bad} (or \textit{a tri-consonantal cluster is not used in the language}).  C is the symbol for consonants. Three Cs in a row tells us we have three consonants in a row. The * tells us this is  not an accepted sequence in some language.
+\item / V\uline{~ ~ ~}C matches iii. \textit{is found between a vowel and a consonant}.  Again, the forward slash ``/'' tells us that we are looking at the context where some sound is found. V is the symbol for vowels and C is the symbol for consonants. V comes before the context of interest and C comes after that location, as shown by the position of the underscore.  \end{enumerate}
+\end{answerbox}\is{linguistic notation|)}
+
+
+\section{Limited distribution: [ɾ] in Djeoromitxí}\label{sec:overview-distribution}\label{sec:Dj-no-initial-r}
+
+Now that we've introduced the shorthand notation that we use to make statements more concise, we turn to a pattern to illustrate \is{limited distribution}\textit{\gls[format=textib]{limited distribution}} — when a particular sound or class of sounds is not found in a context where we might expect to find it. For example, in Djeoromitxí,\il{Djeoromitxí!distribution of [ɾ]|(}\is{limited distribution!of Djeoromitxí [ɾ]|(}  there are words that begin with consonants, for example \textit{paro} [paɾo] `chicken'. There are no surprises here — we expect to find consonants at the beginning of words in Djeoromitxí and in all languages. Typically languages have consonant-initial words, although there can also be words that start with a vowel in some languages. Chapter \ref{ch:syllables} explains this: It is because syllables typically have \glspl{onset}, and words begin with a syllable.
+
+However,  \citet[15]{DeCastro:2012} makes the unexpected statement that [ɾ] ``does not occur word-initially''. What this means is that, while  words like \textit{paro} [\tcg{pa}ɾ\tcg{o}] `chicken' are found in Djeoromitxí, a word like *[ɾ\tcg{apo}] is not found, because  [ɾ] cannot be at the beginning of a word in the language: *[ɾ] / \#\uline{~ ~ ~}.
+
+Saying that [ɾ] ``does not occur word-initially'' is a statement of limited distribution: Consonants are found at the beginnings of words and [ɾ] is a consonant — we expect to find [ɾ] at the beginnings of words, but we do not.
+
+How can you look at the words of a language and determine whether some sound has limited distribution? A straightforward way is to create a table showing the expected distribution of sounds in your language, and then check whether the sound you are interested in is found in every one of those contexts. For Djeoromitxí,  we need to understand the general distribution of consonants. Then we need to check whether [ɾ] is found in all of the contexts that consonants generally occur in.
+
+To determine the general distribution of consonants in a language, we can make a distribution table. Hopefully, this idea is familiar from the tables we made in Chapter \ref{ch:contrast}.
+
+\subsection{A distribution table for Djeoromitxí consonants }
+
+We know  that in general consonants and vowels alternate in words (CVCVCV...). Sometimes there are consonant clusters (...VCCV...), some words start with a vowel or end with a consonant and sometimes a word is made up of just a vowel. However, in general, most words alternate between consonants and vowels. 
+
+\il{Djeoromitxí!consonant distribution table|(}We can use this observation to make a table showing where we expect to find consonants in the language — at the start of a word, between vowels, and at the end of a word. We try to fill in each cell with words from Djeoromitxí to determine whether consonants are found in all of these contexts. The distribution table (\tabref{ex:dist-C-table-Dj}) shows what this looks like for Djeoromitxí. The row labels give the context in words; the cells show where consonants are found. The first row is for word-initial consonants (\#\uline{~ ~ ~}), the second row is for word-final consonants (\uline{~ ~ ~}\#), and the third row is for intervocalic consonants (V\uline{~ ~ ~}V). The final row, labeled \textit{other}, is a catch-all category in case the language has consonant clusters. The column headed C means that  we are looking at the general distribution of consonants in Djeoromitxí, not the distribution of a specific consonant.
+
+
+\begin{table} \caption{Djeoromitxí consonant distribution} \label{ex:dist-C-table-Dj}
+
+\begin{tabular}{l |ll}
+&\multicolumn{2}{l}{C}\\ \hline
+     \#\uline{~ ~ ~} V &[h\tcg{aˈu}] &`lizard'\\
+     &[p\tcg{aɾo}] &`chicken'\\ \hline
+    \cclg V \uline{~ ~ ~}\#  &\cclg&\cclg\\ \hline
+     V\uline{~ ~ ~}V  &[\tcg{pa}ɾ\tcg{o}] &`chicken'\\ \hline
+     \cclg \textit{other}&\cclg&\cclg\\
+\end{tabular}
+\end{table}
+
+In \tabref{ex:dist-C-table-Dj} we have also filled in Djeoromitxí words in each cell where we found appropriate examples, using black text to show the consonant that fulfills the requirement  — word-initial [h] in [h\tcg{aˈu}] and intervocalic [ɾ] in [\tcg{pa}ɾ\tcg{o}]. We see words in only two of the cells.
+
+We found no words with a consonant at the very end, so that cell is empty: We use gray shading in that row to indicate that we are pretty sure  there are no consonant-final words in Djeoromitxí.  We also see no words in the row labeled \textit{other}, where we would put words with consonants in locations other than the three specific contexts we have identified (such as between a vowel and a consonant). The \textit{other} row is empty and so it, too, is shaded gray. 
+
+We conclude that the general distribution of consonants in Djeoromitxí is that they are found in word-initial position and they are found between vowels, but they are not found at the end of a word, nor anywhere else (that is, consonants are not next to another consonant). (By the way, if you are thinking that it looks like Djeoromitxí has only CV or V syllables, you are right.)\il{Djeoromitxí!consonant distribution table|)}
+
+\il{Djeoromitxí!limited distribution table|(}Now that we know where we expect to find consonants in Djeoromitxí, we can check the distribution of individual consonants to determine whether a consonant is found in all of the expected contexts. Since we are focusing on [ɾ], we make a table showing the distribution of [ɾ] in Djeoromitxí. We do this by using the consonant distribution table template, but filling each cell with words showing [ɾ] in the appropriate context.
+
+\subsection{Distribution table for Djeoromitxí [ɾ]}
+\largerpage
+The distribution in \tabref{ex:dist-r-table-Dj-simple} shows where we find [ɾ] in Djeoromitxí words — the only row with words in it is \tabref{ex:dist-r-table-Dj-simple}b, the row for intervocalic consonants. We've left out the two rows corresponding to  general restrictions on consonants in Djeoromitxí (no word-final consonants, no consonant clusters) since these are not restrictions specific to  [ɾ].
+
+\begin{table} \caption{Djeoromitxí [ɾ] distribution} \label{ex:dist-r-table-Dj-simple}
+\begin{tabular}{ll}
+\begin{tabular}{ll}
+    ~\\
+    a.\\ b.\\ ~ 
+\end{tabular}
+&
+\begin{tabular}{ l|llll}
+&&[ɾ]\\ \hline
+    \cclg \#\uline{~ ~ ~}  &\cclg&\cclg&\cclg\\ \hline
+   V\uline{~ ~ ~}V  &\textit{paro} &[\tcg{p}aɾ\tcg{o}] &`chicken'\\
+     &\textit{piro} &[piɾo] &`language, talk'%18
+\end{tabular}\end{tabular}
+\end{table}
+
+A surprise shows up in the row for word-initial consonants, row \tabref{ex:dist-r-table-Dj-simple}a. There are no words in this row, showing that we found no words beginning with [ɾ]. We used  light gray shading for this row to show that we expected to find words that begin with [ɾ], but we didn't find any such words.
+
+Since we expected word-initial [ɾ] but could not find it, we conclude that the distribution of [ɾ] is limited in Djeoromitxí — the consonant [ɾ] is not found in word-initial position. 
+
+\protectedex{\ea \et{Distribution of [ɾ] in Djeoromitxí} \label{ex:Dj-r-dist-statement}
+
+In Djeoromitxí,  [ɾ] appears only between vowels.  [ɾ]  is not found at the beginning of words. 
+
+In shorthand: *[ɾ] / \# \uline{~ ~ ~}.
+\z} 
+
+We could also include the statement ``[ɾ]  is also not found at the end of a word or next to another consonant'' in (\ref{ex:Dj-r-dist-statement}),  but it is not necessary, and it distracts from the unexpected pattern.  Both the end-of-the-word part and the next-to-another-consonant part are general distributional properties of all consonants in Djeoromitxí, not special properties of [ɾ]: It is better to really focus on the unusual property of [ɾ]. When you are making distribution statements about sounds in your language and encounter a similar situation, think about what will be most helpful to your audience — to include the extra information or to leave it out.\is{limited distribution!statement}\il{Djeoromitxí!limited distribution table|)}
+
+\subsection{The take-away from the investigation of Djeoromitxí [ɾ]}
+
+You may read a description that says some sound or group of sounds has limited distribution in some way, and you may want to check whether that statement is correct for your language. Or you may suspect limited distribution in your language for some particular sound or class of sounds. You can use the method presented here to check the distribution: you find the general distribution for the class of sounds, then you determine whether each sound in the class has regular distribution, or whether there are unexpected gaps. The unexpected gaps are the signal that distribution is limited for those sounds. \il{Djeoromitxí!distribution of [ɾ]|)}\is{limited distribution!of Djeoromitxí [ɾ]|)}
+
+\stoppoint{The next three sections give a how-to on determining the general distribution of consonants (Section \ref{sec:general-distribution}) and vowels (Section \ref{sec:generic-V-dist}), and the distribution of specific sounds (Section \ref{sec:dist-of-specific-sounds}). If you are feeling confident with those determinations, try the Language Explorations in those sections to test yourself. If you are still confident, you may want to jump  to more illustrative examples, starting with Section \ref{sec:Nakoda-C-distribution}.}
+
+\largerpage
+\qa{Soyaltepec Mazatec\il{Soyaltepec Mazatec!limited distribution|(}\is{limited distribution!of Soyaltepec Mazatec [β]|(} is an Otomanguean\il{Otomanguean family}  language spoken in the state of Oaxaca, Mexico. The Mazatec of the Soyaltepec Municipio, described in \citet{Beal:2012}, uses a labial fricative [β], as in these words. (Please note that no practical orthography is given in \citealt{Beal:2012}.) Not all Soyaltepec Mazatec consonants are shown in these words, but we do show all contexts where [β] is found. ({We are grateful to \name{Heather}{Beal} for checking the use of the Soyaltepec Mazatec examples and for reminding us about the consonant clusters.})
+
+Your task is to determine whether  [β] has limited distribution.\smallskip 
+
+\begin{tabular}{ll ll ll}%112
+a.  &[βasɛ] &b.  &[βɛ]   &c.  &[βiʃu]\\
+    &`half' &    &`know'    & &`they fell' %112
+\end{tabular}
+\smallskip
+
+ 
+Since all the words in the list  have a CVCV... structure, you can use the consonant distribution  table below, which is based on the one for Djeoromitxí in \tabref{ex:dist-C-table-Dj}.  We omit rows for  word-final consonants and for consonants next to other consonants since Soyaltepec Mazatec, like Djeoromitxí, has no consonants in either of these contexts. This table shows where we expect to find consonants in Soyaltepec Mazatec.
+
+\begin{center}
+\begin{tabular}{l |p{1in}}
+&\multicolumn{1}{c}{~ ~ C ~ ~}\\ \hline
+     \#\uline{~ ~ ~} V
+     &\\ \hline
+     V\uline{~ ~ ~}V  &
+\end{tabular}
+\end{center}
+
+If you find that [β] has limited distribution, make a statement about its distribution, modeled after (\ref{ex:Dj-r-dist-statement}). (Soyaltepec Mazatec has contrastive tones on vowels. Since tone does not make a difference in the distribution of [β],  we have omitted the tone markings.) 
+
+If you know something about Soyaltepec Mazatec, you probably know that there are consonant clusters in the language. Since this is not a complete study of the language, we are ignoring consonant clusters for this Comprehension Check.
+}
+
+
+
+\begin{answerbox}{Here's our answer}{}
+We put the three words into the Soyaltepec Mazatec distribution table.
+
+\begin{center}
+\begin{tabular}{l |lll}
+&~ ~ C ~ ~\\ \hline
+     \#\uline{~ ~ ~}  &[βasɛ] &`half'\\
+                           &[βɛ]   &`know' \\
+                           &[βiʃu]  &`they fell'\\\hline
+    \cclg V\uline{~ ~ ~}V  &\cclg &\cclg
+\end{tabular}
+\end{center}
+
+
+We see that the only the cell for consonants at the beginning of a word is filled in in this table. There are no examples with [β] between vowels. This shows limited distribution for [β]. Our statement is given below.
+
+[β] appears only word-initially in Soyaltepec Mazatec: *[β]/V\uline{~~~}V.\il{Soyaltepec Mazatec!limited distribution|)} \is{limited distribution!of Soyaltepec Mazatec [β]|)}
+\end{answerbox}
+
+\section{The general distribution of consonants}\label{sec:general-distribution}\label{sec:dist-generic-Cs}
+
+From Section \ref{sec:overview-distribution} in this chapter, you have learned that determining limited distribution of a sound requires knowing  the general distribution of that class of sounds. You also have learned about the two major classes of sounds, consonants and vowels in Chapter \ref{ch:signals}. And you have learned how consonants and vowels can be organized into syllables within words, in Chapter \ref{ch:syllables}. We can put all of this knowledge together to determine the general distribution of consonants and of vowels in any language. These general distributions can then be refined to determine whether a specific sound has limited distribution.
+
+When we think about the distribution of consonants in words, we can think about a sequence of sounds, CVCVCV... We can also divide the sequence into syllables, as in CV.CV.CV... We can use either sequences or syllables to make a distribution table. We talk about each; you may prefer to read only about sequences, in Section \ref{sec:C-dist-sequences}, or only about syllables, in Section \ref{sec:C-dist-syllables}. You can always come back to the other section if you discover you need the additional information for understanding your language.
+
+\subsection{Consonant distribution based on sequences}\label{sec:C-dist-sequences}
+
+Consonants  can begin or end words, and they can come between vowels. We considered these locations in our discussion of Djeoromitxí in Section \ref{sec:Dj-r-dist}. (Linguists also use the words \textit{\gls[format=textib]{context}} and \textit{\gls[format=textib]{environment}} for ``location''; we use the three terms interchangeably.) However, Djeoromitxí had no sequences of consonants; some languages do have them. In this section, we expand our discussion of the distribution of consonants to include languages with CC sequences.
+
+\is{distribution table!consonant sequences|(}By looking at several words in a language, we can usually determine whether the language allows sequences of consonants. If there are no sequences of consonants, then the generic distribution table for consonants has exactly the structure of the one we used  in \tabref{ex:dist-C-table-Dj} for determining the distribution of   [ɾ] in Djeoromitxí.
+
+However, if the language rules allow  consonant sequences, there are more contexts. Suppose we can have two consonants between vowels: VCCV. What are the contexts for each consonant? The first consonant (\tcg{V}C\tcg{CV}) follows a vowel and precedes a consonant, V\uline{~ ~ ~}C. The second consonant (\tcg{VC}C\tcg{V}) follows a consonant and precedes a vowel, C\uline{~ ~ ~}V. This adds two contexts to our table, in the last two rows of  \tabref{ex:dist-C-table-a}.
+
+\begin{table} \caption{Adding contexts to C distribution} \label{ex:dist-C-table-a}
+
+\begin{tabular}{ll}
+\begin{tabular}{ll}
+    ~\\
+    a.\\ b.\\ c.\\ d. \\ e.
+\end{tabular}
+&
+\begin{tabular}{ l|llll}
+&C\\ \hline
+    \#\uline{~ ~ ~} V &\\ \hline
+    V \uline{~ ~ ~}\#  &\\ \hline
+   V\uline{~ ~ ~}V  &\\ \hline
+   V\uline{~ ~ ~}C&\\ \hline
+   C\uline{~ ~ ~}V \\
+\end{tabular}\end{tabular}
+\end{table}
+
+We can continue in this fashion if we find additional CC sequences. Word-initial and word-final CC clusters add more rows to the table, as do clusters of three or more consonants, like \#CCCV..., ...VCCCV..., ...VCCCCV..., ...VCCC\#. The additional contexts are added in Table \tabref{ex:dist-C-table-b}.
+
+\begin{table}
+ \caption{Adding more contexts to C distribution} \label{ex:dist-C-table-b}
+
+\begin{tabular}{l l|rlll}
+&&C\\ \hline
+ a.&   \#\uline{~ ~ ~} V & ~ ~ ~ ~ ~\\ \hline
+ b.&   \#\uline{~ ~ ~} C &\\ \hline
+  c.&  V \uline{~ ~ ~}\#  &\\ \hline
+  d.&  C \uline{~ ~ ~}\#  &\\ \hline
+ e.&  V\uline{~ ~ ~}V  &\\ \hline
+ f.&  V\uline{~ ~ ~}C&\\ \hline
+ g.&  C\uline{~ ~ ~}V \\ \hline
+ h.&    C\uline{~ ~ ~}C \\
+\end{tabular}
+\end{table}
+
+
+\begin{trythisbox}
+    \textit{Try this.} Compare \tabref{ex:dist-C-table-a} and \tabref{ex:dist-C-table-b}. Can you figure out the addition due to word-initial consonants clusters? The addition due to word-final consonant clusters? The addition due to sequences of three or more consonants? (The last one may take a bit of thinking.)
+\end{trythisbox}
+
+Look at \tabref{ex:dist-C-table-a}a and \tabref{ex:dist-C-table-b}a, b. All three refer to word-initial consonants. If consonant sequences are found in a language, then there may be some word-initial consonants that precede another consonant, \#\uline{~ ~ ~} C in \tabref{ex:dist-C-table-b}b, rather than a vowel, \#\uline{~ ~ ~} V in both \tabref{ex:dist-C-table-a}a and \tabref{ex:dist-C-table-b}a. If the language has word-final consonant clusters, we can use the same logic to relate rows \tabref{ex:dist-C-table-b}c, d to \tabref{ex:dist-C-table-a}b.
+
+What about sequences of three (or more) consonants within words — \#CCCV..., ...VCCCV..., ...VCCCCV..., ...VCCC\#, and so on? Only one additional context is added, C\uline{~ ~ ~}C, despite the variety of sequences. In each case, the CCC (or longer) sequence results because one consonant has a consonant on each side of it, whether word-initial \tcg{\#}CCC\tcg{V...}, word-final \tcg{...V}CCC\tcg{\#}, or in the middle of a word, \tcg{...V}CCC\tcg{V...}, \tcg{...V}CCC\tcg{CV...}, and \tcg{...VC}CCC\tcg{V...}. Thus, we require only one additional context,  C\uline{~ ~ ~}C, shown in \tabref{ex:dist-C-table-b}h.\is{distribution table!consonant sequences|)}
+
+\begin{mylangbox}{Exploring my language}{}
+Can you create a consonant distribution table for your language, based on sequences of consonants? Your table should look a lot like either \tabref{ex:dist-C-table-a} or \tabref{ex:dist-C-table-b}.
+\end{mylangbox}\label{mylang:C-dist-1}
+
+
+
+\subsection{Consonant distribution based on syllables}\label{sec:C-dist-syllables}
+
+In some cases, whether a consonant is next to a vowel or next to another consonant may not be the right kind of information that you need. You may want to know whether a consonant is part of an \gls{onset} or part of a \gls{coda}. In that case, you will need to think about contexts in terms of syllable structure instead of consonant sequences.
+
+\is{limited distribution!syllable structure|(}As an example, consider aspirated voiceless consonants in Sierra Popoluca,\il{Sierra Popoluca!distribution of [tʰ]|(}\is{limited distribution!of  Sierra Popoluca [tʰ]|(}  a Mixe-Zoquean language\il{Mixe-Zoquean family} from  the Mexican state of Veracruz. Words showing examples of all the locations where  [tʰ] is found are given in (\ref{ex:SP-aspiration}); there  are no words with  [tʰ] in different location in the word. (Our source is \citet{deJongBoudreault:2009}; the language is also called Soteapanec.)
+
+From these examples, we can tell that Sierra Popoluca has  no words that start with [tʰ] although there are word-initial consonants. We can also tell that Sierra Popoluca has consonant clusters and word-final consonants. %\citealt[31]{deJongBoudreault:2009}
+
+\protectedex{\ea \et{Aspirated [tʰ] in Sierra Popoluca} \label{ex:SP-aspiration}
+
+\begin{tabular}{ll ll ll}
+    &\multicolumn{2}{l}{word edge}&\multicolumn{2}{l}{middle of word}\\
+    &[\tcg{pe}tʰ] &`he swept'     &[\tcg{pu}tʰ\tcg{paʔ}]  &`he is leaving'\\ 
+\end{tabular}
+\z}
+
+When we look closely at (\ref{ex:SP-aspiration}), we see that [tʰ] is not found at the beginning of a word, showing that the distribution of aspirated [tʰ] is restricted. More examination of (\ref{ex:SP-aspiration}) shows that [tʰ] is found  only at the end of a word (in [{pe}tʰ]) or before a consonant (in [{pu}tʰ{paʔ}]). We see this in \tabref{ex:dist-C-sequence-th}. End-of-a-word and before-a-consonant are two separate, quite different, contexts.
+
+\begin{table} \caption{Distribution of [tʰ] in Sierra Popoluca in terms of sequences} \label{ex:dist-C-sequence-th}
+
+\begin{tabular}{ll |ll ll}
+    &   &[tʰ]\\ \cline{2-4}
+initial   &\# \uline{~ ~ ~} V &\cclg&\cclg\\ \cline{2-4}
+final    &V \uline{~ ~ ~} \#  & [\tcg{pe}tʰ] &`he swept'     \\ \cline{2-4}
+medial &V    \uline{~ ~ ~} V &\cclg&\cclg\\ \cline{2-4}
+medial  &V    \uline{~ ~ ~} C &[\tcg{pu}tʰ\tcg{paʔ}]  &`he is leaving'\\\cline{2-4}
+medial  &C  \uline{~ ~ ~} V &\cclg&\cclg\\
+
+\end{tabular}
+\end{table}
+
+Let's consider syllables now. With syllables, there are two contexts for consonants, in the onset \textsubscript{σ}[\uline{~ ~ ~} and in the coda \uline{~ ~ ~}]\textsubscript{σ}. (As you learned in Chapter \ref{ch:syllables}, some languages have complex onsets and/or complex codas, allowing more than one consonant in those positions. In such cases, there are more contexts to consider, within the onset and within the coda.) We can construct a distribution table showing these two contexts.
+
+\begin{table} \caption{C distribution table based on syllables} \label{ex:dist-C-syllable-a}
+
+\begin{tabular}{ll |ll ll}
+    &   &C\\ \hline
+ onset  &\textsubscript{σ}[\uline{~ ~ ~} & \\ \hline
+ coda &\uline{~ ~ ~}]\textsubscript{σ} & \\
+\end{tabular}
+\end{table}
+
+
+When we look at the locations for  aspirated [tʰ] in terms of this table, we see that [tʰ] has an asymmetrical distribution. We use light gray shading to highlight the absence of [tʰ] in onsets.
+
+\begin{table} \caption{Distribution of [tʰ] in Sierra Popoluca in terms of syllables} \label{ex:dist-C-syllable-th}
+
+\begin{tabular}{ll |ll ll}
+    &   &[tʰ]\\ \hline
+ onset  &\textsubscript{σ}[\uline{~ ~ ~} &\cclg&\cclg\\ \hline
+ coda &\uline{~ ~ ~}]\textsubscript{σ}
+        & [\tcg{pe}tʰ] &`he swept'     \\
+& &[\tcg{pu}tʰ\tcg{paʔ}]  &`he is leaving'\\
+\end{tabular}
+\end{table}
+
+From \tabref{ex:dist-C-syllable-th}, we construct a distribution statement for [tʰ] in Sierra Popoluca: [tʰ] is found in syllable codas. Using syllables, the context for [tʰ] is unified; using sequences, we have two separate statements so we do not see the unity.\il{Sierra Popoluca!distribution of [tʰ]|)}\is{limited distribution!syllable structure|)}\is{limited distribution!of  Sierra Popoluca [tʰ]|)}
+
+From examples like this one, we know that some contexts are better described in terms of syllable structure. Naturally, this relies on the concept \gls{syllable}, introduced in Chapter \ref{ch:syllables}. 
+
+\begin{mylangbox}{Exploring my language}{} \label{mylang:C-dist-syl}
+Can you create a consonant distribution table for your language, based on syllables? 
+
+Your table may look exactly like \tabref{ex:dist-C-syllable-a}. However, in some languages, either (or both) onsets and codas may have more than one consonant in them. If your language has complex onsets and/or complex codas, your distribution table will have more rows in it, to accommodate whether the targeted consonant is at the beginning, middle, or end of the onset or the coda. It combines elements of \tabref{ex:dist-C-table-b} with the basic structure of \tabref{ex:dist-C-syllable-a}.
+\end{mylangbox}
+
+\subsection{Summary}
+
+In this section, we have shown two ways of determining the general distribution of consonants, looking at consonants in sequences of sounds and looking at consonants in terms of their position in a syllable. 
+
+We have seen that in Djeoromitxí, the word-initial context is appropriate for identifying the distribution of [ɾ].  Onsets are inappropriate because [ɾ] is found in word-medial onsets.
+
+We saw from Sierra Popoluca that coda position is appropriate for identifying the distribution of [tʰ]. If we were to describe this in terms of CV sequences, we would have two contexts where [tʰ] is found, before another consonant and at the end of a word. Invoking coda position unites these distinct contexts.
+
+In each case, the system used makes the pattern clear and simple. As you work on your language, if you are trying to express the limited distribution pattern of some sound or class of sounds, pay attention to how simple your statement is. If your statement is complex, look at whether you are expressing it in terms of sequences or syllables. You may find simplicity by looking at the pattern from another angle.
+
+\section{The general distribution of vowels}\label{sec:generic-V-dist}
+
+Determining the general distribution of vowels in a language is easier than figuring out the general distribution of consonants, because vowels are always in the nucleus of a syllable. This means we only need to consider sequences of sounds in working out the general distribution of vowels: The syllabic position shows little variation. Because we only need to think about sequences of vowels, we can use the same procedure that we used with  consonants: Finding the row labels by considering the possible locations for vowels. Vowels can come at the start of a word, at the end of a word, and between consonants, so these are the labels for the rows. We can add a ``Vː'' column if the language has long vowels and a V\down{i}V\down{j} column if the language has diphthongs.\is{distribution table!vowels|(} (The subscripted ``i'' and ``j'' are to show that the two vowels in the diphthong are different from each other. There are often limits on which vowels are found in diphthongs and on which vowels can come first and which come second.
+
+\begin{table} \caption{Generic vowel distribution table} \label{ex:dist-V-table}\is{distribution!vowel table}
+
+\begin{tabular}{l|l |l|ll}
+&V&Vː&V\down{i}V\down{j}\\ \hline
+     \#\uline{~ ~ ~} &&&\\ \hline
+     \uline{~ ~ ~}\#  &&&\\ \hline
+     C\uline{~ ~ ~}C     &&&
+\end{tabular}
+\end{table}
+
+For Djeoromitxí, the table would have V and V\down{i}V\down{j} columns. In the sample Djeoromitxí vowel distribution table (in \tabref{ex:dist-Dj-V-table}), we see that words can be found to fill every cell.
+
+\begin{table} \caption{Djeoromitxí vowel distribution table} \label{ex:dist-Dj-V-table}
+
+\begin{tabular}{l |l|l}
+        &V&V\down{i}V\down{j}\\ \hline
+\#\uline{~ ~ ~} &[o\tcg{ɾeka}]&[oit͡ʃi]\\  %nut burr p. 23; one p. 79
+        &`Brazil nut burr'&`one'\\ \hline
+\uline{~ ~ ~}\#  &[\tcg{pak}o]&[\tcg{h}au]\\ %woman p. 23 lizard p. 24
+        &`woman'&`lizard'\\ \hline
+C\uline{~ ~ ~}C     &[\tcg{k}ə\tcg{βi}]&[\tcg{β}au\tcg{dʉ}] \\%dance p. 16 sloth p;. 14
+                         &`dance'        &`sloth'      \\
+\end{tabular}
+\end{table}
+
+When working with a particular language, we can change the column headings to match the types of vowel sequences that we find in words; we then fill in the distribution table with words fitting the criteria defining each cell and use that information to create a statement of vowel distribution for the language. The method is exactly the same as that seen for consonants in Section \ref{sec:dist-generic-Cs}, except that the focus is on vowels, not consonants. 
+
+\begin{trythisbox}
+    \textit{Try this.} Look at \tabref{ex:dist-V-table} and think about your language. Would you use both a V column and a V\down{i}V\down{j} column in your language? Would you use a Vː column? Explain your answers.
+\end{trythisbox}
+
+The discussions in this section and in Section \ref{sec:dist-generic-Cs} addresses the general distribution of consonants and of vowels in languages. Determining whether specific sounds have limited distribution begins with this general distribution. We looked at two examples of this, the distribution of Djeoromitxí [ɾ] and the distribution of aspirated stops in Sierra Popoluca, illustrated with [tʰ]. 
+
+To determine whether any vowel or diphthong has limited distribution in Djeoromitxí, we would compare the distribution of a specific vowel (or diphthong) against the generic pattern established in \tabref{ex:dist-Dj-V-table}. How this is done is the focus of the next section.\is{distribution table!vowels|)}
+
+\section{Determining the distribution of specific sounds}\label{sec:dist-of-specific-sounds}
+
+Knowing the contexts where we can find the consonants and the vowels in the words of a language gives us a new way of looking at specific sounds. We can now answer the question of whether a specific segment actually occurs in all of those contexts. For example, we have seen that in Djeoromitxí, consonants appear before vowels, either at the beginning of a word or inside a word, but never appear next to another consonant. Because we know these contexts, we can examine words for specific segments to determine whether individual consonants appear in each of those contexts. 
+
+A good strategy for doing this is to use the distribution table that we have developed for a language and to change the general ``C'' headings to specific consonants. For example, if we wanted to determine whether [t] occurs in all contexts available for consonants in Djeoromitxí, we can use the distribution table shown in \tabref{ex:dist-C-table-Dj}, but change the column heading to [t], instead of the generic ``C''. Looking through Djeoromitxí word lists shows words with [t], as in \textit{tee} [tɛɛ]  `nephew/niece', \textit{kuti} [kuti] `smooth', and even \textit{teteno} [t\tcg{ɛ}t\tcg{ɛ}n\tcg{o}] `pepper'. We can put these words in the appropriate places in the Djeoromitxí distribution table.
+
+\begin{trythisbox}
+    \textit{Try this.} Take the Djeoromitxí consonant distribution table from \tabref{ex:dist-C-table-Dj} and put the three words with [t] into the correct cells. (Our answer is in \tabref{ex:dist-t-table-Dj}.)
+\end{trythisbox}
+ 
+
+The Djeoromitxí distribution table illustrated in \tabref{ex:dist-t-table-Dj} shows us  that [t] is found in every place that we expect to find it because we find words illustrating [t] both at the beginning of a word and between vowels, the two contexts for consonants in this language. %niece/nephew p. 21, smooth p. 19
+
+\begin{table} \caption{Djeoromitxí [t] distribution} \label{ex:dist-t-table-Dj} \label{ex:Dj-t-dist}
+
+\begin{tabular}{l |ll}
+&[t]\\ \hline
+     \#\uline{~ ~ ~}  &[t\tcg{ɛɛ}]  &`nephew/niece'\\
+     &[t\tcg{ɛtɛno}] &`pepper'\\  \hline
+     V\uline{~ ~ ~}V  &[\tcg{ku}t\tcg{i}] &`smooth'\\
+     &[\tcg{tɛ}t\tcg{ɛno}] &`pepper'
+\end{tabular}
+\end{table}
+
+This is the pattern that we expect to find with all the consonants in Djeoromitxí. In most languages it will be true that  individual consonants appear in any of the contexts that consonants can appear in generally.  Similarly, if a vowel is in a language, we expect to find that it can appear in any context where a vowel is allowed in that language.
+
+\is{limited distribution!analysis|(}\is{analysis!limited distribution|(}The strategy to check whether a given vowel or consonant has the expected general distribution involves two steps. We first create a distribution table showing the contexts for consonants (beginning and ends of words and between two vowels, or the syllabic positions of onset and coda) and for vowels (beginning and ends of words and between two consonants).
+
+We then examine words in the language to be sure that there are words with the target sound in each of the contexts that the general class of sounds is allowed in the language. We did this with Djeoromitxí [t], showing that there are words that start with [t] and words that have [t] between vowels, the two locations for consonants in Djeoromitxí: [t] has regular distribution in the language.
+
+When you check individual segments, you may find limited distribution, as we found with [ɾ] in Djeoromitxí. When you check classes of segments, you may find that an entire class of sounds has limited distribution. This is the case with the class of voiceless stops in Sierra Popoluca. We demonstrated that [tʰ] is found only in coda position, but the same holds true of [pʰ] and [kʰ], as shown by words like [\tcg{ʔanɲɨ}pʰ] `my mouth' for [pʰ] and both [\tcg{pa}kʰ] `bone' and [\tcg{nɨ}kʰ\tcg{pam}] `he's going already' for [kʰ].\is{limited distribution!analysis|)}\is{analysis!limited distribution|)}%p. 30 for [p] and p. 32 for [k].
+
+Our next section works through another example showing the limited distribution of a class of sounds, this time the voiced stops in Nakoda. If you are feeling confident about how to determine general and limited distribution, you might decide to skip this section and go on to the next section. 
+
+Section \ref{sec:Dj-C-dist} discusses how distribution can help determine whether a sound is an affricate or a sequence of two segments. If that doesn't interest you, then skip ahead to Section \ref{sec:distribution-discussion} which discusses how to use distribution in language community work.
+
+\begin{mylangbox}{Exploring my language}{}\label{explore:dist-fill-in-table}
+
+Choose a consonant from your language and try to fill in your consonant distribution table with example words from your language. 
+
+If you come across a word that doesn't match any of the cells you have in your table,  write it down. Keeping track of ``misfits'' provides information that may prove useful, for example by alerting you to having omitted a critical context for your language.
+    
+\end{mylangbox}
+
+
+\section{The limited distribution of voiced stops in  Nakoda}
+\label{sec:Nakoda-C-distribution}
+
+ Nakoda\il{Nakoda!distribution of voiced stops|(}\is{limited distribution!of  Nakoda voiced stops|(} is  a Siouan\il{Siouan family} language (also called   Assiniboine) which is spoken in southern Saskatchewan and  northeastern Montana. Our sources for Nakoda are \citet{Cumberland:2005} and an online dictionary hosted at the American Indian Studies Research Institute at Indiana University Bloomington.\footnote{The online dictionary is available at  \url{http://zia.aisri.indiana.edu/~dictsearch/}; we consulted it between November 22, 2022 and June 7, 2023.}   The first step is working out the general distribution of consonants in Nakoda. Since there are words like [w\k{i}tkó] `be crazy', we know that there are consonant sequences (the [kt] sequence). This means that the generic  \tabref{ex:dist-C-table-a} is missing a few contexts — we also need the context V\uline{~ ~ ~}C (from \tabref{ex:dist-C-table-b}f) to target [t] in [\tcg{w\k{i}}t\tcg{kó}] and the context C\uline{~ ~ ~}V  (from \tabref{ex:dist-C-table-b}g) to target [k] in [\tcg{w\k{i}t}k\tcg{ó}].
+
+ \subsection{The generic distribution table for Nakoda consonants and what to do if you miss something along the way}\label{sec:dist-new-word-types}
+
+ We take a little bit of time in working out the distribution table for Nakoda consonants, to show what to do if you find a word in your language that doesn't fit into the distribution table that you started with.
+
+\is{distribution table!of Nakoda consonants|(}Suppose we are part of a team working on the Nakoda language, and we've filled in the preliminary generic distribution table \tabref{ex:dist-C-table-a} as best we can, using the words in (\ref{ex:Nakoda-prelim-table-words}).
+
+\protectedex{\ea \et{Nakoda words for filling in table} \label{ex:Nakoda-prelim-table-words}
+
+\begin{tabular}{lll lll}
+   \textit{w\k{i}tkó} &[w\k{i}tkó]& `be crazy'  \\
+   \textit{kapéya} &[kapéja] &`to surpass, to do more'    \\
+  \textit{tuwénuk} &[tuwénuk] &`there's no one'
+\end{tabular}
+\z}
+
+
+ Our preliminary filled-in table is given in \tabref{ex:Nakoda-filled-prelim-table}. Notice that the words appear more than once. Each word starts with a consonant, so each word is in the top left cell. The initial consonants are in black to make them easier to spot. One word ends with a consonant, \textit{tuwénuk} [tuwénuk] `there's no one', so it is in the cell for a consonant at the end of a word, with the final [k] in black text. Two words have single intervocalic consonants, while \textit{w\k{i}tkó} [w\k{i}tkó] `be crazy' has a two-consonant sequence between vowels — again, the relevant symbols are in black text to make them stand out.
+
+\begin{table} \caption{Filling in the Nakoda distribution table, preliminary} \label{ex:Nakoda-filled-prelim-table}
+
+\begin{tabular}{l |ll}
+    &C \\ \hline
+\#\uline{~ ~ ~}V &[w\tcg{\k{i}tkó}]&`be crazy'\\
+     &[k\tcg{apéja}]&`to surpass, to do more'\\
+     &[t\tcg{uwénuk}]&`there's no one'\\    \hline
+V\uline{~ ~ ~}\#  &[\tcg{tuwénu}k]&`there's no one'\\ \hline
+V\uline{~ ~ ~}V     &[\tcg{ka}p\tcg{é}j\tcg{a}]&`to surpass, to do more'\\
+     &[\tcg{tu}w\tcg{é}n\tcg{uk}]&`there's no one'\\ \hline
+V\uline{~ ~ ~}C     &[\tcg{w\k{i}}t\tcg{kó}]&`be crazy'\\ \hline
+C\uline{~ ~ ~}V     &[\tcg{w\k{i}t}k\tcg{ó}]&`be crazy'
+\end{tabular}
+\end{table}
+
+From our filled-in \tabref{ex:Nakoda-filled-prelim-table}, we make a preliminary statement about the distribution of consonants in Nakoda — that words can begin and end with a single consonant, and there can be one or two consonants between vowels. However, there are a couple problems with \tabref{ex:Nakoda-filled-prelim-table}: Inspection of more Nakoda words shows that we have missed two important properties of consonant distribution in the language because we didn't look at enough words. These missing properties mean that our general statement about the distribution of Nakoda consonants is not quite right.\is{distribution table!of Nakoda consonants|)}
+
+It's useful to look at both of these missed properties, in case you encounter something similar when you are working on your language. We discuss one of them in Section \ref{sec:Nakoda-sma-deep} and the other in Section \ref{sec:Nakoda-CCC}.
+
+\subsubsection{What do we do when we encounter  \textit{šmá}  [ʃma] `deep'?}\label{sec:Nakoda-sma-deep}
+\largerpage
+We keep collecting words in Nakoda because we want to make a complete description of the language. Eventually, we start finding words like \textit{šmá}  [ʃma] `deep' and \textit{tká} [tká] `be heavy'. These words surprise us because they begin with two consonants, and they are the first words we have encountered that begin this way.\is{distribution table!repair strategy|(} At the same time, they are easy to add to our table because we already know that CC-initial words are a possibility in some languages. So we add the row for an initial consonant that is followed by another consonant, \#\uline{~ ~ ~}C, giving rise to \tabref{ex:Nakoda-filled-prelim-table-initial-CC-added} — and modify our summary statement of consonant distribution to include the possibility of two consonants together at the start of a word. %34, dictionary
+
+
+\begin{table} \caption{Filling in the Nakoda distribution table, preliminary} \label{ex:Nakoda-filled-prelim-table-initial-CC-added}
+
+\begin{tabular}{l |ll}
+    &C\\ \hline
+\#\uline{~ ~ ~}V &[w\tcg{\k{i}tkó}]&`be crazy'\\
+                    &[k\tcg{apéja}]&`to surpass, to do more'\\
+                    &[t\tcg{uwénuk}]&`there's no one'\\    \hline
+\#\uline{~ ~ ~}C    &[ʃ\tcg{m}\tcg{á}] &`deep'\\
+                    &[t\tcg{ká}] &`be heavy' \\ \hline     
+\uline{~ ~ ~}\#  &[\tcg{tuwénu}k]&`there's no one'\\ \hline
+V\uline{~ ~ ~}V     &[\tcg{ka}p\tcg{é}j\tcg{a}]&`to surpass, to do more'\\
+     &[\tcg{tu}w\tcg{é}n\tcg{uk}]&`there's no one'\\ \hline
+V\uline{~ ~ ~}C     &[\tcg{w\k{i}}t\tcg{kó}]&`be crazy'\\ \hline
+C\uline{~ ~ ~}V     &[\tcg{w\k{i}t}k\tcg{ó}]&`be crazy'\\
+ &[\tcg{ʃ}m\tcg{á}] &`deep'\\ 
+                    &[\tcg{t}k\tcg{á}]&`be heavy' \\ 
+\end{tabular}
+\end{table} 
+
+With this new information, we can say that Nakoda words start with one or two consonants, have at most one consonant at the end, and can have one or two consonants between vowels. (If you are excited about syllables, you will be thinking that Nakoda allows complex onsets as well as allowing single consonant codas, and you are right.)
+
+This scenario — of having filled in a table and then later finding words that go into cells that you hadn't included (or had shaded gray because you thought they were empty) — sometimes happens. It is an easy one to recover from — add the row (or take away the gray shading showing the cell is empty) and put the words in the cell instead, then modify your summary statement of the distribution of sounds in your language.
+
+
+\begin{trythisbox}
+    \textit{Try this.} What would you do if you were working on Nakoda and came across the word \textit{penmná} [{pʰe}{nmn}{á}] `be the odor of smoke'? Try to come up with your own answer before reading the next section. %p. 33
+\end{trythisbox}
+
+\subsubsection{What do we do when we encounter \textit{penmná} [{pʰe}{nmn}{á}]  `be the odor of smoke'?}\label{sec:Nakoda-CCC}
+
+Someone who continues to work on Nakoda may come across one of the few words in the language that has three consonants in a row, for example the word \textit{penmná} [{pʰe}{nmn}{á}]  `be the odor of smoke' which has a sequence of [nmn] right in the middle. 
+
+We are caught off guard, but we recover quickly. All that is necessary is to admit we had missed the CCC sequences and add the relevant row to our distribution table — the C~/~C\uline{~ ~ ~}C. The adjusted distribution table is shown in \tabref{ex:Nakoda-filled-table}. (Again, if you are excited about syllables, you will see view this as a combination of a coda followed by a complex onset, \textit{penmná} [{pʰe}{n.mn}{á}]  `be the odor of smoke'.)
+
+\begin{table}[t]
+
+\caption{Filling in the Nakoda distribution table, final} \label{ex:Nakoda-filled-table} %words from p. 32
+
+\begin{tabular}{l |ll}
+    &C\\ \hline
+\#\uline{~ ~ ~}V &[w\tcg{\k{i}tkó}]&`be crazy'\\
+                    &[k\tcg{apéja}]&`to surpass, to do more'\\
+                    &[t\tcg{uwénuk}]&`there's no one'\\    \hline
+\#\uline{~ ~ ~}C    &[ʃ\tcg{m}\tcg{á}] &`deep'\\
+                    &[t\tcg{ká}] &`be heavy' \\ \hline     
+\uline{~ ~ ~}\#  &[\tcg{tuwénu}k]&`there's no one'\\ \hline
+V\uline{~ ~ ~}V     &[\tcg{ka}p\tcg{é}j\tcg{a}]&`to surpass, to do more'\\
+     &[\tcg{tu}w\tcg{é}n\tcg{uk}]&`there's no one'\\ \hline
+V\uline{~ ~ ~}C     &[\tcg{w\k{i}}t\tcg{kó}]&`be crazy'\\
+&[\tcg{pʰe}n\tcg{mná}] &`be the odor of smoke'        \\ \hline
+C\uline{~ ~ ~}V     &[\tcg{w\k{i}t}k\tcg{ó}]&`be crazy'\\
+ &[\tcg{ʃ}m\tcg{á}] &`deep'\\ 
+                    &[\tcg{t}k\tcg{á}]&`be heavy' \\ 
+                    &[\tcg{pʰenm}n\tcg{á}] &`be the odor of smoke'        \\   \hline
+C\uline{~ ~ ~}C    &[\tcg{pʰen}m\tcg{ná}] &`be the odor of smoke'
+\end{tabular}
+\end{table}
+
+It can be helpful in identifying parts of the table to group the rows into those looking at initial consonants, those looking at final consonants, and those looking at medial consonants. We repeat the table from \tabref{ex:Nakoda-filled-table} in \tabref{ex:Nakoda-final-generic-C-distribution} to show what we mean. We also shorten the table by including only one example of each type.
+
+
+\begin{table}[t]
+\caption{The final Nakoda distribution table, rearranged} \label{ex:Nakoda-final-generic-C-distribution} %words from p. 32
+
+\begin{tabular}{ll |ll}
+&    &C \\ \hline
+initial&\#\uline{~ ~ ~}V &[w\tcg{\k{i}tkó}]&`be crazy'\\    \cline{2-4}
+&\#\uline{~ ~ ~}C    &[ʃ\tcg{m}\tcg{á}] &`deep'\\   \hline\hline
+final&\uline{~ ~ ~}\#  &[\tcg{tuwénu}k]&`there's no one'\\ \hline\hline
+medial&V\uline{~ ~ ~}V     &[\tcg{ka}p\tcg{é}j\tcg{a}]&`to surpass, to do more'\\ \cline{2-4}
+&V\uline{~ ~ ~}C     &[\tcg{pʰe}n\tcg{mná}] &`be the odor of smoke'        \\\cline{2-4}
+&C\uline{~ ~ ~}V     &[\tcg{w\k{i}t}k\tcg{ó}]&`be crazy'\\  \cline{2-4}
+&C\uline{~ ~ ~}C    &[\tcg{pʰen}m\tcg{ná}] &`be the odor of smoke'
+\end{tabular}
+\end{table}
+
+We can say that Nakoda words start with one or two consonants, have at most one consonant at the end, and can have between one and three consonants between vowels. (If you are keeping track of syllables, you expected this — a coda followed by a CC onset results in three consonants between vowels.)\il{Nakoda!distribution of voiced stops|)}\is{limited distribution!of  Nakoda voiced stops|)}
+
+This scenario, of suddenly finding words that show  that the original distribution table needs additional rows, may happen as you work on your language. Incorporating the new information is straightforward: We simply add a row with the appropriate label to our distribution table, and adjust any statements we've made based on the original formulation of the distribution table.\is{distribution table!repair strategy|)}
+
+\subsubsection{The take-away}
+
+New discoveries that we might make about a language — such as discovering that we missed words that start with a CC sequence — are frequent occurrences. In many cases, these oversights are easily remedied when we come across new information, simply by adding the relevant row and filling the new cells. Perhaps the hardest part with a discovery of this sort is reviewing the summary statements you have made about the distribution of those sounds and adjusting them appropriately. 
+
+\begin{mylangbox}{Exploring my language}{}
+    Back on p. \pageref{explore:dist-fill-in-table}, you were asked to keep track of words that didn't seem to fit into a cell in the consonant distribution table for your language. 
+    
+    Examine those words and modify your consonant distribution table, if necessary, so that the table accommodates all types of words in your language.  Put those words in the new distribution table, to make sure you've covered all possibilities.
+\end{mylangbox}
+
+\subsubsection{Isn't there an easier way to do this?}
+
+\is{distribution!analysis|(}Wouldn't it be easier just to go through a lot of Nakoda words and write down where we find the consonants in them, without making all these tables? For example, we could look at the word \textit{én} [\tcg{é}{n}] `at, to, there, in', and see that it has the consonant [n] at the end of the word following a vowel. This shows us that consonants are found following a vowel at the end of a word, so we would put the ``end of the word'' context on our list, C/V\uline{~ ~ ~}\# \textit{a consonant can be found after a vowel at the end of a word}.
+
+Using this intuitive method, you would continue like this until we thought we had identified all the contexts for Nakoda consonants. 
+
+There are a few of problems with the intuitive method.
+
+First, it isn't clear when you are done. It isn't a matter of looking at ``enough'' words: Being done depends on what the C and V patterns are in the words you check. If all your words had the VC pattern of \textit{én} [\tcg{é}{n}] `at, to, there, in', for example, you would never know that you could also find words with  consonants at the beginning of a word or between vowels. 
+
+Second, every time you find a new word, you need to run through your entire list to make sure that all the consonant contexts in the word are on your list. This makes it hard to realize whether you have discovered a new context — you may miss something in your list, especially when it starts to get long. 
+
+Third, it really helps to have an organized list when you start looking at the distribution of particular consonants. With the intuitive method, you need to inspect all the contexts on your list and organize them yourself.
+
+These problems don't occur if you use the systematic approach presented in this chapter, so you may find  the systematic method more effective. Because it is systematic, it is easy to tell whether you've considered all the relevant contexts. It has an internal organization so it is easy to see whether there is a pattern. It is easy to see if you have found a consonant in a  new context, and if so, it is easy to expand the system to check on that additional context. And it extends to all languages, not just Nakoda.\is{distribution!analysis|)}
+
+
+\subsection{Limited distribution of {the voiced labial stop} [b] in Nakoda}\label{sec:dist-Nakoda-b}
+
+Now that we have finalized the general consonant distribution table for Nakoda,\il{Nakoda!distribution of voiced stops|(}\is{limited distribution!of  Nakoda voiced stops|(} we can start looking at the distribution of individual consonants. With the general distribution table, it is easy to check for limited distribution. We choose the consonants we want to look at, and test whether they occur in all of the Nakoda consonant contexts. If there are empty cells, we have found limited distribution.
+
+We start with the voiced labial stop consonant, [b],  and show that it has limited distribution in Nakoda. This is straightforward now that we have identified the contexts where consonants can occur in Nakoda. All we need to do is check whether there are words with [b] in each of the contexts listed in \tabref{ex:Nakoda-final-generic-C-distribution}. Since we are looking at the distribution of [b], we use [b] to head our column. Each cell can be filled with words that show [b] in the relevant context.
+
+\subsubsection{Filling in the distribution table for [b]}
+We give a filled table showing the distribution of [b] in \tabref{ex:Nakoda-b-distribution}. What do you notice about the distribution of [b] — is it limited or not? (As before, we use black type to emphasize the [b]  while other segments are in gray type.  We use gray shading in the  cells where we found no examples to fill the cell.)
+
+\begin{table} \caption{Nakoda [b] distribution}\label{ex:Nakoda-b-distribution}
+
+\begin{tabular}{l l|cl l}
+    &     &  &[b]&\\ \hline
+final&\cclg V \uline{~~~} \# &\cclg&\cclg&\cclg\\ \hline
+initial&\cclg \# \uline{~~~} V &\cclg&\cclg&\cclg\\ %16
+    &\cclg \# \uline{~~~} C&\cclg&\cclg&\cclg\\\hline %34
+medial    &V \uline{~~~} V &\textit{sába}&[\tcg{sá}{b}\tcg{a}]   &`black' \\
+&\cclg V \uline{~~~}  C &\cclg&\cclg&\cclg\\
+&\cclg {C \uline{~~~}  V}&\cclg&\cclg&\cclg\\
+&\cclg C  \uline{~~~} C &\cclg&\cclg&\cclg
+
+\end{tabular}
+\end{table}
+
+In our distribution \tabref{ex:Nakoda-b-distribution}, just one cell  is filled. Every other cell is empty. The only context for voiced labial [b] in Nakoda is between vowels — a very limited distribution.\is{limited distribution!statement}
+
+\subsubsection{Distribution statement for {the voiced labial stop} [b]}
+ When we examine \tabref{ex:Nakoda-b-distribution}, we see that {the voiced labial stop} [b] appears in only one row  and so in only one context -- between two vowels. This makes it easy to characterize the distribution of [b], (\ref{ex:Nakoda-b-distribution-statement}).
+
+\protectedex{\ea \et{Nakoda [b] limited distribution statement} \label{ex:Nakoda-b-distribution-statement}
+
+In Nakoda, the voiced labial stop [b] is in limited distribution, found only between vowels. In shorthand with features:
+\begin{center} {[labial, $+$voice, $-$continuant]} / V\uline{~ ~ ~}V\\
+\textit{The labial voiced stop ([b]) is found between two vowels.}\end{center}
+\z}
+
+
+\begin{mylangbox}{Exploring my language}{}
+    Do you suspect that there is limited distribution of some consonant  or class of consonants in your language? Use the consonant distribution table for your language to determine whether your suspicions are well-founded. 
+
+    End with a statement summarizing your results, stating either that the distribution is regular or that it is limited. If you find limited distribution, model your statement on our statement in (\ref{ex:Nakoda-b-distribution-statement}). 
+\end{mylangbox}
+
+\subsubsection{The take-away from making an explicit statement}
+
+\is{limited distribution!statement|(}Making an explicit statement about limited distribution can be useful for a variety of reasons. It gives something to share with others to help clarify the rules of pronunciation, whether in a classroom, a grammar, or a dictionary.\is{dictionary-making}
+
+An explicit statement also  might encourage us to look more deeply at the language. For example, the limited distribution of [b] in Nakoda refers to a voiced stop. This might make you wonder — is distribution limited only for  [b], or do other voiced stops behave the same way? How would you go about answering this question? Think about how you would answer this question before you continue reading — in the next section, we show one way to determine whether other Nakoda voiced stops have the same distribution.\is{limited distribution!statement|)}
+
+\subsection{What about other voiced stops in Nakoda?}\label{sec:Nakoda-voiced-stop-class}
+
+We sometimes see \gls{similar} segments follow the same pattern.\is{similarity!analytic strategy} Since [b] is a voiced stop, it makes sense to check whether the other voiced stops in Nakoda, [d] and [ɡ], have the same limited distribution.
+
+In doing this, we are using a general analysis strategy of starting with one segment,\is{analysis!small-to-large} and then moving on to other, similar, segments — rather than trying to tackle all segments in a language at the same time. We start small, then build to a larger picture. Starting big can get confusing very quickly, which can be frustrating — and can make it hard to see a pattern. You may find the small-to-big strategy useful in your own analytic work or when explaining patterns to others.
+
+\subsubsection{A distribution table for three consonants, [b], [d] and [ɡ]}
+
+We use the same strategy we used with [b] for [d] and [ɡ] — checking whether each consonant is found in all the contexts that consonants are found in generally. We extend our distribution table by adding columns for the other voiced stops, [d] and [ɡ], so we have a table with three columns. The extended distribution table is given in \tabref{ex:Nakoda-bdg-distribution}, with words filled in. Examine this distribution table — do [d] and [ɡ] have the same limited distribution as [b]?
+
+\begin{table} \caption{Nakoda voiced stop distribution} \label{ex:Nakoda-bdg-distribution}
+
+\begin{tabular}{ll|c|c|c}
+        &  &{[b]}&{[d]}&[ɡ]\\ \hline
+final&\cclg \#\uline{~~~} V&\cclg&\cclg&\cclg   \\ \hline
+initial&\cclg  \# \uline{~~~} C&\cclg&\cclg&\cclg \\\hline
+medial&V\uline{~~~}V&\textit{sába} [\tcg{sá}{b}\tcg{a}]   &\textit{nedám}    [\tcg{ne}d\tcg{ám}]  &\textit{wag\k{ú}}  [\tcg{wa}{ɡ}\tcg{\k{ú}}]
+  \\%73
+&& `black'&`over.here'&`covet'\\
+&\cclg V\uline{~~~}C &\cclg&\cclg&\cclg    \\
+&\cclg C\uline{~~~}V   &\cclg  &\cclg&\cclg\\
+\end{tabular}
+\end{table}
+
+
+We hope that you said that the three voiced  stops have the same pattern of limited distribution in Nakoda. Only one row is filled  in each of the columns  in \tabref{ex:Nakoda-bdg-distribution}, the row where the voiced stops [b], [d], and [ɡ] are  between vowels.
+
+\subsubsection{Describing the distribution of the voiced stops in Nakoda}
+
+What remains is to modify our statement of the limited distribution of [b] in Nakoda, (\ref{ex:Nakoda-b-distribution-statement}), to include all voiced stops. The original, with the references to labials in gray text, said: \textit{In Nakoda, the voiced \tcg{labial} stop \tcg{[b]} is in limited distribution, found only between vowels. In shorthand with features, \textit{[labial, $+$voice, $-$continuant] is found only between vowels}.} Instead of referring to the labial [b], we want to refer to all stops, an easy change to make. We simply refer to ``voiced stops'' instead of ``the voiced labial stop''. The revised statement is given in (\ref{ex:Nakoda_bdg-limited_distribution}).\is{limited distribution!statement}
+
+\protectedex{\ea \et{Nakoda limited distribution of voiced stops}\label{ex:Nakoda_bdg-limited_distribution}
+
+In Nakoda, voiced  stops {[b], [d], and [ɡ]} are in limited distribution, found only between vowels. In shorthand with features: \\
+\begin{center}
+    {[$+$voice, $-$continuant]} / V\uline{~ ~ ~}V
+\end{center} 
+
+\z}
+
+
+\is{limited distribution!statement with features|(}Linguists prefer to use features to describe such statements because features unify the sounds that are found in this context — it is not a random list of any group of sounds, but rather it is a set of sounds that is uniquely classified as [$+$voice, $-$continuant]. Using features in this way also suggests what we should find if there are other stops in the language besides the ones we've considered — we expect to find voiced stops only between vowels.
+
+The statement  (\ref{ex:Nakoda_bdg-limited_distribution}) tells how to pronounce Nakoda stops — they are voiced only when they are found between vowels.\is{limited distribution!statement with features|)}
+
+\is{assimilation|(}If you look at a lot of languages, you will find that it is not unusual to find  voiced consonants between vowels, just like we see in Nakoda. This type of pattern is called voicing \textit{\gls[format=textib]{assimilation}}. Assimilation occurs when neighboring sounds are more like each other. We know that voicing  occurs when the vocal folds continue to vibrate while a sound is being pronounced.  Vowels are almost always voiced, so a stop with a vowel on each side is surrounded by voicing. A voiced stop between the two vowels is more similar to the vowels than a voiceless stop would be.  We can also find assimilation of nasality, roundness, and so on.
+
+\qa{Suppose you continued to work with Nakoda, and realized that the language also has a voiced affricate [d͡ʒ].\is{assimilation|)}
+
+Do words like  \textit{ecé} [{e}d͡ʒ{é}] `only' make you curious whether [d͡ʒ] follows the same pattern of limited distribution as we found with the voiced stops [b], [d], and [ɡ]? Explain your answer.
+}
+
+\begin{answerbox}{Here's our answer}{}
+We hope that these words do make you curious about whether the  limited distribution of voiced stops in Nakoda includes the voiced affricate [d͡ʒ]  as well. The voiced [d͡ʒ] is between vowels in \textit{ece}    [\tcg{e}d͡ʒ\tcg{é}] `only' — exactly where we saw voiced stops.  In fact, further exploration of Nakoda\il{Nakoda!distribution of voiced stops|)}\is{limited distribution!of  Nakoda voiced stops|)} words leads to the conclusion that the limited distribution pattern extends to the voiced affricate as well as the voiced stops.
+\end{answerbox}%only:20 %ten:79
+
+ \subsubsection{The take-away from the distribution of [b], [d], and [ɡ]}
+
+ Our exploration of the distribution of [b], [d], and [ɡ] shows us that similar consonants sometimes have the same  distribution. The consonants [b], [d], and [ɡ] are similar because each is voiced and each is a stop; they differ in having different places of articulation. They have the same distribution, appearing only between vowels. We often find a class of similar sounds behaving the same way in a language.
+
+\is{limited distribution!analysis|(}We used a single member of the class, in this case [b], as an entry to the pattern. Once we found limited distribution, we checked to see if other members of the same class had the same pattern. We could have begun with any of the voiced stops, [b], [d], or [ɡ], as our entry point into the pattern. If a class of sounds has the same pattern, you can start with any member of the class to find the pattern, then extend the distribution table to check other members of the class.
+
+ It is also possible to begin with the extended table, jumping right to \tabref{ex:Nakoda-bdg-distribution}, rather than using a single member of a class as an entry point. As you become more confident, you may decide you prefer testing all members of a class at the same time.\is{limited distribution!analysis|)}
+
+
+\section{One or two consonants? Djeoromitxí affricates and stops} \label{sec:Dj-C-dist} \label{sec:Dj-r-dist} \label{sec:limited-distribution}
+
+In this section, we use the concept of the general distribution of consonants to determine whether a particular sound we hear in Djeoromitxí\il{Djeoromitxí!affricate analysis|(}\is{affricate!analysis as one segment|(} is a single segment, one consonant, or a sequence of  two segments, two consonants. Specifically, we are trying to determine whether what we hear is an affricate or a stop followed by a fricative. This issue arises in many languages, and is important in determining the sounds of the language. \stoppoint{If you don't face this question in your language, and you don't need another example showing how to determine limited distribution, you might jump ahead to the closing discussion, in Section \ref{sec:distribution-discussion}.}
+
+\subsection{Affricates or stop-fricative sequences?}\label{sec:Dj-affricate-or-CC}
+
+\citet{DeCastro:2012} states that Djeoromitxí has stops, fricatives, and affricates: Stops include voiceless [p], [t], [k], and voiced [b], [d]; fricatives are voiced labial [β] and voiceless laryngeal [h]. Our focus here is on the third class of segments, the affricates. 
+
+Affricates are segments that begin with a stop closure but end with a fricative. Two of the Djeoromitxí affricates are fairly common, post-alveolar voiceless [t͡ʃ] and voiced [d͡ʒ]. The other  Djeoromitxí affricates are relatively uncommon. One has  labial closure and labial release, written [p͡ɸ]. Others have labial closure and alveolar release, written [p͡s] and  [b͡z].
+
+This raises a question: Why are these sounds treated as single consonants, the one-consonant view? Why not simply say they are all sequences of two consonants — [p] and [ɸ], [p] and [s], [b] and [z], [t] and [ʃ], [d] and [ʒ] — the two-consonant view? One could even imagine a hybrid view — with [t͡ʃ] and [d͡ʒ] alongside [p] and [ɸ],  [s], [b] and [z].
+
+The answer is clear when we consider distribution. The one-consonant view says each of these sounds is one segment, an  affricate, and each should pattern just like all the other single consonants. If we adopt the two-consonant view, then each is a sequence of a stop and a fricative, and the distribution of certain  stops and the fricatives is quite different from the distribution of any other consonant in the language — as well as being different from each other. Distribution shows why it makes sense to adopt the one-consonant view, to think of these sounds as affricates and  not as a CC sequence. 
+
+In the next two sections, we look at  distribution, first in terms of the one-consonant view (thinking of the sounds as affricates), and then in terms of the two-consonant view (thinking of the sounds as sequences of stop and fricative). If your language has sounds that might be affricates, but that might also be stop-fricative sequences, this section shows you how to determine which analysis makes most sense for your language. 
+
+\subsection{One-consonant view: Affricates [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ],  [d͡ʒ]}
+
+In this section, we see that there are no surprises in the distribution of consonants if we take the one-consonant view and treat these sounds as  affricates. 
+
+Given the general distribution of consonants in Djeoromitxí, we expect to find each consonant at the beginning of some words as well as between vowels in some words. So we expect to see affricates in exactly those two positions. To determine whether this is the case, we make a distribution table similar to the one made for [t] in \tabref{ex:dist-t-table-Dj}. We modify the distribution table by having a column for each of the  affricates, [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ], [d͡ʒ].  As \tabref{ex:dist-ps-bz-etc-table-Dj} shows, each affricate is found at the beginning of a word and each is found between vowels, the standard distribution for consonants in Djeoromitxí.
+
+
+\begin{table} \caption{Djeoromitxí [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ], and [d͡ʒ] distribution} \label{ex:dist-ps-bz-etc-table-Dj}
+
+\begin{tabular}{l |c |c|c|c|c}
+       &[p͡ɸ] &[p͡s]  &[b͡z]    &[t͡ʃ]    &[d͡ʒ] \\ \hline
+\#\uline{~~~} &\textit{põ} &\textit{psihe}&\textit{bziru}&\textit{txori}&\textit{djiri}\\
+    &[p͡ɸ\tcg{õ}] &[p͡s\tcg{ihɛ}]  &[b͡z\tcg{iɾu}]  &[t͡ʃ\tcg{oɾi}]  &[d͡ʒ\tcg{iɾi}]   \\
+     &`grandson'&`to wed'  &`water'  &`fish eagle'  &`child' \\\hline
+     V\uline{~~~}V &\textit{kupü} &\textit{nitopsi}&\textit{djebzi}&\textit{txitxika}&\textit{todjo}\\
+     &[\tcg{ku}p͡ɸ\tcg{ʉ}]&[\tcg{nito}p͡s\tcg{i}]  &[\tcg{d͡ʒe}b͡z\tcg{i}]  &[\tcg{t͡ʃi}t͡ʃ\tcg{ika}]  &[\tcg{to}d͡ʒ\tcg{o}]   \\
+     &`forest'&`to fart'  &`full, flood'  &`tick' (insect)  &`crooked'   %17-18
+\end{tabular}
+\end{table}
+
+All the appropriate cells are filled in \tabref{ex:dist-ps-bz-etc-table-Dj}. If we adopt the one-consonant view and think of these sounds as affricates, we see that their distribution is exactly as expected given what we know of the distribution of consonants in Djeoromitxí.
+
+As the next section shows, distribution is quite different if we adopt the two-consonant view, and think of these sounds as  sequences of two consonants.
+
+\subsection{Two-consonant view: CC sequences [p][ɸ], [p][s], [b][z], [t][ʃ], and [d][ʒ]} 
+
+Under the two-consonant view, each of these sounds is composed of two consonants, a stop and a fricative. This means that there are nine sounds whose distribution we need to check — four stops, [p], [b], [t], [d], and five fricatives, [ɸ], [s],  [z], [ʃ], [ʒ]. To check distribution, we again follow use our consonant distribution table, first  filling it in with words that show the distribution of all four stops, in \tabref{ex:dist-p-b-d-table-Dj}. We start with the stops, because De Castro says that these stops are part of the consonant inventory of Djeoromitxí.
+
+\begin{table} \caption{Djeoromitxí [p], [b], [t], [d] distribution} \label{ex:dist-p-b-d-table-Dj}
+
+\begin{tabular}{l |c|c|c|c}
+&[p]&[b]&[t]&[d]\\ \hline
+     \#\uline{~ ~ ~}  &\textit{piti}&\textit{berece}&\textit{tee}&\textit{dudu}\\
+     &[p\tcg{iti}]  &[b\tcg{ɛɾɛt͡ʃɛ}] &[t\tcg{ɛɛ}]   &[d\tcg{udu}] \\
+     &\textit{cicada species}&`bat' &`nephew/niece' &`to walk' \\\hline
+     V\uline{~ ~ ~}V  &\textit{kupa}&\textit{kuti}&\textit{hibo}&\textit{kudi}\\
+     &[\tcg{ku}p\tcg{a}]  &[\tcg{hi}b\tcg{o}]  &[\tcg{ku}t\tcg{i}] &[\tcg{ku}d\tcg{i}] \\
+     &`moon'&\textit{an animal} &`smooth' &`deer' 
+\end{tabular}
+\end{table}
+
+But this doesn't capture the full distribution of stops and fricatives under the two-consonant view because if the sounds we hear are a sequence of two consonants, then we must admit that there are CC sequences in Djeoromitxí — and now we need to check V\uline{~ ~ ~}C and C\uline{~ ~ ~}V contexts.
+
+Let's look at stops first. \tabref{ex:dist-p-b-d-preC-table-Dj}, pairing stops (heading the columns) with fricatives (labeling the rows), makes this highly skewed distribution visually clear. Before reading the next paragraphs, it might help to flip the page and look at \tabref{ex:dist-p-b-d-preC-table-Dj} to see how the table reveals the skewed distribution.
+
+If we insist that these sounds are each a sequence of two consonants, we must say that stops have a very unusual distribution for consonants in Djeoromitxí, in four ways. First, we must say that  stops — and only stops — can appear before another consonant. Second,  these sounds cannot occur before just any other consonant. They can only occur before a fricative. Third, each of them occurs before a very specific fricative, not just any fricative. Finally, the fifth stop in Djeoromitxí, the velar [k], does not appear before any fricatives.
+
+As shown by the empty rightmost column, [k] has the expected distribution for consonants. This same distribution holds for other consonants in Djeoromitxí, except for the ones in this table. As shown by the diagonal,  [p] is found only before [ɸ] or [s], while the others are found before exactly one consonant each — [b] is found only before [z], [t] only before [ʃ], and [d] only before [ʒ]. Both the stops and the fricatives have very limited distribution.
+
+As \tabref{ex:dist-p-b-d-preC-table-Dj} shows, the two-consonant view requires a special and very complex restriction on the distribution of both stops and fricatives. They do not occur freely in combination with any consonant. Stops only precede fricatives, fricatives only follow stops, and each occurs only in combination with one specific consonant, except [p] which occurs before two different fricatives.
+
+\begin{table} \caption{Djeoromitxí [p], [b], [t], [d], [k] before specific consonants} \label{ex:dist-p-b-d-preC-table-Dj}
+
+\begin{tabular}{l |c|c|c|c|c}
+&[p]&[b]&[t]&[d]&~~ [k] ~~\\ \hline
+\uline{~ ~ ~}[s]&\textit{psihe}&\cclg&\cclg&\cclg&\cclg\\
+     &[p\tcg{sihɛ}] &\cclg&\cclg&\cclg&\cclg\\
+     &`to wed'&\cclg&\cclg&\cclg&\cclg\\
+\uline{~ ~ ~}[ɸ]&\textit{põ} &\cclg&\cclg&\cclg&\cclg\\
+     &[p\tcg{ɸõ}]&\cclg&\cclg&\cclg&\cclg\\
+     &`grandson'&\cclg&\cclg&\cclg&\cclg\\ \hline
+\uline{~ ~ ~}[z]&\cclg&\textit{bziru}&\cclg&\cclg&\cclg\\
+     &\cclg&[b\tcg{ziɾu}] &\cclg&\cclg&\cclg\\
+     &\cclg&`water'&\cclg&\cclg&\cclg\\\hline 
+\uline{~ ~ ~}[ʃ]&\cclg&\cclg&\textit{txori}&\cclg&\cclg\\
+     &\cclg&\cclg&[t\tcg{ʃoɾi}]&\cclg&\cclg\\
+     &\cclg&\cclg&`fish eagle'&\cclg &\cclg\\\hline
+\uline{~ ~ ~}[ʒ]&\cclg&\cclg&\cclg&\textit{djiri}&\cclg\\
+     &\cclg&\cclg&\cclg&[d\tcg{ʒiɾi}] &\cclg\\
+     &\cclg&\cclg&\cclg&`child' &\cclg\\
+\end{tabular}
+\end{table}
+
+\subsection{Comparison of the one-consonant and two-consonant results}
+
+When we compare distribution under the one-consonant and two-consonant views of Djeoromitxí sounds, we see that, with the one-consonant view, these sounds have completely normal distribution for consonants. On the other hand, with the two-consonant view, the distribution of both the first consonant and the second consonant is unlike that of any other consonant in the language. Furthermore, the distribution is very difficult to state. 
+
+Our general rule of thumb — if a distribution statement is very complex, try looking from a different perspective — is relevant.\is{distribution!statement} That other perspective is the one-consonant view. It is much simpler to say that in Djeoromitxí, every consonant in a Djeoromitxí word appears directly before a vowel. This is possible only if we accept that the language has five affricates, [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ],  [d͡ʒ].  (Again, if you are keeping track of syllables, you would say that the language has only open syllables with at most one consonant in the onset, (C)V syllables. Such syllables require that these five sounds are affricates, not clusters.)
+
+A further point in support of the one-consonant analysis is that while Djeoromitxí has words with these five affricates, [p͡ɸ], [p͡s],  [b͡z], [t͡ʃ],  [d͡ʒ],  the corresponding fricatives are not found independently in the language. There are no words with initial  [ɸ], [s],  [z], [ʃ], or [ʒ] or with any of these sounds between vowels. They do not behave like independent consonants.
+
+\subsection{The take-away from the investigation of Djeoromitxí affricates}
+
+You may read a description of a language that says the language has affricates. In this case, if the source is a good source, the statement about affricates is based on the type of investigation we just saw for Djeoromitxí.\il{Djeoromitxí!affricate analysis|)}\is{affricate!analysis as one segment|)} Alternatively, a source may say that a sequence like [ts] is two consonants, not an affricate. In this case, if the source is reliable, there was an investigation of the same type, but the results were different. Sources will not always discuss the investigation itself. You now have the tools to check whether a language has  affricates, consonant sequences, or both: You use the consonant distribution table for the language and see where consonants are found.
+
+\begin{mylangbox}{Exploring my language}{}
+    Does your language have affricates or sequences of two consonants? Choose one (affricates or two-consonant sequences) and use a consonant distribution table to determine whether the analysis of ``affricate'' or of ``two-consonant sequence'' makes more sense. Follow the steps in Section \ref{sec:Dj-C-dist} as you make your determination.
+\end{mylangbox}
+
+\section{Discussion}\label{sec:distribution-discussion}
+
+This chapter focused on both  general and limited distribution of sounds in a language, with examples from the consonant systems of Djeoromitxí, Sierra Popoluca, and Nakoda.
+
+\subsection{Resolving the puzzle}
+
+We began the chapter with a puzzle — the question of whether what is written with two letters counts as one sound or as two sounds in a language. 
+
+\begin{puzzlebox}
+    {How can you determine whether sounds that are spelled with two letters (in writing for regular reading) count as one consonant or two in the way your language uses consonants in words?}
+\end{puzzlebox}
+
+In this chapter we gave a method for solving this kind of puzzle — building a distribution table for the sounds in question. We showed how to make a distribution table very specific in order to test whether affricates or CC sequences make more sense in the language. In our example from Djeoromitxí,\ we saw that the language has affricates, not CC sequences (Section \ref{sec:Dj-affricate-or-CC}). 
+ 
+ We used  distribution tables to confirm that an individual sound  has limited distribution. We saw that [ɾ] is restricted to word-medial position  in Djeoromitxí, (Section \ref{sec:Dj-no-initial-r}) and that the aspirated stop [tʰ]  is found only in syllable-final position in Sierra Popoluca (Section \ref{sec:C-dist-syllables}). Distribution tables showed that a class of sounds, the voiced stops, have limited distribution in Nakoda, restricted to intervocalic position (Section \ref{sec:Nakoda-C-distribution}). 
+
+We used the distribution tables to systematically answer questions about these languages. In each case, we started with a table showing the general distribution of consonants or of vowels in the language. Then we followed a five-step procedure.\is{limited distribution!analysis|(}
+
+\begin{enumerate}
+    \item \textit{Modify the generic  distribution table} by making a column (or columns) for the sound (or sounds) that you are interested in.
+    \item \textit{Fill in the cells} in the distribution table as best you can.
+    \item \textit{Check the distribution pattern} by looking at the distribution table; remember that empty cells suggests limited distribution. 
+    \item \textit{Adjust the table} (if needed) by making row and/or column headings more specific.
+    \item \textit{Create a concise statement} of the distribution pattern that you find.
+\end{enumerate}
+
+\is{limited distribution!analysis|)}Understanding patterns of limited distribution help us understand how sounds are arranged in the words of a particular language. This knowledge can be used in a variety of ways by language workers, as we discuss in Section \ref{sec:distribution-use}. First, we address the question of why languages have limited distribution.
+
+\subsection{Why do languages have limited distribution?}
+
+Limited distribution is a common property of languages but can be tough to figure out. Where does it come from?
+
+Many instances of limited distribution involve sounds that are easier to say in a particular context. One way that this can be done is by \gls{assimilation},\is{assimilation|(} making a sound more like its neighbor. Examples of assimilation include the  limited distribution of voiced stops in Nakoda. Another example of assimilation is the limited distribution of voiced stops in  Baure\il{Baure!assimilation}\il{Arawakan family}  — voiced stops in Baure are only found following a voiced nasal consonant, as in [\tcg{kɔtɔ}mb\tcg{ə}] `new (e.g. house)' (*[...mp...] in Baure).\footnote{Bauré is an Arawakan language spoken in Bolivia, \citet{Danielsen:2007}. We thank \name{Swintha}{Danielsen} for checking our Bauré example. She told us that speakers refer to their language as Bauré (though the accent on the final \textit{e} — \tcg{Baur}é — was introduced by French people to show that the vowel is pronounced).}\is{assimilation|)}
+
+Another common way to make it easier to say a consonant  is to use a fricative instead of a stop; this is an example of \textit{\gls[format=textib]{lenition}}.\is{lenition|(} In general, lenition means that the sound used requires a minimum of effort — the articulators can relax a bit. An example of lenition occurs in Tutelo-Saponi,\il{Tutelo-Saponi!lenition|(} a Siouan\il{Siouan family} language spoken in Ohio, Virginia, and North Carolina. Tutelo-Saponi consonants include a voiceless velar stop [k]. This sound can occur by itself, illustrated in (\ref{ex:Tutelo-Saponi-nolenition}a), and in clusters, illustrated in (\ref{ex:Tutelo-Saponi-nolenition}b). The words in (\ref{ex:Tutelo-Saponi-nolenition}) are from \citet{Hale:1883}.
+
+\protectedex{\ea \et{Tutelo-Saponi [k]} \label{ex:Tutelo-Saponi-nolenition}
+
+\begin{tabular}{llllll}  
+a.&\#\uline{~ ~ ~} &[k\tcg{iteː}]&`kill'\\%Hale p. 40
+   &V\uline{~ ~ ~}\#   &[\tcg{huː}k]&`all'\\ %Hale p. 36
+ &V\uline{~ ~ ~}V&[\tcg{wahta}k\tcg{a}] &`man'\\%Hale p. 41
+ b.  &C\uline{~ ~ ~}\#       &[\tcg{wis\k{u}t}k]&`my younger brother'\\ %Hale p. 37
+ &C\uline{~ ~ ~}V &[\tcg{tapn\k{i}s}k\tcg{ai}]&`star'\\%Hale p. 43
+\end{tabular}
+\z}
+
+When [k] is the first consonant in a cluster, there are several ways that the word can be pronounced — with the voiceless velar stop [k] or with a voiceless fricative, either velar [x] or laryngeal [h], as shown in (\ref{ex:Tutelo-Saponi-lenition}). These words are from \citet{Hale:1883} and \citet{Oliverio:1996}.
+
+\protectedex{\ea \et{Tutelo-Saponi lenition: [k]$\sim$[x]$\sim$[h]} \label{ex:Tutelo-Saponi-lenition}
+
+\begin{tabular}{llllll}
+    &\uline{~ ~ ~}[t]  &[\tcg{wa}k\tcg{taːka}] &`man'\\%Hale p.35
+  &     &[\tcg{wa}x\tcg{taːka}] \\%Oliverio p. 345
+   &    &[\tcg{wa}h\tcg{taːka}] \\%Hale p. 41
+   \end{tabular}
+   \z}
+
+\il{Tutelo-Saponi!lenition|)}Producing a consonant cluster is more challenging for the articulators than producing a single consonant; lenition is one way to make it easier. Making a fricative [x] or [h] requires less effort than moving the tongue to make complete closure for the stop [k].
+
+To the extent that hearers can still understand the speaker, strategies like assimilation and lenition can help the speaker communicate more easily. One generation's ``sloppy speech'' may become the next generation's ``limited distribution'' as the pronunciations get integrated into the rules a learner acquires about their language.\is{lenition|)}  %Baure example p. Ashéninka Perené p. 45, Zapotec p. 39
+
+The converse of lenition is fortition.\is{fortition} Fortition involves making sounds more clear — by making them longer, by devoicing, and so on.
+
+\subsection{Using my hard-earned knowledge} \label{sec:distribution-use}
+
+Having worked through this chapter, you now understand that some segments have limited distribution, appearing in only some of the contexts where we expect to find that class of sounds. You have developed skills for identifying the general distribution of both consonants and vowels in a particular language, and to use that general distribution to test whether specific segments have limited or unrestricted distribution. Why is it useful to have this kind of detailed understanding of a language?
+
+\medskip
+
+\noindent\textbf{Language learning.}\is{language learning}  A teacher who understands which  sounds (or classes of sounds) have  limited distribution can use that knowledge to identify sound sequences that will be challenging to the students, and design pronunciation exercises to target the potential trouble spots. A teacher can also use the knowledge to design  drills that highlight the limited distribution so that these sequences become automatic for the learners.
+
+A teacher might also explain  the generalizations that produce gaps in the distribution of certain sounds so that the learners gain a more complete understanding. With an understanding of distribution, learners gain  the ability to apply the knowledge in different situations. Pronunciation becomes more fluent when learners begin using their knowledge of limited distribution to pronounce new words. 
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}\is{language documentation and description} Including which segments have limited distribution and which have general distribution is part of a complete language description. The completeness of these descriptions is one metric to use when evaluating the quality of a resource on your language.
+
+Some communities are fortunate enough to have digital resources available already, others may  develop digital materials in the future. A critical design element is how to structure the search functions for digital resources. Knowledge of segments with limited distribution can be used in the design of the resources, including the letters used to represent segments, as well as the design of the search feature.
+
+If the digital resources include automated speech recognition that recognition — even of less clearly produced speech — is improved when the distribution of sounds in the language is encoded in the programming. The converse is also true with text-to-speech capabilities.
+
+\medskip
+
+\noindent\textbf{Language revitalization.}\is{language revitalization} There are many challenges in understanding and using resources on a language that has been sleeping. Resources may come from different times and different regions; descriptions may be fragmented. How can these varied resources be used to revitalize the sound system of a language?
+
+As noted in Chapter \ref{ch:contrast} Section \ref{sec:inventory-hard-earned}, a great place to start is to create inventories of the segments included in each resource, and compare the different ways they are represented. What this chapter brings out is that we also need to consider the distribution of the segments as found in the different resources. If there are discrepencies, then there are puzzles to figure out — is this due to inadequate coverage in some of the resources? is it because the resources are from different points in time or place, and so representing different varieties of the language?  
+
+Some efforts at revitalizing a language include efforts to remove borrowed words. One way to identify a borrowed word is that borrowed words may not follow patterns of limited distribution in a language. For example, we saw in Section \ref{sec:Dj-no-initial-r} that Djeoromitxí has no words beginning with the segment [ɾ], so finding a word in that language that begins with [ɾ] would indicate that it is a borrowed word. 
+
+Dealing with inadequate records and eliminating borrowed words can lead to a new problem for revitalization — concepts for which there is no word in the language. Understanding the distribution of the segments in a language's inventory, whether limited or general, enables workers to create  words that feel more natural to the language to fill these  gaps, by making sure segments with limited distribution only appear in legitimate contexts, following their pattern of limited distribution.   For example, a Djeoromitxí language worker who knows about the limited distribution of [ɾ] would be unlikely to propose a sequence beginning with [ɾ] for a new word.
+
+
+\medskip
+
+\noindent\textbf{Reading linguist's resources about your language.}\is{linguistic resources}  Basic descriptions of a language typically include some discussion of the distribution of the segments of the language. You now know what this is referring to, and you know what a researcher does to establish distribution patterns.
+
+As we see in the ensuing chapters, the concept of distribution is central to deeper levels of language analysis. For example,  Chapter \ref{ch:complementary-distribution} addresses a special type of distribution called \textit{complementary distribution}. Understanding distribution and limited distribution gets us ready to explore complementary distribution.
+
+\section{Conclusion}
+
+Distribution of the language's segments in its words is at the core of the sound pattern of any language: You now have an understanding of the concept of distribution, both  general and limited, and can make use of distribution when talking about your language.
+
+You also know how to carry out an analysis of distribution, to establish generally where consonants and vowels occur in your language and then to determine whether any of the segments of your language have limited distribution. You've learned the skill and value of making and filling in tables showing the possible locations of  consonants (or vowels) in your language.
+
+Inspired by  the ideas in Section \ref{sec:distribution-use}, you are prepared to use your knowledge of distribution as you work with your language.
+
+% \printbibliography[heading=subbibliography,notkeyword=this]
+\end{document}
+

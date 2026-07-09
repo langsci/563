@@ -1,0 +1,1343 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona} }
+
+\abstract{\noabstract}
+
+\title[\contrasttitleshort]{\contrasttitleshort: \contrasttitle}
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+}{}
+
+\begin{document}
+  \maketitle
+\label{ch:contrast}
+
+\largerpage
+
+\noindent \textbf{Here's a puzzle.} We know that the better we know a language, the better we are at recognizing when someone is speaking that language. Suppose your language teacher gives your class the challenge of identifying which words might belong to your language, just based on the sounds. The first word is [pʰekɑnə], the second is [bənɛː], the third is usually said [plɛku] but is sometimes pronounced [pəleɡu]. (Remember that symbols inside square brackets are from the \gls{International Phonetic Alphabet} (IPA), to show the pronunciation of the word. See both Chapter \ref{ch:signals} and Appendix \ref{Appendix-IPA} for more information on these symbols.)
+
+If your language is the Algonquian\il{Algonquian family}  language Kickapoo\il{Kickapoo!contrast puzzle|(}, you might even recognize the first word as the word meaning `nut'.\footnote{Kickapoo is now spoken in Oklahoma and Mexico. Speakers of the language refer to it as Metotheenenihaatoweeweni.\il{Metotheenenihaatoweeweni|see {Kickapoo}} We thank \name{Mosiah}{Bluecloud} for his careful checking of our use of Kickapoo in this volume.} The second word, [bənɛː], you would reject outright as not Kickapoo. The third word, [plɛku], might give some confusion, until the alternative pronunciation, [pəleɡu], is given — this can't be a Kickapoo word either, regardless of what it might mean.\il{Potawatomi}\il{Mi'kmaq}\il{Algonquian family}\footnote{The word [bənɛː] is from  Potawatomi, a language that is discussed in this chapter in sections \ref{sec:potawatomi-contrast} and  \ref{sec:Potawatomi-fortis-lenis}. The third word, [plɛku]$\sim$[pəleɡu], is from Newfoundland Mi'kmaq, another Algonquian language, spoken in much of Eastern Canada, including in the Atlantic provinces, and possibly in the northeastern United States (\citealt{Steeves:2022}). We thank \name{Sydney}{Steeves} for checking  that our discussion of Newfoundland Mi'kmaq is appropriate. Steeves told us that the speakers of Mi'kmaq refer to the language as  Lnu'k.}
+
+\begin{puzzlebox}
+    What is it about language sounds that tells you that they can or cannot be used in the words of a particular language?
+\end{puzzlebox}
+
+%[pʰekɑnə] Kickapoo \citet{Bluecloud:2020} p. 18 `nut'
+%[b...] Chukchansip \citet{Adisasmito-smith$+$_2023}
+%[plɛku] (but is sometimes said [pəlegu] Mi'kmaq \citet{Steeves:2022} p. 55 and p. 11
+
+There are a lot of different sounds found in languages, but not all sounds are found in every language. Each language has its own \gls{inventory}, or collection, of sounds. The simple answer to the Kickapoo word puzzle is that the sounds [b] and [ɡ] are not in the sound inventory of Kickapoo. \il{Kickapoo!contrast puzzle|)}
+
+Knowing the sounds that are in a language is part of knowing that language. Sounds that are ``part of a language'' are used in making words of that language; sounds that are not in the language are not used in making words of that language. But how do you know what the sounds of a language are? This chapter gives tools to figure out the answer to that question — for any language.
+
+We can be confident that any two sounds are part of the sounds of a language if we find that they can make a difference in what a word means. In this case, we say that the sounds \gls{contrast} with each other. 
+
+Contrast is the second major component of a language's unique \gls{phonology}, along with variation. In this chapter, we show how to find the sounds that {contrast} in a language (also known as the \textit{\gls[format=textib]{contrastive}} sounds) so we know what the sounds of the language are.  The list of sounds for a language is called its {sound inventory}  (or its \gls{phonemic inventory}).  You may also see mention of sub-inventories of a language, such as the {consonant inventory}, the {vowel inventory}, the {stop inventories}, and so on. In this section, we also explore some common properties of inventories and the {variety} found in different  inventories. \medskip
+
+\noindent \textbf{Here's our promise.} After you've read this chapter, you will know how to identify the sounds that make up the inventory of your language. 
+
+Identifying the inventory introduces a new puzzle: How do we convey those segments over time and space? This chapter also looks at some different  ways of representing a language on paper, through both \gls{transcription} (\textit{\glspl[format=textib]{symbol}} that directly represent sounds to know how a language is pronounced) and \gls{orthography}\is{orthography} (letters, also called \textit{\glspl[format=textib]{grapheme}},  used for writing and reading a language). \medskip
+
+\noindent \plan{\textbf{Here's our plan.}} To fulfill our promise, this chapter does three things: First, we explain what contrast is, why it matters, and how you can be sure you have found examples of contrastive sounds. Second, we show how to determine the precise nature of each contrast and why that is important. Finally, we work through different ways of arranging the consonants and vowels of a language on a page to highlight the contrasts.
+
+The list below tells what is in each section. \stoppoint{It also gives guidance on whether you might want to skip a particular section.}
+
+\begin{enumerate}
+    \item Section \ref{sec:intro-contrast} expands on the concept of contrast in language. We also present the  basic tool for identifying contrast, the \gls{minimal pair}.
+    \item Section \ref{sec:determine-contrast} explores how to use minimal pairs to identify contrastive sounds in a language. 
+\end{enumerate}
+    
+    \stoppoint{If your language has shorter words, you may find a lot of minimal pairs and you won't need to read the next section — in that case you might want to skip ahead to Section \ref{sec:dimensions-of-contrast}.}
+    
+\begin{enumerate}[resume]    
+    \item Section \ref{sec:near-and-context-pairs} introduces  the close cousin of minimal pairs, called \glspl{near-minimal pair}, and a more distant cousin, which we call \glspl{context pair}. Sometimes it is hard or impossible to find true minimal pairs; in these cases we can use  near-minimal pairs, or even context pairs, to identify contrasts. 
+    \item Section \ref{sec:dimensions-of-contrast} reviews how to identify the precise nature of the contrast between two sounds, as well as why this is useful to do.
+   \end{enumerate}
+   
+If you've read all the sections up to this point, you may have a solid understanding of how to figure out the sounds that are in your language. At this point, you may realize that you want to have a good way to present the sounds to other people (including your future self). The next section helps with that task.
+    
+\begin{enumerate}[resume] 
+\item Section \ref{sec:inventories} discusses the conventions used in presenting the consonant and vowel inventories of a language, conventions that make use of and highlight the contrasts. \stoppoint{This section may be a good reference for you if you are figuring out a visual arrangement of the consonants and vowels of your language. On the other hand, you may have seen these in your other readings and can safely skip this section.} 
+    \item Section \ref{sec:contrast-discussion} shows how the material in this chapter answers the puzzle we started with. We revisit the important question of using both orthography and transcription to represent the words of a language. Finally, there is a discussion of ways that a community language worker might use the knowledge gained in this chapter. You may choose to jump ahead to that section first, so that you are primed to think about how to make use of the knowledge as you read the chapter.
+\end{enumerate}
+
+\section{Introduction: What is contrast?}\label{sec:intro-contrast}
+
+When we think of things that contrast, we think of things that are different in some way. When people speak, we recognize some of the words that they say as the same and others as different. To be the same, there must be no contrast. Yet most often there are differences: Differences in words as well as in voice. Perhaps people are saying the same word, so the voices are different. Or the same person is speaking, but says the word softly and then more loudly — or is trying to help a child sleep, and the word is said slowly as well as softly. 
+
+\is{contrast}These kinds of differences are true differences in the utterances, but they don't make one word into another word. For a language, whose voice it is, or how loudly or quickly a word is said does not change the word's meaning. It's when the sound differences correspond to meaning differences that we know we have different words.  It is this type of sound difference that is meant by the term \textit{\gls[format=textib]{contrast}}: Two sounds {contrast} in a language when the sound difference is connected with a meaning difference — or has the potential of creating a meaning difference. If this doesn't make sense yet, we show some examples momentarily.
+
+We can examine  the sounds we hear in the words of a language to determine which ones contrast. The contrastive sounds are sometimes called the \glspl{phoneme} of the language.  The term \gls{inventory} is used for the set of sounds in a language. Often, an inventory (or \textit{\gls[format=textib]{sound inventory}} or \gls{phonemic inventory}) is restricted to the contrastive sounds of a language. (These terms are explained later in the chapter, but if you can't wait, you can find them in the glossary.)
+
+Before we continue, we mention two points that you might be wondering about. First, the existence of contrastive sounds in a language implies the existence of \textit{\gls[format=textib]{non-contrastive}} sounds as well. Understanding patterns of non-contrastive sounds in a language is the topic of Chapter \ref{ch:complementary-distribution}.\is{meaning|(} Second, there can be meaning differences with no sound differences. Linguists distinguish two types of cases —  \textit{\glspl[format=textib]{homophone}}, where there are two distinct words that sound the same but have unrelated meanings, and a \textit{\gls[format=textib]{polysemous word}}, a single word which has multiple layers of meaning differences. Cheyenne\il{Cheyenne!homophones and polysemous words|(}\is{meaning!in Cheyenne|(} (an Algonquian\il{Algonquian family} language of the Algic family, spoken in Montana) has examples which show how hard it can be to tell the difference between homophonous words and a polysemous word.
+
+\begin{storybox}{Turtles and fog}
+{\name{Rosalia}{Badhorse}, 
+Northern Cheyenne}\label{sb:turtles-&-fog}
+
+    \noindent In the Cheyenne worldview, everything on this earth is interrelated or connected somehow. Whether you are searching for homophones or polysemous words, Cheyennes would just understand the entirety of this as a series of relationships. Therefore, it is not surprising that there are words in the Cheyenne language that can have more than one meaning, and that each is connected. Much of my ancestors’ philosophy comes from observing the natural world around them. This involves noticing and understanding all the special characteristics of animals, the land, the water, the weather, and connecting the dots, or seeing the similarities between concepts. This is how the Cheyenne perspective operates, and it is revealed in the language. See examples below.
+    
+   \textit{Ma'ēno} [ma'ēno] is used to refer to `turtle' but also to `fog', `copycat', and `someone who doesn't listen'. Close observers of the natural world can find the connections. 
+   
+   When it is foggy in our part of the country, the fog often hides all the hills and trees just as a turtle hides inside its shell. Young turtles have also been observed to follow a leader, mimicking everything they do, creating the meaning of a `copycat'. In addition, turtles do not have ears that physically protrude from their heads; hence, creating the idiom for `no ears', or `someone who doesn’t listen'.
+    
+    The explanations above are the things my Cheyenne-speaking grandparents used to tell me while I was growing up, which are also verified in the online Cheyenne Dictionary at the link below.
+
+Cheyenne Dictionary is online at \url{http://cdkc.edu/cheyennedictionary/index-en.htm}. \il{Cheyenne!homophones and polysemous words|)}\is{meaning!in Cheyenne|)}
+\end{storybox}
+
+
+\subsection{Identifying contrast}
+\largerpage
+The goal of this section is to learn how to identify sounds that contrast in a language. We already know that when we say  ``sounds contrast'' they can make a difference in meaning (also known as a \textit{\gls[format=textib]{meaningful difference}}). 
+
+There are many different layers of meaning when a person says something. Some of these include the speaker's mood (``I'm angry'', ``I'm confused'', ``I respect you'', etc.). Other meanings include information about the speaker — where the speaker comes from, what their gender is, something about their age or their socio-economic class. (See Chapter \ref{ch:variation} for discussion and examples of this type of meaning.) 
+
+Other meaning has to do with the ideas being communicated, carried by  the words themselves. We call this last kind of meaning the \textit{\gls[format=textib]{semantic interpretation}}, based on the word \textit{\gls[format=textib]{semantics}}. In this chapter, when we refer to meaning, we refer to this last type of meaning, the semantic interpretation.\is{meaning|)}
+
+\subsection{Introducing minimal pairs}
+
+The clearest method for showing that two sounds contrast  is  a pair of words that differ by only one sound yet have different meanings; we call this type of word-pair a   \textit{\gls[format=textib]{minimal pair}}.  Let's look at an example. 
+
+The language Kumiai\il{Kumiai!minimal pairs|(}\is{minimal pair!in Kumiai|(} (also Kumeyaay, formerly known as Diegueño) is a Cochimi-Yuman\il{Cochimi-Yuman family} language spoken across the Mexico-California (United States) border; \citet{Mai+:2019} describe the sounds of the Ja'a Kumiai dialect. The language has a large number of consonants.\footnote{We thank \name{Anna}{Mai} for checking our use of the Kumiai language. She told us that ``Kumiai and Kumeyaay are both endonym and exonym for the language in Mexico and the US, respectively. Diegueño is a former exonym, and like many former exonyms can be considered pejorative, though you can still find it mentioned (as... on Wikipedia, on some tribal websites, etc.) since it makes it easier for new scholars to find earlier literature...''}
+
+Listening to a speaker, you might hear what sounds like a plain coronal stop [t] as well as something that sounds like a palatalized stop [tʲ]. (Palatalized stops like [tʲ] are introduced in Section \ref{sec:2ndary-articulation} in Chapter \ref{ch:signals}.)  Are you hearing different ways of saying the same sound, or are these two different sounds? When you find the words in (\ref{ex:min-pair-ex}), you can tell that these are two different sounds. We downplay the identical sounds in these words by using gray text; the sounds that contrast are shown with black text. (\textit{\textsc{\Gls[format=textib]{subject}}} refers to the actor a sentence, the one performing the verb. If you are confused by the dot or the small caps in `you.\textsc{subject}', please see Chapter \ref{ch:ingredients} Section \ref{sec:dot-convention}  and Section \ref{sec:small-caps}  respectively for explanations.)
+
+\protectedex{\ea \et{Ja'a Kumiai [t] and [tʲ]} \label{ex:min-pair-ex}
+
+\begin{tabular}{ll ll}
+a.  &\textit{matt} &[\tcg{ma}t]   &`earth'\\ %233
+b.  &\textit{math}  &[\tcg{ma}tʲ] &`you.\textsc{subject}' %233
+\end{tabular}
+\z}
+
+This pair has different meanings. When we look at the sounds, we see that everything is exactly the same except for the last sound. In the word meaning `earth', the last sound is a plain [t], while in the word meaning `you. \textsc{subject}', the last sound is a palatal [tʲ].
+
+\is{minimal pair}A word-pair with these properties — different meanings, and all sounds the same except for one (in the same place) — is called a \gls{minimal pair}.
+
+\subsection{Which sound pairs should we test?} \label{sec:which-sounds-in-min-pairs}
+
+When we are trying to find the contrastive sounds in a language, the question comes up of whether we need to test every pair of sounds for contrast. In general, the answer is no; we only test for contrast in questionable pairs of sounds. 
+
+\is{minimal pair!sounds to check}What makes a pair of sounds questionable? It is similarity. The more \textit{\gls[format=textib]{similar}} a pair of sounds is, the greater the likelihood is that there is no contrast between the two. When sounds are quite dissimilar, they are likely to be contrastive sounds, so we don't need to check them unless we find something telling us that in a particular case, our rule of thumb isn't working. Consonants and vowels are quite dissimilar, both in where they occur in \glspl{syllable} (see Chapter \ref{ch:syllables}) and in their feature make up. We very rarely test for contrast between a consonant and a vowel. We do want to be sure that vowels contrast with each other — especially pairs of vowels that share most features, for example [i] and [e] (differing only by the feature \gls{[high]}) or [æ] and [a] (differing only by the feature \gls{[back]}). We want to check whether there is contrast between consonants with the same place features but different manner features or laryngeal features; a few examples are given in (\ref{ex:check-contrast}). In each case, the example sounds are only examples. Use information from your language to figure out sounds to check to determine the contrasts in your language. (We review how to determine whether sounds are \gls{similar} in Chapter \ref{ch:complementary-distribution} Section \ref{sec:comp-dist-similarity}, if you want more practice with the concept now.)
+
+\protectedex{\ea \et{Examples of consonants  to check for contrast} \label{ex:check-contrast}
+
+\begin{enumerate}[a.]
+    \item Same place and voicing, different manner features.\\\textit{example: } voiced labial consonants [b], [β], [v], [m]
+    \item Same place and manner but different voicing.\\
+    \textit{examples:} [labial] stops [p] and [b];  [labial] fricatives [ɸ] and [β]
+    \item Same manner and voicing but different place.\\
+    \textit{example:} voiceless fricatives [θ], [s], [ʃ]
+\end{enumerate}
+\z}
+
+\begin{trythisbox}
+    \textit{Try this.} Consider the pair of sounds [k], [x]. If your language had both, would it be reasonable to check them to determine whether they are contrastive? What about [k] and [ð]? 
+\end{trythisbox}
+
+The first pair, [k] and [x], are both voiceless [dorsal] consonants, differing by manner of articulation ([k] is a [$-$continuant] stop and [x] is a [$+$continuant] fricative). This is an example of (\ref{ex:check-contrast}a), a pair worth checking for contrast. On the other hand, [k] is a voiceless [dorsal] stop while [ð] is a voiced [coronal] fricative — there are too many differences between the two so we assume that they contrast with each other without checking.
+
+\begin{mylangbox}{Exploring my language}{}\label{my-lang-min-pairs-features}
+    Go back to the list of sounds that you created through the Language Explorations in Chapter \ref{ch:signals}. Starting with consonants, try picking pairs that are reasonable to check for contrast. Write down your reasons for choosing each pair. It may help to also write down pairs you don't need to check, and the reasons. 
+
+    This list of pairs to check (and to not check) put you in position for finding evidence of contrastive sounds in your language.
+\end{mylangbox}
+
+\subsection{Summary}
+
+Minimal pairs are words that are almost identical. There are two differences: There is a meaning difference and there is a single sound difference. When a pair of  sounds is quite similar to each other, it is most important to check whether there is a contrast — sounds that are quite different from each other typically contrast with each other, so we start by assuming that they contrast. 
+
+Minimal pairs are the best test to determine whether two sounds contrast in a language. The next section shows some examples of minimal pairs in different languages, introducing the term \textit{frame} for the identical part of the words being tested.
+
+\section{Determining contrast}\label{sec:determine-contrast}
+
+How do you find contrast in the sounds of your language? Sometimes it is easy; sometimes it can be challenging. In this section, we explain the easy cases, \glspl{minimal pair} and \glspl{minimal set}. 
+
+\subsection{Testing for minimal pairs}\label{sec:min-pair-test}
+
+\is{analysis!minimal pairs|(}\is{minimal pair!analysis|(}The Ja'a Kumiai words in (\ref{ex:min-pair-ex}), \textit{matt} [{ma}t]   `earth' and \textit{math}  [{ma}tʲ] `you.\is{minimal pair!frame}\textsc{subject}',  both begin with the sequence [ma\uline{~~~}] and have one other sound. We use the term \textit{frame} for sequences like this: As with a picture, the frame surrounds the item of interest with the underline showing where the framed sound goes. In our example, [ma\uline{~~~}] frames the sounds [t] and [tʲ] in the two words.  In discussing minimal pairs, we typically show the frame segments in gray text to focus attention on the potentially contrastive sounds: \textit{matt} [\tcg{ma}t]   `earth' and \textit{math}  [\tcg{ma}tʲ] `you.\textsc{subject}'.
+
+\is{minimal pair!analysis|(}To determine whether we have found a minimal pair, we make a table showing the frames which surround the sounds being tested, as in Table \ref{ex:min-pair-ex-frames}. We have columns for the test sounds, [t] and [tʲ] in Table \ref{ex:min-pair-ex-frames}. We fill in the cells with the words that we have. The column labeled ``frames'' shows the remainder of the word.
+
+\begin{table} \caption{Ja'a Kumiai [t] and [tʲ]} \label{ex:min-pair-ex-frames}
+
+\begin{tabular}{l |ll l|l ll}
+frames  &\multicolumn{2}{l}{[t]}  &&\multicolumn{2}{l}{[tʲ]} \\ \hline
+{[}ma\uline{~~~}]&\textit{matt} &[\tcg{ma}t]   &`earth' ~ ~&\textit{math}  &[\tcg{ma}tʲ] &`you (\textsc{subject})'\\ %233
+ %233
+\end{tabular}
+\end{table}
+
+We see in  Table \ref{ex:min-pair-ex-frames} that the [ma\uline{~~~}] row has a word in each column, showing us that there are words that begin with [ma] and have one more sound, either [t] or [tʲ].
+ 
+We check meanings and see that they are different: [\tcg{ma}t], with final  plain [t], means `earth';  [\tcg{ma}tʲ], with final [tʲ],  means `you (\textsc{subject})'. The meanings are different and the words are identical except for the very last sound in each  — [t] or [tʲ]. It is this different sound that tells the listener which word is being said.  We conclude \textit{The sounds [t] and [tʲ] {contrast} in Ja'a Kumiai}.\il{Kumiai!minimal pairs|)}\is{minimal pair!in Kumiai|)}
+
+A pair of words with these two properties — a meaning difference and a difference in only one sound — is called a \gls{minimal pair}. Minimal pairs are the easiest way to show that two sounds are contrastive. A summary of steps is in Figure \ref{ex:min-pair-graphic}.
+
+\begin{figure} \caption{Minimal pairs and contrast}\label{ex:min-pair-graphic} 
+
+\begin{center}
+
+    \centering
+    %DOUBLE CHECK FIGURE\includegraphics[width=0.9\linewidth]{figures/min-pair-graphic.png}
+    \includegraphics[width=0.9\linewidth]{figures/minpair-contrast.pdf}
+ 
+\end{center}
+\end{figure}
+
+As indicated by the  oval surrounded by the dashed ring in the bottom right of Figure \ref{ex:min-pair-graphic}, you may not find a minimal pair but you may find another type of pair that is useful in identifying contrast. This is explained in the discussion of  Figure \ref{ex:near-min-pair-graphic} in Section \ref{sec:near-and-context-pairs}.\is{minimal pair!analysis|(}\is{analysis!minimal pairs|)}
+
+\subsection{Initial contrast in Potawatomi}
+\largerpage
+\label{sec:potawatomi-contrast}
+
+Contrastive sounds can occur anywhere in a word. The example in (\ref{ex:min-pair-ex}) shows contrastive sounds at the end of  words. Our next example shows a minimal pair differing at the start of words.
+
+The words in (\ref{ex:min-pair-initial}) are from Potawatomi,\il{Potawatomi!minimal pairs|(}\is{minimal pair!in Potawatomi|(} a language of the Algonquian branch of the Algic family, spoken in Illinois, USA; our source is \citet{Lockwood:2017}.\footnote{The \gls{practical orthography} used in \citet{Lockwood:2017} is the Wisconsin Native American Languages Project writing system. Lockwood chooses to use this system for easy cross-referencing with the dictionary (\citealt{Forest+:2014}). Lockwood notes that there are other orthographies in use, and provides a comparison.}
+
+\protectedex{\ea \et{Potawatomi [z] and [ʒ]} \label{ex:min-pair-initial}
+
+\begin{tabular}{llll}
+a. &\textit{zadi}   &[z\tcg{ɑːdiː}] &`poplar, white or yellow; aspen, quaking aspen'\\%p. 21
+b.  &\textit{zhadi} &[ʒ\tcg{ɑːdiː}] &`arrowhead; bullet (or ball) for a muzzle-loader'\\%21
+\end{tabular}
+\z}
+
+In looking at (\ref{ex:min-pair-initial}), we see that the frame is [\uline{~~~}ɑːdiː]. The sound difference in (\ref{ex:min-pair-initial}) is found at the beginning of these words, shown by the underline  in the frame. The word in (\ref{ex:min-pair-initial}a),  meaning `poplar, aspen', starts with a coronal [z] while the word in (\ref{ex:min-pair-initial}b), meaning `arrowhead', starts with a post-alveolar [ʒ]. Everything else in the two words — [\uline{~~~}ɑːdiː] — is the same.
+
+The clue to which  meaning is intended is found in the difference between [z] and [ʒ]. Because there is a meaning difference and only one sound difference, we conclude that coronal [z] contrasts with post-alveolar [ʒ] in Potawatomi. 
+
+It is also possible to find minimal pairs where the sound is in the middle of a word. And it is possible to have more than two words in a set that illustrates contrast. Our next example illustrates both of these points, with a minimal set (not pair) showing that four vowels contrast in Shipibo.
+
+\qa{
+We did not give you the table for the  Potawatomi words from (\ref{ex:min-pair-initial}) because we think you can create the table, based on what you saw in Table \ref{ex:min-pair-ex-frames}.  
+
+Try making a table. Identify the frame to label the row; identify the sounds being tested to label the columns. That gives the basic table. Now fill in the words in the appropriate cells. For bonus points, make a statement about whether this table shows that [z] and [ʒ] are contrastive and how you came to your conclusion.
+}
+
+\begin{answerbox}{Here's our answer}{}
+Here's the way we filled made our table for Potawatomi.
+
+\medskip
+
+\begin{tabular}{l |ll l|l ll}
+frames  &\multicolumn{2}{l}{[z]}  &&\multicolumn{2}{l}{[ʒ]} \\ \hline
+{[\uline{~~~}ɑːdiː]}&\textit{zadi}   &[z\tcg{ɑːdiː}] &`poplar,  &\textit{zhadi} &[ʒ\tcg{ɑːdiː}] &`arrowhead'\\ %233
+ %233
+ &&&aspen'&\\
+\end{tabular}
+
+\medskip
+
+From this, we can see that [z] and [ʒ] occur in exactly the same frame, and have different meanings. The two sounds contrast with each other.
+
+Our Potawatomi statement follows:\is{minimal pairs statement} The two sounds, [z] and [ʒ], contrast with each other because they are found in a minimal pair: \textit{zadi}   [z\tcg{ɑːdiː}] `poplar, aspen' and  \textit{zhadi} [ʒ\tcg{ɑːdiː}] `arrowhead', have different meanings and the only sound difference is whether the initial consonant is [z] or [ʒ].
+\end{answerbox}
+\il{Potawatomi!minimal pairs|)}\is{minimal pair!in Potawatomi|)}
+
+
+\subsection{Minimal sets in Shipibo}\label{sec:min-set}
+
+\is{minimal set}We turn now to an example of a \textit{\gls[format=textib]{minimal set}} — a group of three or more words, each of which differs from all of the others by a single sound. In this example, the contrastive sounds are in the middle of the word.
+
+An example of a four-member minimal set is given in (\ref{ex:Shipibo-min-set}). In this case, we have four words that differ by only one sound, the second sound in each word (which is a vowel in each of these words). These words are from Shipibo,\il{Shipibo!minimal set|(} a Pano-Tacanan\il{Pano-Tacanan family} language spoken in eastern Peru, in the Upper Amazon watershed. Our source is \citet{Valenzuela+:2001}; the second author is a member of the Shipibo-speaking Dos Unidos de Pachitea community. (The function morpheme glossed as \textit{\textsc{\gls[format=textib]{remote.past}}} means that the activity took place quite some time ago.)
+
+\protectedex{\ea \et{Shipibo vowels} \label{ex:Shipibo-min-set}
+
+\begin{tabular}{lllll}
+a.  &\textit{kini}&[\tcg{k}i\tcg{ni}]&`hole'\\%282
+b.  &\textit{kani}&[\tcg{k}a\tcg{ni}]&`went.\textsc{remote.past}'\\
+c.  &\textit{koni}&[\tcg{k}o\tcg{ni}]&`eel'\\
+d.  &\textit{keni}&[\tcg{k}ɯ\tcg{ni}]&`whisker, beard'
+\end{tabular}
+\z}
+
+When we examine several words together, it can help to write down the frame for each word, as we do in (\ref{ex:Shipibo-min-set-frames}). (Doing this makes it easy to check that you really do have the same frame for each word.)
+
+
+\protectedex{\ea \et{Shipibo vowels} \label{ex:Shipibo-min-set-frames}
+
+\begin{tabular}{llllll}
+frame&&word\\
+{[}k\uline{~~~}ni]   &\textit{kini}&[\tcg{k}i\tcg{ni}]&`hole'\\%282
+{[}k\uline{~~~}ni]   &\textit{kani}&[\tcg{k}a\tcg{ni}]&`went.\textsc{remote.past}'\\
+{[}k\uline{~~~}ni]   &\textit{koni}&[\tcg{k}o\tcg{ni}]&`eel'\\
+{[}k\uline{~~~}ni]   &\textit{keni}&[\tcg{k}ɯ\tcg{ni}]&`whisker, beard'
+\end{tabular}
+\z}
+
+We can use the same method for testing for contrast that we used in Section \ref{sec:min-pair-test}. 
+When we look closely at the frames in the leftmost column in (\ref{ex:Shipibo-min-set-frames}), we see that each word has the frame [k\uline{~~~}ni], so there will be only one row in our table. We have four vowels to test, so we need a table with four columns (a column for each vowel). The filled-in table is shown in Table \ref{ex:Shipibo-min-set-table}.
+
+\begin{table} \caption{Shipibo vowels} \label{ex:Shipibo-min-set-table}
+
+\begin{tabular}{l|l|l|l|l}
+frame&{[i] }&{[a]} &{[o]} &{[ɯ]}\\ \hline
+k\uline{~~~}ni   &[\tcg{k}i\tcg{ni}]
+&[\tcg{k}a\tcg{ni}] &[\tcg{k}o\tcg{ni}]
+&[\tcg{k}ɯ\tcg{ni}]\\
+&`hole' &`went...'  &`eel'  &`whisker,...'
+\end{tabular}
+\end{table}
+
+We fill in the table with the words that we have, and see easily that each has a different first vowel filling the blank in the frame. Each word has a unique meaning.  We know that a sound difference coupled with a meaning difference is the clue that  shows contrastive sounds. Our set of four Shipibo words shows that the four vowels have a four-way contrast with each other in Shipibo: [i] contrasts with [a], [o], and [ɯ]; [a] contrasts with [i], [o], and [ɯ], and so on.
+
+Because there are more than two words in this list, we call it a \gls{minimal set} instead of a minimal pair.\il{Shipibo!minimal set|)} The minimal set gives more information about sound contrasts than does a minimal pair, so they are a very compact way of getting information. It is usually easier to find minimal sets for vowels than for consonants.
+
+Finally, notice that the blank in the frame is in the middle of the word, not at the start nor at the end. In minimal pairs and minimal sets, the sounds being contrasted can be anywhere in a word, as long as the frame surrounding the sounds stays the same.
+
+Before we move on to a how-to on finding minimal pairs and minimal sets, we want to emphasize that contrast is not necessary for all sounds in a language. In some cases, sounds are non-contrastive, meaning that they do \textit{not} contrast, even though they are different from each other. 
+
+\subsection{Finding minimal pairs or minimal sets}\label{sec:find-min-pairs}
+
+You may be wondering how to find minimal pairs or minimal sets in your own language. It is not necessarily easy, but it can be fun. As you do this, keep track of your pairs if there is any chance that you will want to share your knowledge of contrasting sounds in your language with other people. The pairs are evidence of the contrastive sounds in your language.
+
+Following up with the point of Section \ref{sec:which-sounds-in-min-pairs}, start with a pair of \gls{similar} consonants or vowels — you can choose from your list of potential constrasts that you made for the Language Exploration on p. \pageref{my-lang-min-pairs-features}. The challenge is to find matching words with those sounds at the beginning of the word (initial position), in the middle of the word (medial position), and at the end of the word (final position).
+
+Here are  tips on identifying frames for sounds in initial, medial, and final position. As you work with your language, you may want to jot down the frames you try with a pencil and paper so you don't repeat yourself.  
+
+\is{minimal pair!frame|(}We saw an example of contrast in word-initial position with the Potawotomi pair in (\ref{ex:min-pair-initial}), \textit{zadi}   [z\tcg{ɑːdiː}] `poplar, aspen' vs. \textit{zhadi} [ʒ\tcg{ɑːdiː}] `arrowhead': Two words with different meanings that differ only in the first sound. The identical part, the frame  [\uline{~~~}ɑːdiː], makes the words rhyme with each other. You can use rhyming words to identify minimal pairs.
+
+\begin{trythisbox}
+    \noindent\textit{Try this.} For initial sounds, if you know your language well, you can try to find words that rhyme, differing only in their first sounds, to show that the initial sounds contrast. 
+\end{trythisbox}
+
+Medial sounds — sounds somewhere in the middle of a word — can be tricky.  You find these pairs by taking a word, choosing a medial sound, and running through other sounds in the language to put in place of your chosen sound to see whether it is a word. In some languages, there are few, if any, vowel-initial words, so looking at medial sounds may be the best way to test whether vowels are contrastive with each other. Especially with vowels, it is sometimes possible to find a minimal set that shows the contrast with all vowels in the language, as was done with Shipibo in  (\ref{ex:Shipibo-min-set}). 
+
+\begin{trythisbox}
+    \noindent\textit{Try this.} Start with one word  from your language that has one of the test sounds in it, then change that sound to the other test sound, without changing any other sounds. Does it make another word when you switch the sounds? 
+\end{trythisbox}
+
+Third, even if you know your language well, it can help to have a dictionary to work with, provided the dictionary gives a good guide telling how to pronounce words. With dictionaries, you can look at entries that are close to each other, or even adjacent — because they will be identical at the start of the word. You may even find words that are identical except for the sound at the end of the word — true minimal pairs. 
+
+\begin{trythisbox}
+    \noindent\textit{Try this.} If you have a dictionary for your language, open it to a page with several entries. Scan through the entries to see whether you can find a pair that differs only by the last sound in the word.
+\end{trythisbox}
+
+In general, having a list of words is very helpful in looking for minimal pairs and minimal sets. If you've been doing the Language Explorations, you already have a long list of words. These words may include some minimal pairs already (accidentally or intentionally); at the very least they give you a starting point for finding minimal pairs and/or minimal sets.\is{minimal pair!frame|)}
+
+The next Comprehension Check gives you a chance to try making a table for minimal pairs from a list of words, rather than simply a pair of words. This practice may be useful to you before you work on minimal pairs in your language.
+
+\qa{\label{qa:Munduruku}Mundurukú is a Tupian\il{Tupian family} language spoken in the very center of Brazil. Our source is \citet{Picanco:2005}.\footnotemark{} 
+
+Mundurukú\il{Mundurukú!minimal pairs}  is described as having both plain and creaky vowels. (See (\ref{ex:vowels-laryngeal}) in Chapter \ref{ch:signals} for discussion of creaky vowels.) 
+
+Here are six words from Mundarukú; each has either the plain low vowel [a] or the creaky low vowel [a̰] (creak is indicated by the wavy line diacritic beneath the vowel).\medskip
+
+\begin{tabular}{ll ll ll ll}
+     a.&[dat] &`scorpion'  &d.&[daʃa]&`firewood'\\%39, 353
+     b.&[áj]    &`rodent species'   &e. &[da̰t]  &`vomit'\\% 36, 39
+     c.&[wḭda̰]  &`jaguar' &f.   &[wad͡ʒe]&`cocoa'\\%35, 181
+\end{tabular}
+\medskip
+
+Your job is to determine whether any of these words show that the two sounds [a] and [a̰]  are contrastive in Mundarukú. To do this, put what you've read about into practice: Make a table and use it to make a statement about whether or not [a] and [a̰]  are contrastive in Mundarukú, giving your reasons. The key questions to answer are:
+
+\medskip
+
+\begin{enumerate}
+    \item Are [a] and [a̰] found in identical frames?
+    \item If yes, do the words have different meanings?
+\end{enumerate} 
+
+\medskip
+If you answered \textit{yes} to the two questions,  you have evidence that [a] and [a̰] contrast. Otherwise, you do not have the necessary evidence.
+}
+
+\footnotetext{We thank Gessiane Picanço for improving the discussion of Mundurukú; she told us that the Mundurukú refer to themselves as \textit{Wũyjũyũ} 'our people' while outsiders use the term \textit{Mundurukú}.}
+
+\begin{answerbox}{Here's our answer}{}
+The table below shows the frames for the two vowels. Words are placed in the appropriate cells, with a column for  [a] and another for [a̰]. (You may have words in a different order in each column; this does not matter. If you have words in the wrong column, it may help to review Section \ref{sec:determine-contrast} from the beginning.)
+
+\medskip
+
+\begin{tabular}{l|l l|l ll}
+    frames &[a]  &&[a̰]  &\\\hline
+    d\uline{~~~}ʃa &[daʃa]&`firewood'&\\
+    daʃ\uline{~~~} &[daʃa]&`firewood'&\\
+     \uline{~~~}j&[áj]    &`rodent species' &\\
+     w\uline{~~~}je&[waje]&`cocoa'&\\\hline
+    {d\uline{~~~}t} &[dat] &`scorpion' &[da̰t]  &{`vomit'}\\ \hline
+     wḭd\uline{~~~}&&&[wḭda̰]  &`jaguar'
+\end{tabular}
+
+\medskip
+
+\noindent\textit{Are [a] and [a̰] found in identical frames?} Yes: The  frame \textit{d\uline{~~~}t} has a word in each column. This shows that both [a] and [a̰] are found in this frame.
+
+\noindent\textit{If yes, do the words have different meanings?} Yes: [dat], with a plain [a], means `scorpion' while [da̰t], with a creaky [a̰], means `vomit'.
+
+Since the answers to both questions are \textit{yes}, we know that [a] and [a̰]  contrast — the minimal sound difference makes a meaningful difference.
+
+Notice that most of the words do not illustrate contrast. This  may be more similar to the situation you find in working with your language. Also notice that [daʃa] `firewood' appears twice in the [a] column, once for the first [a] and once for the second [a]. 
+\end{answerbox}
+
+
+
+\subsection{Summary}
+
+The point of knowing what minimal pairs and minimal sets are, and how to find them, is to determine which sounds are contrastive in a language. Once we know which sounds are contrastive, we have the core of the sound inventory of the language.
+
+The words in minimal pairs and minimal sets differ from each other by one sound; every other sound in the word is identical. We call the identical part the frame for the contrastive sounds; we find minimal pairs and minimal sets by finding a frame and determining whether more than one word uses the same frame.
+
+The concept is simple and in many languages it is relatively easy to find minimal pairs and minimal sets.  However, in some languages, it can be hard to find them. In such cases, we need to consult relatives of minimal pairs — \glspl{near-minimal pair} and \glspl{context pair}. 
+
+We turn to these other types of word-pairs that show contrast in the next section. Be sure to try the Language Exploration first. If you have no trouble identifying minimal pairs in your language, you might decide to skip Section \ref{sec:near-and-context-pairs} and go right to Section \ref{sec:dimensions-of-contrast}, to learn how to precisely define the contrastive sounds in your language. 
+
+\begin{mylangbox}{Exploring my language}{}\label{my-lang-min-pairs}
+
+    Try finding a minimal pair in your language. Choose one of the  pairs of sounds that you identified in the Language Exploration on p. \pageref{my-lang-min-pairs-features} as being very \gls{similar}, so a good pair to check for contrast. 
+
+    If you find at least one  minimal pair for these sounds, you will show that these sounds are contrastive in your language.
+    
+    There is no easy quick way to find minimal pairs, though with practice it becomes easier — and some people have a knack for it. If you need ideas on how to find potential minimal pairs, review  Section \ref{sec:find-min-pairs}.
+
+    If you don't find minimal pairs after you've given it a good try, read on. There are other ways to establish that sounds are contrastive.
+
+    (We talk about non-contrastive sounds in Chapter \ref{ch:complementary-distribution}; if you find sounds that show no contrast, keep track of them to examine them further when you read Chapter \ref{ch:complementary-distribution}.)
+\end{mylangbox}
+
+\section{Near-minimal pairs and context pairs}\label{sec:near-and-context-pairs}
+
+Some languages do not have many minimal pairs. This may just be the way that the language is. This is common if most words are very long — the longer words are, the harder it is  to find identical words that vary by only one sound. It can also happen when you don't have a lot of words in your language. And some languages simply don't have many minimal pairs. In such cases, there are two other ways that we can establish that there are contrastive sounds, by using near-minimal pairs and by using context pairs. (If you think you've identified all the contrastive sounds in your language using minimal pairs and minimal sets, you might decide to skip this section and go on to Section \ref{sec:dimensions-of-contrast} — you can always come back to this section if you discover you need the extra knowledge.)
+
+\subsection{Near-minimal pairs}\label{sec:near-min-pair}
+
+Minimal pairs are pairs of words that differ from each other in two ways — one sound (and one sound only) is different, and the meaning is different. \textit{\Glspl[format=textib]{near-minimal pair}} differ from each other in three ways:\is{near-minimal pair}
+\begin{itemize}
+    \item the meanings  are different.
+    \item the sounds being tested are different.
+    \item  there is   one other sound difference, a difference that is not right next to the sounds being tested.
+\end{itemize}
+\noindent Everything else in the words is identical.
+
+If we left out the third point (that there is one other sound difference), we have the definition of minimal pairs. It is this third point that makes this kind of pair a near-minimal pair. We stipulate that the ``other difference'' between the two words is not right next to the sounds being tested for contrast because adjacent sounds sometimes influence each other, and we don't want those influences to affect our decisions about contrast. To be safe, we keep any differences as far from the test sounds as possible. (The impact of adjacent sounds is explored in Chapters \ref{ch:distribution-only} and \ref{ch:complementary-distribution}.)
+
+\subsubsection{Near-minimal pairs with consonants} 
+We find an example of near-minimal pairs in the Yakama \il{Yakama!near-minimal pairs|(}\is{near-minimal pair!in Yakama|(} dialect of Northwest Sahaptin, a Sahaptian\il{Sahaptian family} language spoken in Washington, USA; our source is \citet{Hargus+:2014}. Virginia Beavert was a  Yakama Nation Elder who wrote about Yakama culture, for example, \citet{Beavert:2017} and \citet{Beavert:2021}. She was also a  co-author of a dictionary of Yakama Sahaptin, \citet{Beavert+:2009}.\footnote{We thank \name{Sharon}{Hargus} for checking the discussion of Yakama, including verifying the transcription and orthography used here. She also told us that speakers of the language refer to it as \textit{Ichishkíin}, which literally translates as `in this language'.}
+
+The words \textit{ɨlúx} [ʔɨlux] `willing'  and \textit{ɨsú\uline{x}} [ʔɨsuχ] `roe' are given in \citet{Hargus+:2014} to show that the velar and uvular fricatives, [x] and [χ] are contrastive. If you look carefully, you see that these words are not a minimal pair. (The diacritic on the second vowel, \textit{ú}, is an accent mark.)
+
+The situation is illustrated in Table \ref{ex:Sahaptin-x-X}. Gray text in the frames shows the identical sounds; the sound differences are in black text.  At the ends of the words we see the sounds we are testing for contrast, velar [x] and uvular [χ], following the vowel [u]. Both words begin with the sequence [ʔɨ]. However, between [ʔɨ] and [u], there is another sound difference: We see [l] in Table \ref{ex:Sahaptin-x-X}a and [s] in Table \ref{ex:Sahaptin-x-X}b. That second sound difference means that these words are not a true minimal pair. They form a near-minimal pair.
+
+\begin{table} \caption{Yakama near-minimal pairs for [x] and [χ]} \label{ex:Sahaptin-x-X}
+
+\begin{tabular}{ll |lll |lll}
+    &frames&[x]  &&&[χ]&&\\\hline
+a.  &\tcg{ʔɨ}l\tcg{u}\uline{~~~}&\textit{ɨlúx}&[\tcg{ʔɨ}l\tcg{u}x] &`willing' &&&\\%p. 322
+b.  &\tcg{ʔɨ}s\tcg{u}\uline{~~~}&&&&\textit{ɨsú\uline{x}}&[\tcg{ʔɨ}s\tcg{u}χ] &`roe'\\%p. 322
+\end{tabular}
+\end{table}
+
+In Table \ref{ex:Sahaptin-x-X}, the velar and uvular fricatives are found in almost the same context. Both are at the end of a word, and both are immediately preceded by [u]. In both words, the first part begins [ʔɨ]. The only difference is that one word has [l] between the [ʔɨ]-part and the [u]-part while the other has [s] in that location. It is this second sound difference, [l] vs. [s], that makes these words a near-minimal pair instead of a minimal pair. 
+
+Near-minimal pairs are a strong indicator of contrast, but they aren't a sure thing. We conclude that [x] and [χ] are very likely contrastive. Because of the ``very likely'' part, anyone continuing to work with Yakama would want to keep an eye out for further evidence that these are contrastive sounds.\il{Yakama!near-minimal pairs|)}\is{near-minimal pair!in Yakama|)}
+
+\subsubsection{Near-minimal pairs with vowels} 
+
+Examples of  a minimal pair, a minimal set, and a {near-minimal pair} are found with Seri vowels. The language Seri\il{Seri!near-minimal pairs|(}\is{near-minimal pair!in Seri|(} is spoken in Sonora, Mexico; it is thought to be a language isolate. Our source is \citet{Marlett+:2005}; a co-author of this article, \name{F. Xavier Moreno}{Herrera}, is a speaker of Seri.\footnote{We thank {Steve} {Marlett} for checking that our use of Seri is appropriate.}
+
+In Seri, some vowels are held for a longer time than other vowels; these are called long and short vowels respectively. The IPA  convention to show  vowel length is to give a vowel symbol followed by  [ː], so [aː] is a long [a], [iː] is a long [i], and so on. (See also Chapter \ref{ch:signals} Section \ref{sec:vowel-long}.) The minimal pairs in Table \ref{ex:Seri-long-short-V} illustrate that some long vowels and short vowels contrast in Seri. 
+
+\begin{table} \caption{Seri minimal pairs with short and long vowels} \label{ex:Seri-long-short-V}
+
+
+\begin{tabular}{l|ll|ll}
+    frame &\multicolumn{2}{l}{[i], [o], [ɑ]}&\multicolumn{2}{|l}{[iː], [oː], [ɑː]}\\ \hline
+{[k\uline{~~~}s]}   &[\tcg{k}i\tcg{s}]  &`that which is raw'&[\tcg{k}iː\tcg{s}]&`s/he who misses'\\
+{[k\uline{~~~}s]}   &[\tcg{k}o\tcg{s}] &`species of plant'&[\tcg{k}oː\tcg{s}]&`s/he who sings'\\
+{[ʔ\uline{~~~}p]}   &[\tcg{ʔ}ɑ\tcg{p}]       &`mule deer'&[\tcg{ʔ}ɑː\tcg{p}]&`tepary bean'\\
+\end{tabular}
+\end{table}
+\is{minimal set!in Seri}\is{minimal pair!in Seri}
+
+The long and short vowels shown in Table \ref{ex:Seri-long-short-V} are six of the eight vowels in Seri. There are also words with the vowels [ɛ] and [ɛː], such as [\tcg{mox}ɛ\tcg{t}] `bighorn sheep' and [\tcg{p}ɛː\tcg{n}] `carrying pole', but no minimal pairs for [ɛ] and [ɛː] are given in \citet{Marlett+:2005}. Does the lack of minimal pairs with [ɛ] and [ɛː] mean that these vowels are not contrastive? Looking more closely at \citet{Marlett+:2005}, we find that there are near-minimal pairs involving [ɛ] and [ɛː], as in Table \ref{ex:Seri-near-min-pairs}.
+
+\begin{table} \caption{Seri near-minimal pairs for [ɛ] and [ɛː]} \label{ex:Seri-near-min-pairs}
+
+\begin{tabular}{lll lll}
+  &frame  &word&\\ \hline
+a.&ʃ\uline{~~~}\tcg{p}&[ʃɛ\tcg{p}]    &`golden eagle'         \\
+  &ʔ\uline{~~~}\tcg{p}  &[ʔɛː\tcg{p}] &`mesquite sap'      \smallskip       \\
+b.&\tcg{k}\uline{~~~}\tcg{mɛ} &[\tcg{k}ɛ\tcg{mɛ}] &`that which is used up' \\
+&\tcg{k}\uline{~~~}\tcg{mɛ}x&[\tcg{k}ɛː\tcg{mɛ}x] &`that which moves slowly'\\
+\end{tabular}
+\end{table}
+
+Again, there are two sound differences in these words — the underscore shows the position of the vowels [ɛ] and [ɛː], while the black text shows the second sound difference. In Table \ref{ex:Seri-near-min-pairs}a, the difference is in the initial sound, [ʃ] or [ʔ], while in Table \ref{ex:Seri-near-min-pairs}b the difference is in whether the word has no final consonant or ends with [x]. The meanings are all different and there is only one sound difference in addition to the sounds being checked for contrast. We conclude that [ɛ] and [ɛː] very likely contrast with each other. This conclusion is supported by the evidence that the other vowels all show a long/short contrast.\is{near-minimal pair!in Seri|)}\il{Seri!near-minimal pairs|)}
+
+\qa{We introduced this section saying that we would show a minimal pair, a minimal set, and a near-minimal pair for Seri vowels. The words in Table \ref{ex:Seri-near-min-pairs} show near-minimal pairs. Review the words in Table \ref{ex:Seri-long-short-V} and find the minimal pair and the minimal set. If you need a reminder, review the concepts of minimal pair  and minimal set in Section \ref{sec:determine-contrast}.}
+
+
+
+\begin{answerbox}{Here's our answer}{}
+Minimal pairs show contrast with a pair of words; we see this with [\tcg{ʔ}ɑ\tcg{p}]       `mule deer' and [\tcg{ʔ}ɑː\tcg{p}] `tepary bean', where the two words have the frame [ʔ\uline{~~}p]. Minimal sets show contrast in three or more words; we see this with  the four words [\tcg{k}i\tcg{s}]  `that which is raw', [\tcg{k}iː\tcg{s}] `s/he who misses', [\tcg{k}o\tcg{s}] `species of plant' and [\tcg{k}oː\tcg{s}] `s/he who sings', where each one has the frame [k\uline{~~}s].
+\end{answerbox}
+
+\subsubsection{Summary}
+
+Near-minimal pairs show one sound difference in addition to the sound being tested. Ideally this second sound difference is not adjacent to the sounds being tested, in case there is an influence of adjacent sounds. The question in Figure \ref{ex:near-min-pair-graphic} tests for near-minimal pairs, following from the oval with the dashed ring in Figure \ref{ex:min-pair-graphic}.
+
+
+\begin{figure} \caption{Near-minimal pairs and probable contrast}\label{ex:near-min-pair-graphic} 
+
+\begin{center}
+
+    \centering
+%     \includegraphics[width=0.9\linewidth]{figures/near-min-pair-graphic.png}
+    \includegraphics[width=0.9\linewidth]{figures/near-min-pair-graphic.pdf}
+ 
+\end{center}
+\end{figure}
+
+
+\subsection{Context pairs}\label{sec:Salasaca-Q-pairs}\label{sec:context-pair}
+
+It is not always possible to find even near-minimal pairs for sounds that we strongly suspect are contrastive. This may be because we don't have many words to look at, it may be because the language simply doesn't have many minimal or near-minimal pairs, it may be a random fact about those particular sounds in the language.
+
+\is{context pair}When this happens, we look for \textit{\glspl[format=textib]{context pair}},  words that show the test sounds in the same ``local context'' — that is, words that have identical sounds right next to the sounds being checked for contrast, but different sounds elsewhere. (To the best of our knowledge, there is no widely-used term for the concept of \textit{context pair}. We find it  useful to have a term for this concept, but you may not find the term used in other sources, even though the concept is used. These words may be called ``near-minimal pairs'', but the concept of ``near'' is getting stretched quite a bit.)
+
+Let's look at a couple of examples from Salasaca Quichua,\il{Salasaca Quichua!context pairs|(}\is{context pair!in Salasaca Quichua|(} a Quechua\il{Quechua family} language spoken in Ecuador whose sounds are described in \citet{Masaquiza+:2008}. Fanny Chango Masaquiza was a resident of Salasaca at the time of publication; Quichua is her mother tongue and principal language.
+
+There are very few minimal pairs or even near-minimal pairs included in the description in \citet{Masaquiza+:2008}. The language is described as contrasting plain and aspirated stops, such as [t] and [tʰ]. While there are no minimal pairs nor near-minimal pairs listed for these sounds, there is a context pair, where the immediately adjacent contexts are identical. The context pair is shown in Table \ref{ex:quichua-t-th}.
+
+
+\begin{table} \caption{Salasaca Quichua context pairs for [t] and [tʰ]} \label{ex:quichua-t-th}
+
+\begin{tabular}{ll|lll}
+    &frame  &local context&words  &\\\hline
+ &\uline{~~~}u\tcg{ta} &[ \uline{~~~}u...] &[tuta] &`night'\\
+    &\uline{~~~}u\tcg{ktu}&[ \uline{~~~}u...] &[tʰuktu]&`cornflower'\\
+\end{tabular}
+\end{table}
+
+In the pair in Table \ref{ex:quichua-t-th}, the sounds being tested for contrast are at the beginning of a word, and  the immediately following vowel is identical, [u] for both words. The identical local contexts — [\#\uline{~~~}u...] for both sounds — suggest that [t] and [tʰ] are contrastive sounds.
+
+A similar situation is found for the contrast between coronal [t͡s] and post-alveolar [t͡ʃ] — the immediately surrounding context is identical but the rest of the word is different. This is shown with the words in Table \ref{ex:quichua-ts-tsh}.
+
+\begin{table} \caption{Salasaca Quichua context pairs for [t͡s] and [t͡ʃ] } \label{ex:quichua-ts-tsh}
+
+\begin{tabular}{ll|lll}
+    &frame  &local context  &words  &\\\hline
+  &\uline{~~~}a\tcg{la} &[ \uline{~~~}a...]   &[t͡sala]&`skinny'\\
+    &\uline{~~~}a\tcg{ki}   &[ \uline{~~~}a...]   &[t͡ʃaki] &`foot'\\
+\end{tabular}
+\end{table}
+
+In the words in Table \ref{ex:quichua-ts-tsh}, the sounds being tested for contrast are at the beginning of a word, and  the immediately following vowel is identical, [a] for both words. The existence of the identical local contexts suggests the likelihood of contrast between [t͡s] and [t͡ʃ].\il{Salasaca Quichua!context pairs|)}\is{context pair!in Salasaca Quichua|)}
+
+In some cases, you will be successful finding words with the sounds in identical local contexts rather than finding true minimal pairs or near-minimal pairs.
+
+The question to ask for context pairs is shown in Figure \ref{ex:context-pair-graphic}, which follows from Figure \ref{ex:near-min-pair-graphic}.
+
+\begin{figure} \caption{Context pairs and likely contrast}\label{ex:context-pair-graphic} 
+
+\begin{center}
+
+    \centering
+%     \includegraphics[width=0.9\linewidth]{figures/context-pair-graphic.png}
+    \includegraphics[width=0.9\linewidth]{figures/context-pair-graphic.pdf}
+ 
+\end{center}
+\end{figure}\is{context pair!in Salasaca Quichua|)}
+
+\subsection{Summary}
+
+Whether we are looking at true minimal pairs, near-minimal pairs, or context pairs, the method is the same — we check to make sure the meanings are different and  we check the context frame for the sounds in question. If the sounds are found in identical contexts,  we have identified a likely contrast.
+
+We say ``likely'' because it is only with true minimal pairs that we can be absolutely assured of contrast. With near-minimal pairs, contrast is highly likely, but it isn't certain. This is because the second sound difference might in some way influence the sounds we are testing. With context pairs, there are even more sound differences between the two test words, so while contrast is likely, it is neither certain nor almost certain. It is nice to have more than one pair of words and more than one local context in these cases, to  add support for the claim that the two sounds are probably contrastive.
+
+These tests can show more than which sounds are contrastive — we can also identify  specific properties of sounds that are contrastive — or {distinctive}.\is{distinctive feature} We talk about these \glspl{distinctive feature} in Section \ref{sec:dimensions-of-contrast} of this chapter. Knowing  the precise features that distinguish two contrastive sounds is useful in finding more contrastive pairs — a feature that is contrastive for one pair of sounds may well be contrastive for another pair. Additionally,  when we look deeper into the sound patterns of a language, we often see that the distinctive features in a language are central in defining its sound patterns, a topic taken up in Chapters \ref{ch:distribution-only}—\ref{ch:alternations}.
+
+
+\begin{storybox}{Contrast in Mʉ̃tẽã}{\name{Oliver}{Barraza}}
+
+\noindent \citet{Barraza:2022} gives the following minimal pairs and near minimal pairs from Mʉ̃tẽã.\il{Mʉ̃tẽã!context pair|(}\is{context pair!in Mʉ̃tẽã|(}\smallskip
+
+\begin{tabular}{l lll lll}
+ Labial    &[p]&[pue]&`verano'&[b] &[bue] &`arco iris' \\
+ Alveolar  &[t] &[tutu]&`tronco'&[d] &[duturu]&`doctor'\\
+ Velar     &[k]& [nɨko]&`raíz' &[ɡ] &[mɨgo]&`tía'\smallskip
+\end{tabular}
+                             
+``The labial sounds show a set of words where if one sound differs, the meaning of the word is different. This is how we know they are separate phonemes. This becomes less obvious with our alveolar and velar set. Instead of finding a set of exact minimal pairs, presented are the two sounds occurring in the same environment. In the alveolar example, both sounds start the word and are followed by the vowel /u/. We are able to determine that these are separate phonemes because the sounds can occur in the same environment, showing that there is not a predictable environment in which only one occurs. Similarly, our velar sounds both are fronted with the vowel /ɨ/ and followed by the vowel /o/. Because they occur in the exact same environment, they are separate phonemes.'' \citet[16—17]{Barraza:2022}
+
+The glosses for these words are given in Spanish\il{Spanish} because, as Barraza explains, the work ``is part of a continuous documentation project directly requested by a Tukanoan language community called the Mʉ̃tẽã, located in the Vaupés region of Colombia. The purpose of this paper is to create lessons that can be translated and brought back to the community. The use of these lessons will be to explain the linguistic background of Mʉ̃tẽã in a way that allows teachers and students to generate their own examples...'' \il{Mʉ̃tẽã!context pair|(}\is{context pair!in Mʉ̃tẽã|)}\flushright{\citet[8]{Barraza:2022}}
+\end{storybox}
+
+
+Before moving on, you might like to check your understanding of the degree of certainty about contrasting sounds from different pairs of words. Check out the words from Nuu-chah-nulth in the Comprehension Check.\footnote{Our source is \citet{Carlson+:2001}. Katie Fraser, a co-author, is a speaker of Nuu-chah-nulth and was part of the team that developed the \textit{Nuu-chah-nulth Language Kit}, which includes a phone app that enables the user to hear spoken Nuu-chah-nulth words (\citealt{Titian:2017}). We thank John Esling, another co-author, for his review of our discussion of Nuu-chah-nulth. He tells us that the term Nuu-chah-nulth refers to a group of languages, and that Katie Fraser would refer to her own speech as Ahousaht.}
+
+\qa{Nuu-chah-nulth\il{Nuu-chah-nulth!contrast|(}\is{contrast!in Nuu-chah-nulth|(} is a Wakashan \il{Wakashan family} language of Vancouver Island, British Columbia.
+
+Your task is to  determine how likely it is that the initial consonants are contrastive  in each pair (the consonant in black text), and why. Each pair involves a plain consonant and one with secondary articulation, either a labialized consonant or an ejective consonant. (See Chapter \ref{ch:signals}, Section \ref{sec:2ndary-articulation} for a reminder about secondary articulation.)
+
+Here are  guidelines to likelihood; you can also refer back to Figure \ref{ex:min-pair-graphic}, Figure \ref{ex:near-min-pair-graphic}, and Figure \ref{ex:context-pair-graphic} for visualizations of the decision process. 
+
+\begin{itemize}
+    \item \textit{certain} because the words make a minimal pair
+    \item \textit{highly likely} because the words make a near-minimal pair
+    \item \textit{likely} because the words make a context pair
+    \item \textit{can't tell} because the words don't have the same sounds next to the initial sound
+\end{itemize}
+\medskip
+
+ \begin{tabular}{ll lll lll}
+contrast &&reason?&\multicolumn{4}{l}{test the {initial consonants} in the  pair}\\ \hline
+  &  &&[k\tcg{aːʔa}]&`give it to me' \\
+ &   &&[k'\tcg{aːʔin}] &`crow' \smallskip\\  \hline
+ &  &&[q\tcg{awiː}]&`berry, salmonberry'    \\ 
+  & &&[qʷ\tcg{iniː}]&`seagull'  \smallskip\\ \hline
+ &  &&[t͡ʃ'\tcg{aʔak}]&`water'\\
+ &  &&[t͡ʃ\tcg{aʔak}]&`island'  \smallskip \\ \hline
+ &  &&[kʷ\tcg{aːt͡ʃit͡ɬ}] &`motion backwards'\\
+  & &&[kʷ'\tcg{at͡ʃit͡ɬ}] &`to break'
+\end{tabular}
+
+\medskip
+
+
+}
+
+\begin{answerbox}{Here's our answer}{}
+Here are our decisions about contrast and our reasons for these decisions, briefly.  How do our answers compare to your answers? (We elaborate on our decisions after the table.)
+
+\medskip
+
+\begin{tabular}{l l ll lll}
+contrast/reason&\multicolumn{4}{l}{~}\\ \hline
+contrast likely &[k\tcg{aːʔa}]&`give it to me' \\ 
+context pair&[k'\tcg{aːʔin}] &`crow' \vspace{.2cm} \\
+no evidence about contrast    &[q\tcg{awiː}]&`berry'    \\
+no contrast shown&[qʷ\tcg{iniː}]&`seagull'   \vspace{.2cm}\\
+contrast certain  
+&[t͡ʃ\tcg{aʔak}]&`island'  \\
+minimal pair&[t͡ʃ'\tcg{aʔak}]&`water'\vspace{.2cm}\\
+contrast probable&[kʷ\tcg{aːt͡ʃit͡ɬ}] &`motion backwards'\\
+near-minimal pair&[kʷ'\tcg{at͡ʃit͡ɬ}] &`to break'\\
+\end{tabular}
+
+
+
+\medskip
+\begin{itemize}
+    \item The words [k\tcg{aːʔa}] and [k'\tcg{aːʔin}] are context pairs because they have the same context immediately surrounding the initial consonants,  the frame [\uline{~~~}aːʔ...]. The remainders of the two words are different however, [\tcg{k'aːʔ}a] and [\tcg{k'aːʔ}in]. Identity of only the immediate context is the hallmark of context pairs. Context pairs indicate that it is likely that the sounds  contrast, but not certain.
+    \item The words  [q\tcg{awiː}] `berry'  and [qʷ\tcg{iniː}] `seagull' have almost nothing in common — only the final vowel, and the final vowel is not adjacent to the initial consonant in these words. When words have (almost) nothing in common, there is no evidence one way or the other about contrast. Other words may show that [q] and [qʷ] contrast with each other, but this pair is no help.
+    \item The words [t͡ʃ\tcg{aʔak}] `island' and [t͡ʃ'\tcg{aʔak}] `water' make a true minimal pair, showing that [t͡ʃ] and [t͡ʃ'] are contrastive sounds in the language. These words make a true minimal pair because the meanings are different and the words are identical except for the initial sound: Both [t͡ʃ] and [t͡ʃ'] are found in the frame [\uline{~~~}aʔak].
+    \newpage
+    \item The words [kʷ\tcg{aːt͡ʃit͡ɬ}] `motion backwards' and [kʷ'\tcg{at͡ʃit͡ɬ}] `to break' make a near-minimal pair for their initial sounds [kʷ] and [kʷ']. The second sound difference, which is what makes this a near-minimal pair, is the length of the first vowel in each word. In [kʷ\tcg{a}ː\tcg{t͡ʃit͡ɬ}] and [kʷ'\tcg{at͡ʃit͡ɬ}], the two sound differences are shown with black text, while the sounds that are identical are in gray text.
+\end{itemize}\il{Nuu-chah-nulth!contrast|)}\is{contrast!in Nuu-chah-nulth|)}
+\end{answerbox}
+
+\begin{mylangbox}{Exploring my language}{}
+
+    Choose two pairs of sounds that you believe are contrastive sounds in your language. For one, try to find a near-minimal pair, and for the other, try to find a context pair.
+
+    If you can find a near-minimal pair or a context pair for your  sounds, you will show that these sounds are likely to be contrastive.
+
+    Refer to the suggestions in Section \ref{sec:find-min-pairs} for ideas about how to find near-minimal pairs and context pairs.
+    
+\end{mylangbox}
+
+   We hope you now understand how to determine whether two sounds are contrastive in a language, using the different types of pairs discussed in this chapter. We also hope you can make wise decisions about which pairs of sounds to test for contrast.
+
+   Through your efforts in the previous chapters, you now have a long list of consonants and vowels for your language. The next step with that list is to identify pairs to check for contrast and to test those pairs. In language descriptions, it is typical to list the inventory of sounds for the language and to support those sounds by showing the minimal pairs, near-minimal pairs, or context pairs. 
+   
+   You are now prepared to determine the contrastive sounds for your language.
+
+
+\section{Dimensions of contrast}\label{sec:dimensions-of-contrast}
+
+Up to this point, our discussion of contrast has addressed the question of whether sounds contrast with each other. In this section, we take a closer look at the sounds that do contrast with each other, to identify very precisely the dimension(s) of contrast between the sounds. This is useful in finding other contrastive pairs because it is often the case that the same dimension of contrast is used with multiple sound pairs. 
+
+The concepts introduced in this section build on the point made in Section \ref{sec:which-sounds-in-min-pairs}, namely that the best sounds to test for contrast are highly similar sounds, and that we can measure \gls{similarity}\is{similarity} between sounds by the number of features that are the same — with only one feature difference between two sounds being the best indicator that this is a pair to test for contrast.
+
+We define the dimensions of contrast in terms of the features introduced in Chapter \ref{ch:signals}. Features that differentiate a pair of contrastive sounds are \textit{\glspl[format=textib]{distinctive feature}}. Distinctive features\is{distinctive feature} are very useful in identifying phonological patterns in your language. If you have identified the contrastive sounds and want to know more about the distribution of sounds in your language, you will appreciate having this knowledge.
+
+Importantly, the sounds we check for contrast are quite similar to each other — consonants [t] and [tʲ], [z] and [ʒ], [x] and [χ], [t] and [tʰ], [t͡s] and [t͡ʃ],   vowels  [ɛ] and [ɛː], and so on. 
+
+Not all pairs of sounds are similar to each other — some sounds are very different. For example, consider the Nuu-chah-nulth sounds [h], as in [h\tcg{aː}] `yes', and [n], as in [n\tcg{aqʃitɬ}] `to drink'. The sound [h]  is a voiceless glottal fricative while [n] is a voiced nasal stop. The words [ha\tcg{ː}] and [na\tcg{qʃitɬ}] are context pairs for [h] and [n] (because the initial consonants are both followed by [a]), but finding this pair of words does not contribute a lot to understanding the language.\is{similarity!minimal pairs} The sounds are simply so different from each other that there is little likelihood that they are alternative pronunciations of the same sound. We suspect they contrast with each other even if we don't find any words that support the decision.
+
+In this section, we continue to focus on sounds that contrast minimally — examples where contrastive sounds are differentiated by only one feature, or by very few features.
+
+\subsection{Distinctive features}\label{sec:distinctive-features}
+
+Let's start with the likely contrast we found in Salasaca Quichua,\il{Salasaca Quichua!context pairs|(}\is{context pair!in Salasaca Quichua|(} shown in Table \ref{ex:quichua-t-th}.\is{context pair!distinctive feature|(} The sounds [t] and [tʰ] were found in the context pair [tuta] `night' and [tʰuktu] `cornflower'.
+
+Let's look at [t] and [tʰ].  You may recall that [t] and [tʰ]  are both voiceless coronal stops. How are these sounds different from each other? The sound [tʰ] is an aspirated stop — the raised [ʰ] tells us that the sound is made with extra air coming out when it is released. The sound [t] is called a stop or a plain stop because it has no special additional property, such as aspiration. (If you'd like more review on any of the features of [t] or [tʰ], go back to Chapter \ref{ch:signals} where Section \ref{sec:voicing} introduces voicing and voicelessness, Section \ref{sec:stop} explains stops, Section \ref{sec:coronal} discusses coronals, and aspiration is  presented in Section \ref{sec:secondary-articulation}.)
+
+We can visually display the key properties for these two sounds, with the features labeling rows and the appropriate feature values filling in the cells  for the two sounds [t] and [tʰ]. This is done in Table \ref{ex:t-th-features}. The boxed row shows the feature difference between the two sounds — there is a difference of only one feature, [±spread glottis]. 
+
+\begin{table} \caption{Distinctive feature for [t] and [tʰ]} \label{ex:t-th-features}
+
+\begin{tabular}{lc|c ll}
+        &plain [t] &aspirated [tʰ]& \\ \hline
+&[$-$voice]&[$-$voice]&\\
+&[$-$continuant] &[$-$continuant]&\\
+&[coronal]&[coronal]&\\
+\cline{2-3}
+&\multicolumn{1}{|c}{[$-$spread glottis]}&\multicolumn{1}{c|}{[$+$spread glottis]}\\\cline{2-3}
+\end{tabular}
+\end{table}
+
+The Salasaca Quichua pair [t] and [tʰ] is found in a context pair, suggesting the sounds are contrastive. With our feature investigation, we can say that the  contrast is made by the feature [±spread glottis], with [t] being plain and [tʰ] being aspirated. Features that define a contrast, like the contrast between plain and aspirated stops, are known as \glspl{distinctive feature} within a language: [±spread glottis] is a distinctive feature\is{distinctive feature!in Salasaca Quichua} in Salasaca Quichua.\il{Salasaca Quichua!context pairs|)}\is{context pair!in Salasaca Quichua|)}\is{context pair!distinctive feature|)}
+
+\qa{What is the  distinctive feature demonstrated by  Potawatomi\il{Potawatomi!contrast|(}\is{contrast!in Potawatomi|(} [z] and [ʒ]? Examine the table below to figure it out.\is{minimal pair!distinctive feature|(}
+\medskip
+
+\begin{tabular}{lcc ll}
+        &[z] & [ʒ]\\ \hline
+&[$+$voice]&[$+$voice]\\
+&[$+$continuant]&[$+$continuant]\\
+&[coronal]&[coronal]\\
+&[$+$anterior]&[$-$anterior]
+\end{tabular}
+}
+
+\begin{answerbox}{Here's our answer}{}
+
+The table shows us that [z] and [ʒ] are distinguished by the place feature [±anterior], showing that this is a distinctive feature in Potawatomi. The difference is shown by the boxed features in the table below.
+
+
+
+\begin{tabular}{lcc ll}
+        &[z] & [ʒ]\\ \hline
+&[$+$voice]&[$+$voice]\\
+&[$+$continuant]&[$+$continuant]\\
+&[coronal]&[coronal]\\
+\cline{2-3}
+&\multicolumn{1}{|c}{[$+$anterior]}&\multicolumn{1}{c|}{[$-$anterior]}\\ \cline{2-3}
+\end{tabular}\il{Potawatomi!contrast|)}
+\is{minimal pair!distinctive feature|)}\is{contrast!in Potawatomi|)}
+\end{answerbox}
+
+\qa{
+\is{near-minimal pair!distinctive feature|(}What is the distinctive feature that distinguishes Yakama [x] and [χ]? Create a feature table to help figure it out.\il{Yakama!contrast|(}
+}
+
+\begin{answerbox}{Here's our answer}{}
+The table below shows us that [x] and [χ] are distinguished by place of articulation. Velar [x] and uvular [χ] are both [dorsal] and [$+$back], but velars are [$+$high] and uvulars are [$-$high]. Thus, [±high] is a distinctive feature in Yakama. The difference is shown by the box in the table below; we only show place feature here (manner and laryngeal features are the same for these two sounds, [$+$continuant, $-$voice]).\il{Yakama!contrast|)}
+
+\begin{tabular}{lcc }
+        &[x] &[χ]\\ \hline
+&[dorsal]&[dorsal]\\
+&[$+$back]&[$+$back]\\
+\cline{2-3}
+&\multicolumn{1}{|c}{[$+$high]}&\multicolumn{1}{c|}{[$-$high]}\\ \cline{2-3}
+\end{tabular}
+\is{near-minimal pair!distinctive feature|)}
+\end{answerbox}
+
+In many languages, we can find a single feature difference between pairs of contrastive sounds. With multiple contrasts (like we find with minimal sets), there will be multiple features to distinguish all the contrastive sounds in the set, but if we look at the sounds pairwise, individual contrastive sounds are likely to be distinguished from some other sound by a single feature. This is the usual case; in some languages, though, a contrast cannot be defined by a single feature. If you need to know about how multiple features can define a contrast, Section \ref{sec:multiple-features-contrasting} gives some examples. Otherwise, you might want to skip ahead to Section \ref{sec:summary-distinctive-features}.
+
+\begin{mylangbox}{Exploring my language}{}
+Choose some of the contrasting sounds that you've found in your language — include both a consonant pair and a vowel pair. Can you identify a single distinctive feature that distinguishes one sound from the other for each pair? 
+\end{mylangbox}
+
+\subsection{More than one feature making up a contrast}\label{sec:multiple-features-contrasting}
+
+In some instances of contrast, there is a contrast that cannot be categorized neatly as the result of  a single distinctive feature.  Instead, two or more properties combine to make the difference. We look briefly at two examples, one from Potawatomi\ and one from {maqlaqsyals},\il{maqlaqsyals!contrast}\is{contrast!in maqlaqsyals} also known as Klamath-Modoc. According to \citealt[10]{Dupris:2015}, ``the capitalization of letters in the language represents a quality of sound represented. As a result, if words in maqlaqsyals are the initial word of a clause, they may not be capitalized per the revised orthography.''\footnote{We thank \name{Joseph}{Dupris} for checking our discussion of the maqlaqsyals forms and helping improve the discussion.}
+
+\subsubsection{The lenis/fortis distinction in Potawatomi}\label{sec:Potawatomi-fortis-lenis}
+
+We return to Potawatomi (see also Section \ref{sec:potawatomi-contrast})\il{Potawatomi!fortis/lenis contrast|(}\is{contrast!in Potawatomi|(} to look at a contrast that some researchers on the language have called a \textit{fortis/lenis} distinction.\is{lenis}\is{fortis}
+
+The terms \textit{\gls[format=textib]{fortis}} and \textit{\gls[format=textib]{lenis}} are used to describe sounds with stronger and weaker articulation. The strength dimension involves tendencies towards a variety of factors — length, likelihood of voicing, likelihood of frication, whether or not the sound is aspirated. Fortis sounds  are typically longer and tend towards voiceless, aspirated stops. Lenis sounds are typically shorter and tend toward voiced, unaspirated fricatives.  The  fortis/lenis distinction is  one of tendencies rather than absolutes — when pronouncing fortis sounds, speakers tend to use the stronger properties and when pronouncing lenis sounds, speakers tend to use the weaker properties. This is what we find in Potawatomi.
+
+In Potawatomi, there are two series of stops, those written \textit{p}, \textit{t}, \textit{k} and those written \textit{b}, \textit{d}, \textit{g}. When words are recorded and sounds are measured for length, the sounds in the \textit{p}-\textit{t}-\textit{k}  series are around twice as long as the sounds in the \textit{b}-\textit{d}-\textit{g} series. (This measurement is based on the length of time that the stop closure is held  before  opening the lips or releasing the tongue.) Sounds in the  \textit{p}-\textit{t}-\textit{k}  series can also be aspirated and typically they sound voiceless. The \textit{b}-\textit{d}-\textit{g} series is typically held for a short time, is never aspirated and may sound voiced. These two sets of properties are summarized in Table \ref{ex:Potawatomi-fort-len-properties} (from \citealt[18]{Lockwood:2017}). 
+
+\begin{table} \caption{Potawatomi fortis and lenis consonants} \label{ex:Potawatomi-fort-len-properties}
+
+\begin{tabular}{lllll}
+                           &fortis [p], [t], [k] &lenis [b], [d], [ɡ]\\ \hline
+length     &longer    &shorter\\ 
+aspiration      &sometimes&no\\
+sounds voiceless            &usually &occasionally\\
+sounds voiced   &occasionally &usually\\
+\end{tabular}
+\end{table}
+
+We can see from these properties that, while length divides the two series consistently, there are also a variety of articulatory tendencies in each category.  We often find sounds described as fortis and lenis when  there is a constellation of tendencies towards a more precisely produced sound  (fortis) or a less precisely produced sound (lenis), rather than a single property distinguishing the two sets of consonants from each other. 
+
+Fortis and lenis consonants are represented in different ways using IPA symbols. The Potawatomi system is common: In Potawatomi, the symbols used are those that correspond to voicing, not to length — fortis [p], [t], [k] and lenis [b], [d], [ɡ]. These representations follow conventions established by the Wisconsin Native American Languages Project (\citealt{Nichols+:1981}). Contrasts are shown in (\ref{ex:Potawatomi-fort-len-pairs}); a minimal pair in (\ref{ex:Potawatomi-fort-len-pairs}a) shows that [p] and [b] contrast while, in (\ref{ex:Potawatomi-fort-len-pairs}b,c), context pairs show the likelihood of contrast between [t] and [d], and between [k] and [ɡ]. (Sometimes it is hard to find good illustrations that two sounds contrast: \citet{Lockwood:2017} gives the pair in (\ref{ex:Potawatomi-fort-len-pairs}b) to illustrate the contrast between fortis [t] and lenis [d], even though the following vowel is not the same in this pair of words.)
+
+\protectedex{\ea \et{Potawatomi fortis/lenis contrasts} \label{ex:Potawatomi-fort-len-pairs}
+
+\begin{tabular}{lllll}
+a.  &\textit{pené}  &[p\tcg{ənɛː}] &`always'\\ %all from p. 19
+    &\textit{bené}  &[b\tcg{ənɛː}] &`stop it'  \smallskip\\
+b.  &\textit{tebyankwé}&[t\tcg{əbjɑːnkwɛː}]    &`s/he has curled up hair'\\
+    &\textit{débabjegen}&[d\tcg{ɛːbɑːbd͡ʒəgən}]   &`watchtower'\smallskip\\
+c.  &\textit{kadénesh}&[k\tcg{ɑːdɛːnəʃ}] &`braid him/her/it (animate)!'\\
+    &\textit{gadén}&[ɡ\tcg{ɑːdʔɛːn}]   &`push him/her/it (animate)!'\\
+\end{tabular}
+\z}\il{Potawatomi!fortis/lenis contrast|}\is{contrast!in Potawatomi|)}
+
+ \begin{miscbox}{Another way to represent fortis and lenis}{}
+     {Early researchers used a length distinction to show whether a sound was fortis or lenis, representing fortis consonants as [pp], [tt], and [kk] and lenis consonants as [p], [t], and [k]. This led to ambiguities: Is [ppp] a sequence [pp] followed by [p], or is it [p] followed by [pp]? Using the Wisconsin Native Languages Project system removes the ambiguity: [pb] and [bp] are obviously distinct from each other.} 
+ \end{miscbox}
+ 
+\subsubsection{Interacting length and quality in {maqlaqsyals}}
+
+The  maqlaqsyals\il{maqlaqsyals!complex contrast|(}\is{contrast!in maqlaqsyals|(} language provides another example where contrastive sounds are distinguished from each other by a complex of properties. (The language, also called Klamath-Modoc, is an isolate from southern Oregon and northern California, USA; our source is \citealt{Dupris:2015}.) With {maqlaqsyals}, we are looking at vowels, not consonants. As with fortis and lenis consonants, in {maqlaqsyals}, there is an interaction between {quality} and {length}  in vowels.\is{vowel!quality}
+
+As explained in Section \ref{sec:vowel-quality} of Chapter \ref{ch:signals}, \gls{quality} refers to the sound of a vowel independent from its length.  Quality properties include height ([±high], [±low]), tongue body position [±back], lip position ([±round]), and tongue root position ([±atr]). Thus,  [i] and [iː] have the vowel quality of  [$+$high, $-$back, $-$round]; they differ in \gls{length}. 
+
+\il{maqlaqsyals!vowel quality|(}\is{quality!maqlaqsyals vowels|(}There are eight vowels in {maqlaqsyals}, four short vowels and four long vowels, written \textit{i} and \textit{ii}, \textit{e} and \textit{ee}, \textit{a} and \textit{aa}, and \textit{u} and \textit{uu}. These symbols suggest that there are four vowel qualities cross-cut by length since each vowel sound can be either long or short. However, a closer check on the way these vowels are produced shows that the length difference aligns with a quality difference for each pair.
+
+The high front vowels written \textit{i} and \textit{ii} differ not only by length but also by quality, a distinction shown by the feature [±advanced tongue root] (abbreviated [±atr]). Both of these vowels are [$-$high, $-$back, $-$round], but the short \textit{i} [ɪ] is [$-$atr], having  retracted tongue root, while long \textit{ii} [iː] is [$+$atr], due to its  advanced tongue root, shown in (\ref{ex:Klamath-i-ii}).
+
+As you look at these examples, you may note an interesting stylistic convention in the example titles involving the maqlaqsyals language. The writing conventions of maqlaqsyals do not capitalize the language name. However, this book has adopted a convention of capitalizing the first word of examples. Out of respect for the people whose language this is, we let their convention dominate our convention, and so do not capitalize the language name maqlaqsyals in these example titles.
+
+\protectedex{\ea \et{{maqlaqsyals} \textit{i} and \textit{ii}} \label{ex:Klamath-i-ii}
+
+\begin{tabular}{lccc}
+&shared  &{~ short [ɪ] ~}&{~ long [iː] ~}\\ \hline
+ &[$+$high, $-$back, $-$round]    &[$-$atr] &[$+$atr]  \\
+\\
+\end{tabular} \z}
+
+The [$-$high, $-$back] vowels written \textit{e} and \textit{ee} differ not only in length but also by height and tongue root position. Both vowels are front but neither is high nor round; short \textit{e} [ɛ] is [$-$low, $-$atr]  while long \textit{ee} [æː] is [$+$low, $+$atr], shown in (\ref{ex:Klamath-e-ee}).
+
+\protectedex{\ea \et{{maqlaqsyals} \textit{e} and \textit{ee}} \label{ex:Klamath-e-ee}
+
+\begin{tabular}{lccc}
+&shared  &{~ short [ɛ] ~}&{~ long [æː] ~}\\ \hline
+
+ &[$-$high, $-$back, $-$round]     &[$-$low, $-$atr]   &[$+$low, $+$atr]\\
+\end{tabular} \z}
+
+The remaining non-round vowels are written \textit{a} and \textit{aa}, yet only one of the vowels is low. The vowels are neither high nor front nor round: [$-$high, $+$back, $-$round]. The short vowel \textit{a} is produced as [$-$low] [ə]  while the long vowel \textit{aa} is produced as [$+$low] [ɑː], (\ref{ex:Klamath-a-aa}).
+
+\protectedex{\ea \et{{maqlaqsyals} \textit{a} and \textit{a} } \label{ex:Klamath-a-aa}
+
+\begin{tabular}{lccc}
+&shared  &{ ~short [ə] ~}&{~ [long [ɑː] ~}\\ \hline
+&[$-$high, $-$round, $+$back]    &[$-$low]   &[$+$low] \\
+\end{tabular} \z}
+
+Finally, the two [$+$round, $+$back, $-$low] vowels are written \textit{o} and \textit{oo}, suggesting that they are mid vowels. This is true of short \textit{o} [o]. However, long \textit{oo} is pronounced as  [uː] — a [$+$high] vowel, not mid at all despite the spelling, (\ref{ex:Klamath-o-oo}).
+
+\protectedex{\ea \et{{maqlaqsyals} \textit{o} and \textit{oo}} \label{ex:Klamath-o-oo}
+
+\begin{tabular}{lccc}
+&shared  &{~ short [o] ~}&{~ long [uː] ~}\\ \hline
+ &[$-$low, $+$back, $+$round]     &[$-$high]   &[$+$high]\\
+\end{tabular}
+\z}
+
+When we look at these differences as a whole, we see that long vowels are more extreme — they are high or low  while most short vowels are mid; the front long vowels are advanced where the front short vowels are retracted. There is no single quality dimension to characterize the differences between long and short vowels in {maqlaqsyals}. The strategy made when teaching the language is to use the symbols orthography, or writing system — \textit{i}/\textit{ii}, \textit{e}/\textit{ee}, \textit{a}/\textit{aa}, and \textit{o}/\textit{oo} — and to explain to students how each vowel is pronounced. In some transcriptions, you might see [i]/[iː], [e]/[eː], [a]/[aː], and [o]/[oː], where the author either ignores the different details, or explains them but chooses to use a more systematic transcription system anyway.\il{maqlaqsyals!vowel quality|)}\il{maqlaqsyals!complex contrast|)}\is{contrast!in maqlaqsyals|)}\is{quality!maqlaqsyals vowels|)}
+
+\subsection{Summary: The value of finding the precise contrast}\label{sec:summary-distinctive-features}
+
+\is{distinctive feature!importance|(}When we identify contrast that is based on a single feature, we have the strongest possible evidence that that distinctive feature is relevant in our language. This is important because the distinctive features of a language provide tools for better understanding other aspects of the sound pattern of the language. We list some of the advantages here.
+
+\begin{enumerate}
+    \item A feature that is contrastive for one pair of sounds is often contrastive for other, \gls{similar} sounds so can lead to discoveries about those other pairs of sounds.  For instance, knowing that aspiration is distinctive in Salasaca Quichua\il{Salasaca Quichua!aspiration contrast}\is{aspiration!contrast in Salasca Quichua} coronal stops [t] and [tʰ] leads us to check for aspiration contrasts with other sound pairs: The stops [p]/[pʰ] and [k]/[kʰ], and the affricates [t͡ʃ]/ [t͡ʃʰ]. Testing these reveals that these pairs, too, are contrastive.
+    \item The distinctive  features in a language are typically the features that play an important role in the sound patterns of the language — governing distribution and alternations. If we know the distinctive features for a language, we are better prepared when we approach distribution and alternations. We will see distinctive features playing important roles in Chapters \ref{ch:distribution-only}—\ref{ch:alternations}.
+    \item Distinctive features provide a very handy way to visually organize the sounds of a language so that it is easy to see what the sounds are in a language. This is the topic of our next section.
+\end{enumerate}\is{distinctive feature!importance|)}
+
+\begin{mylangbox}{Exploring my language}{}
+
+Revisit the contrastive pairs of sounds that you identified in the previous explorations in this chapter. 
+
+\textit{What are the features that distinguish the contrastive pairs from each other?}  Make a table for each pair of sounds  to help you identify the distinctive features for these sounds in your language. Use Table \ref{ex:t-th-features} as a model. Decide whether your pair illustrates a distinctive feature.
+
+\textit{If you found a pair illustrating a distinctive feature, write out your statement of that the evidence is and what the distinction is.}
+
+This exercise supports claims about what the contrastive sounds are in your language. It also helps you to think about the distinctive features of your language, preparing yourself to develop an inventory for the sounds of your language.
+\end{mylangbox}
+
+\section{Inventories}  \label{sec:inventories-generic} \label{sec:inventories}
+
+\is{inventory|(}We have said that the term \textit{\gls[format=textib]{inventory}} refers to the sounds used in a language. Exactly what ``the sounds used in a language'' means is tricky because precise physical sound varies so much from utterance to utterance, let alone from speaker to speaker. Typically, \textit{inventory} refers to one of two things. The most common use is in reference to only the sounds that contrast. This kind of inventory is sometimes called a \textit{\gls[format=textib]{phonemic inventory}}, because linguists use the term \gls{phoneme} to refer to contrastive sounds. Another use refers to both the sounds that contrast and the sounds whose properties, while not contrastive, are systematic. This kind of inventory may be referred to as \textit{phonetic}, meaning it includes some sounds that are not contrastive, or as \textit{allophonic}, meaning it includes \glspl{allophone} as well as phonemes. The concepts of \textit{phonemes} and \textit{allophones}, which give rise to the terms \textit{phonemic} and \textit{allophonic}, are discussed in Chapter \ref{ch:complementary-distribution} Section \ref{sec:allophone}.
+
+Because you know how to test whether sounds contrast, you know how to determine many, if not all, of the contrasting sounds in your language. These are the sounds that belong in your language's inventory.\is{inventory|)}
+
+In this section, we talk about the most common way to display the sounds of an inventory — the first step being to separate all the sounds into consonants and vowels, to create both a \gls{consonant inventory} and a \gls{vowel inventory}. Knowing  how consonant and vowel inventories are represented is useful in reading discussions of your language. It is also useful when presenting information about your language to others (including to your future self). 
+  
+\subsection{Consonant inventories}\label{sec:C-inventories}
+
+\is{inventory!consonant|(}The \textit{\gls[format=textib]{consonant inventory}} is the collection of contrastive consonants used in the words of a language. As such, it is a critical element when describing or documenting a language.
+
+Typically, each consonant inventory is presented in a table with a very specific arrangement. The arrangement makes use of the distinctive features that are used to differentiate the language's contrastive consonants from each other. In this section, we show how these tables are constructed. Consonant inventories are often accompanied by a list of the contrastive consonants, often with minimal pairs demonstrating the contrasts. You're prepared to do this, if you've been keeping up with the Language Explorations.
+
+Once you have started to identify the distinctive features for the contrastive consonants in your language, you are in position to begin to build a consonant inventory for your language.\is{inventory!consonant|)}  This can be done using distinctive features or descriptive terms. We illustrate each with the Seneca consonant inventory, starting with the distinctive features.
+
+Seneca\il{Seneca!Faith Keeper|(} is an Iroquoian\il{Iroquoian family}  language spoken in New York, USA; we follow \citet{Dean-John:1983}.  Hazel Dean-John not only earned a doctoral degree, she also was a Faith Keeper of the Seneca Nation.
+
+\begin{peoplebox}{Language and spirit of an Indigenous community}{Hazel Dean-John, Seneca}
+
+\noindent ``It is important for the reader to understand that as a Faith Keeper of the extant oral traditional native way of life (spiritual) of the Seneca Nation Longhouse of Steamburg, New York, I could not do an empirical study or conduct a random sampling of taped or recorded speech of the Seneca people from my reservation or any of the other Seneca reservations in New York State and Canada. Consequently, this analysis will be an analysis of my personal speech...
+
+Not only would it have been immoral, but unethical, for me to exploit the people to whom my first responsibility is the maintenance of, and adherence to, the principles and teachings of the religious code of life. Niether [sic] may I benefit personally or financially from the knowledge I possess of the language, the culture, and traditions of the Senecas and the other Iroquois Nations. Moreover, I may not publish any material without the approval of the Head Faith Keepers or the Wampum Keepers of the Seneca Nation Longhouse.
+
+The language of the Senecas and the Iroquois Nations
+was developed for a culture which evolves around a spiritual core in unity and oneness with the Creator, the universe and all it contains. Because of the emotion and feeling in Seneca utterances, one sentence can reduce the hearer to tears because of its content. As youngsters, we are taught to think before we speak and speak only when the heart and mind are in unison.'' 
+
+\flushright \citet[v—vi]{Dean-John:1983}
+\end{peoplebox}\il{Seneca!Faith Keeper|)}
+
+\is{inventory!presentation conventions for consonants|(}\is{inventory!for  Seneca consonants|(}\il{Seneca!consonant inventory|(}An inventory showing  distinctive feature contrasts is given in Table \ref{ex:Seneca-inventory-df} for Seneca. We label the rows with sounds and the columns with  the distinctive features. Cells are filled with feature values for the sound-feature pair. Gaps show features that are not contrastive for the segment.  (Please refer back to the discussion of figures like (\ref{ex:array-voice-nasal}), (\ref{ex:array-continuant-strident}), and (\ref{ex:array-coronal}) in Chapter \ref{ch:signals}  if you need a refresher.)\is{inventory!using distinctive features|(}
+
+\begin{table} \caption{Seneca consonant inventory — distinctive features} \label{ex:Seneca-inventory-df}
+
+\begin{tabular}{lccc ccc ccc ccc ccc ccc}
+&&[cor]&[ant]&[dor]&[cont]&[del rel]&[nas]&[vce]\\ \hline
+&[t]    &[cor]  &$+$  &   &$-$  &   &  &$-$\\
+&[t͡s]   &[cor]  &$+$  &   &$-$  &$+$  &   &$-$\\
+&[s]    &[cor]  &$+$  &   &$+$  &   &   &$-$\\
+&[d]    &[cor]  &$+$  &   &$-$  &   &  &$+$\\
+&[d͡z]   &[cor]  &$+$  &   &$-$  &$+$  &   &$+$\\
+&[n]     &[cor]  &$+$  &   &$-$  &   &$+$  &$+$\\
+&[t͡ʃ]   &[cor]  &$-$  &   &$-$  &$+$  &   &$-$\\
+&[ʃ]    &[cor]  &$-$  &   &$+$  &   &   &$-$\\
+&[ɲ]    &[cor]  &$-$  &   &$-$  &   &$+$  &$+$\\
+&[j]     &[cor]  &$-$  &   &$+$  &   &  &$+$\\
+&[k]    &  &  &[dor]   &$-$  &   &  &$-$\\
+&[ɡ]    &  &  &[dor]   &$-$  &   &  &$+$\\
+&[ŋ]    &  &  &[dor]   &$-$  &   &$+$  &$+$\\
+&[w]     &  &  &[dor]   &$+$  &   &  &$+$\\
+&[ʔ]    &   &   &   &$-$  &   &   &$-$\\
+&[h]    &   &   &   &$+$  &   &   &$-$\\
+\end{tabular}
+\end{table}
+
+A distinctive feature layout is helpful as a reference tool when examining the phonological patterns of a language. Customarily, place of articulation features are grouped together and manner of articulation features are grouped together; we have put place of articulation features at the left edge of our table in Table \ref{ex:Seneca-inventory-df}.\is{inventory!using distinctive features|)}
+
+Another way to present the consonant inventory of a language is to use descriptive terms, as in Table \ref{ex:Seneca-inventory-desc}.\is{inventory!using phonetic descriptors|(} We usually see  rows  labeled with manner and laryngeal descriptors, and columns labeled with place descriptors. Which place descriptors are included? Those that are distinctive in the language. In Seneca, [labial] is omitted entirely since there are no labial consonants. Similarly, we include only the distinctive manner and laryngeal descriptors.
+
+\begin{table} \caption{Seneca consonant inventory — descriptive terms} \label{ex:Seneca-inventory-desc}
+
+\begin{tabular}{l  cc cc cc l c}
+        &\multicolumn{2}{c}{coronal} &\multicolumn{2}{c}{post-alveolar}    &\multicolumn{2}{c}{velar}&glottal\\ 
+stops       &t&d    &&&k &ɡ&ʔ \\
+affricates  &t͡s  &d͡z  &t͡ʃ  &d͡ʒ  \\
+fricatives  &s&   &ʃ    &  &   &   &h \\
+nasals &&n &&ɲ &&ŋ \\
+approximants &&&&j&&w\\
+\end{tabular}
+\end{table}
+ 
+
+
+The Seneca inventory in Table \ref{ex:Seneca-inventory-desc} is arranged in one of the most typical ways we find for inventories.  Let's look at the details, starting with column labels. \medskip
+
+\noindent \textbf{Column labels.} Columns show place of articulation. The place descriptors are ordered in a specific way, from the front of the mouth to the back of the mouth. Typically, the only column labels that are used are the ones that are contrastive in the language. For Seneca, as with many languages, this leaves some gaps — such as labial (which in another language would be the leftmost column), dental (between labial and coronal), alveo-palatal (between coronal and post-alveolar), and uvular (between velar and glottal). 
+
+Another column convention is used in Table \ref{ex:Seneca-inventory-desc}, and highlighted with column shading in Table \ref{ex:Seneca-inventory-voice-column}. The left side of each column shows only voiceless sounds. The unshaded right side of each column shows only voiced sounds. In Table \ref{ex:Seneca-inventory-voice-column}, we use gray shading to show the leftside of the column space that is reserved for voiceless consonants. Voiced consonants belong on the right side, in the white space.
+
+\begin{table} \caption{Seneca consonants: Voicing shown within columns} \label{ex:Seneca-inventory-voice-column}
+
+\begin{tabular}{l  cc cc cc  cc}
+        &\multicolumn{2}{c}{coronal} &\multicolumn{2}{c}{post-alveolar}    &\multicolumn{2}{c}{velar}&\multicolumn{2}{c}{glottal}\\ 
+stops       &\cclg t&d    &\cclg &&\cclg k &ɡ&\cclg ʔ \\
+affricates  &\cclg t͡s  &d͡z  &\cclg t͡ʃ  &d͡ʒ  &\cclg & &\cclg \\
+fricatives  &\cclg s&   &\cclg ʃ    &  &\cclg    &    &\cclg h \\
+nasals &\cclg &n &\cclg &ɲ &\cclg &ŋ &\cclg &\\
+approximants &\cclg &&\cclg &j&\cclg &w&\cclg \\
+\end{tabular}
+\end{table}
+
+An alternative way to represent laryngeal properties is to add additional rows. This is shown in Table \ref{ex:Seneca-inventory-voice-row}, where there is a row for voiceless stops and a row just below it  for voiced stops, and so on. 
+
+\begin{table} \caption{Seneca consonant: Voicing shown in separate rows} \label{ex:Seneca-inventory-voice-row}
+
+\begin{tabular}{l  cc cc cc l c}
+        &{coronal} &{post-alveolar}    &{velar}&glottal\\ 
+voiceless stops       &t   &    &k &ʔ \\
+voiced stops       &d     &&ɡ& \\
+voiceless affricates  &t͡s  &t͡ʃ   \\
+voiced affricates  &d͡z    &d͡ʒ  \\
+fricatives  &s   &ʃ    &     &h \\
+nasals &n &ɲ &ŋ \\
+approximants &&j&w\\
+\end{tabular}
+\end{table}
+
+
+The same information  is presented in all three tables, Table \ref{ex:Seneca-inventory-desc}, Table \ref{ex:Seneca-inventory-voice-column}, and Table \ref{ex:Seneca-inventory-voice-row}. The visual layout on the page differs as does the amount of space each requires, but the information has not changed. 
+
+\medskip
+
+\noindent \textbf{Row labels.} Each row in a consonant inventory shows a manner of articulation. This can be coupled with laryngeal features (like voice, as we saw in Table \ref{ex:Seneca-inventory-voice-row}).  The typical arrangement for a consonant inventory follows a pattern of increasing openness, from the most consonantal (the consonants with the greatest constriction of the airflow, the stops) and ending with the least consonantal of the consonants (the consonants  with the least constriction of the airflow, the approximants). 
+
+As you read different descriptions, you may come across any or all of the conventions introduced here. Some writers assume that their readers understand the conventions and do not explain them, so please refer back to this section if you get puzzled.\il{Seneca!consonant inventory|)}
+\is{inventory!using phonetic descriptors}
+\is{inventory!for  Seneca consonants|)}
+\is{inventory!presentation conventions for consonants|)}
+
+\qa{\textit{\name{Samantha}{Prins}}\\
+
+\noindent Niisti’powahsin\il{Niisti’powahsin!consonant inventory|(}  (Blackfoot) is a Plains Algonquian\il{Algonquian family} language spoken in the northwestern plains of North America, including in Montana, United States, and Alberta, Canada. Niisti’powahsin is written with a \gls{practical orthography} (\citealt{Frantz:1978}). \is{orthography!in Niisti’powahsin|(}
+
+\medskip 
+
+\begin{tabular}{ccc}
+\begin{tabular}{cc}
+orthography&IPA\\
+\textit{p}		&[p]\\
+\textit{t}	&[t]\\
+\textit{k}		&[k]\\
+\textit{m}		&[m]\\
+\end{tabular}
+&
+\begin{tabular}{cc}
+orthography&IPA\\
+\textit{n}		&[n]\\
+\textit{ts}		&[t͡s]\\
+\textit{ks}		&[k͡s]\\
+\textit{s}		&[s]\\
+\end{tabular}
+&
+\begin{tabular}{cc}
+orthography&IPA\\
+\textit{h}		&[x]\\
+\textit{’}		&[ʔ]\\
+\textit{w}		&[w]\\
+\textit{y}		&[j]\\
+\end{tabular}
+\end{tabular}\medskip
+
+Some Niisti’powahsin sounds can be either long and short. Long consonants are shown by double letters in the \gls{practical orthography}, such as \textit{nitákkawa} [nitákːawa] ‘my friend’. Here are some words that illustrate the long and short consonants in Niisti’powahsin.\medskip
+
+\begin{tabular}{ll}
+\begin{tabular}{ll}
+ \textit{poos} 		&‘cat’	\\
+\textit{kiipíppo} 	&‘one hundred’\\
+\textit{takáa} 		&‘who’  \\
+ \textit{áípottawa} 	&‘he’s flying’\\
+ \textit{kitsími} 	&‘door’\\
+ \textit{nitákkawa} 	&‘my friend’\\
+ \textit{mamííwa} 	&‘fish’\\
+ \textit{iyímmit} 	&‘laugh!’\\
+ \end{tabular}
+ &
+ \begin{tabular}{ll}
+ \textit{nínaawa} 	&‘man’\\
+\textit{nínna} 		&‘my father’\\
+ \textit{tsimá} 		&‘where’\\
+ \textit{ksisóyi} 	&‘teakettle’\\
+ \textit{ísska} 		&‘pail’\\
+ \textit{ihkítsika} 	&‘seven’\\~\\
+ \textit{otahkóínattsi} 	&‘yellow’\\
+\end{tabular}
+\end{tabular}
+\medskip
+
+Your job is to fill in the Niisti’powahsin inventory chart below, putting the sounds in the correct places. \textit{C} indicates a short consonant and \textit{Cː} indicates a long consonant.
+
+\begin{tabular}{l|cc |cc |cc |cc |cc}
+    &\multicolumn{2}{|c|}{labial} &\multicolumn{2}{c|}{coronal} &\multicolumn{2}{c|}{post-alveolar} &\multicolumn{2}{c|}{velar} &\multicolumn{2}{c}{glottal}\\
+    &C&Cː &C&Cː &C&Cː &C&Cː &C&Cː\\ \hline
+stops&&&&&&&&&&\\
+affricates&&&&&&&&&&\\
+fricatives&&&&&&&&&&\\   
+
+nasals&&&&&&&&&&\\
+liquids&&&&&&&&&&\\
+glides&&&&&&&&&&\\
+\end{tabular}
+}
+
+\begin{answerbox}{Here's our answer}{}
+
+Here's how we filled in the table for Niisti’powahsin, using the IPA symbols, with the Frantz symbols in parentheses when they differ from the IPA.\is{inventory!presentation conventions for consonants} (Using parentheses in an inventory is a common way of showing that a symbol is of a different status than the symbols that are not in parentheses. In this case it shows the Frantz symbols. In another case it might show sounds used only in borrowed words, or only in some dialects, or something else.)\medskip
+
+\begin{tabular}{l|cc| cc |c|c c|c cc cc}
+    && && &{post-} && &\\
+    &\multicolumn{2}{|c|}{labial} &\multicolumn{2}{c|}{coronal} &{alveolar} &\multicolumn{2}{c|}{velar} &\multicolumn{2}{c}{glottal}\\
+    &C&Cː &C&Cː &C &C&Cː &C&Cː\\ \hline
+
+stops&p&pː &t&tː &&k&kː &ʔ \\
+    &   &(pp)&&(tt)&&&(kk)&(')\\
+affricates&&&t͡s &t͡ːs &&k͡s &&\\
+&&&(ts)&(tts)&&(ks)&&\\
+fricatives&&&s&sː &&&&h \\   
+&&&&(ss)&&&&(x)\\
+nasals&m&mː&n&nː &&&&\\
+&&(mm)&&(nn)&&&&\\
+glides&w&&&&j &&&\\
+&&&&&(y)&&&
+\end{tabular}
+\medskip
+
+Notice that we have interpreted the sequence \textit{tts} as a long affricate, [t͡ːs]. An alternative interpretation would be as a sequence of \textit{t} followed by \textit{ts}, in which case there would be no long counterpart to [t͡s] in the inventory chart. Looking more closely at the language could provide clues telling us which interpretation is better. \il{Niisti’powahsin!consonant inventory|)} \is{orthography!in Niisti’powahsin|)}
+\end{answerbox}
+
+\begin{mylangbox}{Exploring my language}{}
+
+    Try making a consonant inventory chart for your language. Do you need more column or row labels than are needed for Seneca or Niisti’powahsin?
+
+    If you are having trouble figuring out where to put the additional columns and/or rows, please review the above two sections about column and row labels.
+\end{mylangbox}
+
+\subsection{Vowel inventories} 
+
+In this section, we turn to \textit{\glspl[format=textib]{vowel inventory}}.\is{inventory!vowel|(} Once you have started to identify the contrastive vowels  in your language, you can start constructing a vowel inventory chart. As you identify more contrastive vowels, you can add them to your chart, adjusting the chart as needed.
+
+As with consonants, vowel inventories can be presented in terms of distinctive features, or using descriptive terms.  An example is given in Table \ref{ex:Jaa-Kumiai-V-inventory-df}, showing the vowels of Ja'a Kumiai,\is{inventory!for  Kumiai vowels|(}\il{Kumiai!vowel inventory|(} a Cochimi-Yuman\il{Cochimi-Yuman family} language spoken near the border between Mexico and the United States (California).\footnote{Arrays of vowels using distinctive features are also found in Section \ref{sec:vowels} of Chapter \ref{ch:signals}.} Our source for Ja'a Kumiai is \citet{Mai+:2019}, who checked our use of the language.\is{inventory!presentation conventions for vowels|(}\is{inventory!using distinctive features|(}
+
+\begin{table} \caption{Ja'a Kumiai vowel inventory} \label{ex:Jaa-Kumiai-V-inventory-df}
+
+\begin{tabular}{lccccc}
+            &[i]    &[e]    &[a]    &[o]    &[u]\\  
+{[±high]}    &$+$&$-$&$-$&$-$&$+$\\
+{[±low]}    &$-$&$-$&$+$&$-$&$-$\\
+{[±back]}   &$-$&$-$    &$+$&$+$&$+$\\
+{[±round}   &$-$&$-$&$-$  &$+$&$+$\\
+\end{tabular}
+\end{table}
+
+As with consonants, each cell shows how a specific feature classifies a specific sound. Again, this kind of array is very useful when you are working through a phonological analysis of a language.\is{inventory!using distinctive features|)}
+
+You may want a more descriptive tool for other purposes. We turn now to inventory layouts using descriptive features.
+\medskip
+
+\noindent \textbf{Column labels.}\is{inventory!using phonetic descriptors|(} The most common chart structure uses the front/back dimension to label columns, sometimes augmenting this with round and non-round as needed. Front is at the left and back is at the right. (This corresponds to the consonant chart, keeping the front of the mouth at the left side.)
+
+\medskip
+
+\noindent \textbf{Row labels.} Height descriptors are used to label rows. The descriptor for the highest tongue position is at the top, going down to the lowest tongue position at the bottom. In many systems, the labels will be high, mid, and low (you may also see close, mid, and open). 
+
+Some languages only make use of two height dimensions while others have more than three dimensions, adding labels like  advanced and retracted tongue root, or upper mid (for mid advanced vowels) and lower mid (for mid retracted vowels). (See Chapter \ref{ch:signals}, Section \ref{sec:tongue-root} on advanced and retracted tongue root features). 
+
+An example is given in Table \ref{ex:Jaa-Kumiai-V-inventory} for the five Ja'a Kumiai vowels. 
+
+\begin{table} \caption{Ja'a Kumiai vowel inventory} \label{ex:Jaa-Kumiai-V-inventory}
+
+\begin{tabular}{lcccc}
+    &front  &central    &back\\
+high    &i  &   &u\\
+mid &e  &   &o\\
+low &   &a\\
+\end{tabular}
+\end{table}
+
+In Table \ref{ex:Jaa-Kumiai-V-inventory}, we see the most common way that these five vowels are represented. The columns show only the back/central/front dimension, ignoring rounding.  In Table \ref{ex:Jaa-Kumiai-V-inventory-round},  detail about rounding is added.  The system shown in Table \ref{ex:Jaa-Kumiai-V-inventory} is used more commonly, but both are correct. Labels for roundness are safely omitted in Table \ref{ex:Jaa-Kumiai-V-inventory} because the other properties listed are able to distinguish all five vowels. It does not mean that there are no round vowels — or no non-round vowels — in the language, just that rounding isn't critical for distinguishing the five vowels. (You might also have thought about representing the vowels using the non-round/round dimension rather than front/back to label rows. While correct, it is less commonly used.)
+
+\begin{table} \caption{Ja'a Kumiai vowel inventory — rounding added} \label{ex:Jaa-Kumiai-V-inventory-round}
+
+\begin{tabular}{lcccc}
+&\multicolumn{2}{c}{non-round}&round\\
+    &front  &central    &back\\
+high    &i  &   &u\\
+mid &e  &   &o\\
+low &   &a\\
+\end{tabular}
+\end{table}\is{inventory!for  Kumiai vowels|)}\il{Kumiai!vowel inventory|)}
+
+While front is typically at the left edge of a vowel chart and back at the right edge, when rounding is added, it is typically done within the front and back categories. The standard is to put non-round on the left side of each column and round on the right side. (This is similar to the use of columns-within-columns to show voicing, as in Table \ref{ex:Seneca-inventory-desc}.) We illustrate with the vowel inventory of Chuxnabán Mixe\il{Chuxnabán Mixe!vowel inventory|(}\is{inventory!for  Chuxnabán vowels|(} (of the Mixe-Zoquean\il{Mixe-Zoquean family} family, spoken in Oaxaca, Mexico; \citealt{Jany:2011}).\footnote{We thank Carmen Dagostino (formerly Jany) for her help improving our discussion of Chuxnabán Mixe. She tells us that, in general, Mixe people call their language \textit{ayuuk} [ajuːk] and call themselves \textit{ayuukjä'äy} [ajuːkhɨʔɨj].}\is{inventory!using phonetic descriptors|(}
+
+\is{non-modal vowel!in Chuxnabán Mixe|(}
+\il{Chuxnabán Mixe!vowel inventory with non-modal vowels|(}Chuxnabán Mixe has six modal vowels, including front round vowels along with  the more common front non-round vowels. These vowels are given in Table \ref{ex:Chuxnabán-Mixe-V-inventory}. See Chapter \ref{ch:signals} Section \ref{sec:modal-vowels} on modal vowels and Section \ref{sec:V-enhancing-properties} on non-modal vowels. (The vowels [ø], [ʏ], and [æ] that are heard in Chuxnabán Mixe speech are sometimes called ``marginal vowels''\is{marginal vowel} because they have limited distribution. On distribution, see chapters \ref{ch:distribution-only} and \ref{ch:complementary-distribution}.)
+
+\begin{table} \caption{Chuxnabán Mixe modal vowel inventory} \label{ex:Chuxnabán-Mixe-V-inventory}
+
+\begin{tabular}{lcc cc ccc}
+    &\multicolumn{2}{c}{front}  &central    &back\\
+    &non-round&round&non-round&round\\
+high    &i  &\textsc{y}  &ɨ &u\\
+mid &e  &ø  & &o\\
+low &æ &   &a\\
+\end{tabular}
+\end{table}
+
+\is{modal vowel}\Glspl{modal} are ``plain'' vowels. When linguists talk about the number of vowels that are found in a language, they often count only the modal vowels. Thus, Chuxnabán Mixe is said to have nine vowels, despite the fact that  Chuxnabán Mixe also has four distinct cross-cutting features that are used with all of the modal vowels, giving 36 distinct vowels — length ([a] vs. [aː]), nasality ([a] vs. [ã]), creak ([a] vs. [a̰], symbolized as [a\up{ʔ}] and [a\up{ʔ}a] in \citealt{Jany:2011}), and aspiration ([aː] vs. [aːʰ]). 
+
+When languages have both modal and non-modal vowels, there is a question of how to present the vowel inventory.\is{non-modal vowel!in Chuxnabán Mixe}\il{Chuxnabán Mixe!vowel inventory with non-modal vowels|)} Rather than using Chuxnabán Mixe and its four non-modal categories as our example,\il{Chuxnabán Mixe!vowel inventory|)}\is{inventory!for  Chuxnabán vowels|)}  we switch to  the Siouan language Hiráaca,\il{Siouan family} \il{Hiráaca!vowel inventory with non-modal vowels|(}\is{non-modal vowel!in Hiráaca|(} which has only one non-modal category, length. However, Hiráaca also has diphthongs, so we get to see how those are represented as well.
+
+Hiráaca  (spoken in North Dakota, United States, \citealt{Park:2012}) is  described as having five vowel qualities, or five modal vowels. Some of these vowels occur both long and short while others have  only a long version. The Hiráaca vowel inventory is given in Table \ref{ex:Hidatsa-V-inventory}. 
+
+\begin{table} \caption{Hiráaca vowel inventory} \label{ex:Hidatsa-V-inventory}
+
+\begin{tabular}{lccc ccc}
+    &front  &central    &back\\
+high    &i, iː  &   &u, uː\\
+mid &eː  &   &oː\\
+low &   &a, aː\medskip\\
+diphthongs&ia&&ua\\
+\end{tabular}
+\end{table}
+
+\medskip
+
+\noindent \textbf{Non-modal vowels in vowel inventories.} Non-modal vowels can be presented alongside modal vowels in a single chart, as in Table \ref{ex:Hidatsa-V-inventory}. This way of presentation makes it a little tricky to see which vowels do not have both counterparts. Because of this, some researchers will present two inventories for  a language that uses a non-modal feature with vowels, as in Table \ref{ex:Hidatsa-V-2-inventory}.
+
+\begin{table} \caption{Hiráaca vowel inventory} \label{ex:Hidatsa-V-2-inventory}
+
+\begin{tabular}{lll}
+a. ~ short vowels  &b. ~ long vowels\\
+\begin{tabular}{lccc ccc}
+    &front  &central    &back\\
+high    &i  &   &u\\
+mid &  &   &\\
+low &   &a\\
+\end{tabular}
+&
+\begin{tabular}{lccc ccc}
+    &front  &central    &back\\
+high    &iː  &   &uː\\
+mid &eː  &   &oː\\
+low &   &aː\\
+\end{tabular} \medskip\\
+c. ~ diphthongs: ~ ~ ia ~ ~ ~ ua
+\end{tabular}
+\end{table}
+
+The two-chart method shown in Table \ref{ex:Hidatsa-V-2-inventory}a, b can be used in many different ways. For example, it is sometimes used in languages with plain and nasal vowels, or plain and creaky vowels.\il{Hiráaca!vowel inventory with non-modal vowels|)}\is{non-modal vowel!in Hiráaca|)} It can also be expanded to more than two charts if a language has multiple cross-cutting features,  as in Chuxnabán Mixe.\il{Chuxnabán Mixe}
+
+\medskip
+
+\noindent \textbf{Diphthongs in vowel inventories.}\is{diphthong}\is{inventory!diphthong} \Glspl{diphthong} are sequences of two vowels that belong together. They usually act rather like long vowels, except that there are two different vowel qualities in a diphthong, not just one. Typically, the two vowels in each diphthong are vowels from the vowel inventory of the language. For this reason,  diphthongs may be counted as composites of two other vowels, not independent vowels of a language. (See Chapter \ref{ch:syllables} Section \ref{sec:diphthongs} for more information about diphthongs.)
+
+For this reason, diphthongs are sometimes not listed with a vowel inventory chart at all. If they are included, they are listed separately from the inventory itself, as we've done in both Table \ref{ex:Hidatsa-V-inventory} and Table \ref{ex:Hidatsa-V-2-inventory}.\is{inventory!vowel|)}\is{inventory!presentation conventions for vowels|)}
+
+\qa{Kickapoo\il{Kickapoo!vowel inventory}\is{inventory!for  Kickapoo vowels} is an Algic language spoken in Oklahoma. Our source, \citet{Bluecloud:2020}, gives eight Kickapoo vowels: [i], [ɪ], [o], [ɔ], [ə], [æ], [ɑ]. Try making a vowel inventory chart displaying these eight vowels. You can make one with distinctive features or with descriptive terms or, for bonus points, make both.
+}
+
+\begin{answerbox}{Here's our answer}{}
+
+Here's the distinctive feature chart that we came up with for the eight Kickapoo vowels, [i], [ɪ], [o], [ɔ], [ə], [æ], [ɑ]. The vowels [ə], [æ], [ɑ] are not clearly advanced or retracted from the descriptions so we do not give them values for [±advanced tongue root] ([±atr]).
+
+
+\begin{tabular}{lcccc cccc}
+    &[i] &[ɪ] &[e] &[æ] &[ɑ]&[ə]  &[ɔ] &[o]\\ \hline
+{[±high]}  &$+$&$+$ &$-$&$-$&$-$ &$-$&$-$&$-$\\
+{[±low]}  &$-$&$-$&$-$    &$+$&$+$    &$-$&$-$&$-$\\
+{[±atr]}  &$+$ &$-$ &$+$ & & &     &$-$ &$+$\\  
+{[±back]}  &$-$&$-$&$-$&$-$&$+$&$+$ &$+$&$+$\\
+{[±round}  &$-$&$-$&$-$&$-$&$-$&$-$ &$+$&$+$\\ \medskip
+\end{tabular}
+
+
+Here's the descriptive chart we came up with for the eight Kickapoo vowels. 
+
+\begin{tabular}{lccccc}
+    &front  &central    &{back}\\
+high advanced/upper high  &i  &   &\\
+high retracted/lower high &ɪ &   \\
+mid advanced/upper mid&e  &\multirow{2}{*}{ə}   &o\\
+mid retracted/lower mid && &ɔ\\
+low &æ   &ɑ\\ \medskip
+\end{tabular}
+
+How did you do with these? Notice that [ə] is placed slightly below the mid andvanced/upper mid row and slightly above the mid retracted/lower mid row because we don't know which category it belongs to.
+\end{answerbox}
+
+\largerpage
+\begin{mylangbox}{Exploring my language}{}
+    
+    Try making a vowel inventory chart for your language. Do you need more column or row labels than are needed for Ja'a Kumiai, Chuxnabán Mixe, or Hiráaca? 
+
+    Do you have a cross-cutting feature like nasality or length or creak, that might be best represented by having two (or more) charts?
+
+    If you are having trouble figuring out where to put additional columns and/or rows, it might help to review the guidelines in this section. 
+\end{mylangbox}
+
+\section{Discussion}\label{sec:contrast-discussion}
+
+This chapter has introduced the concept of contrastive sounds in a language,  the skills needed to identify contrast, and the techniques for presenting contrastive sounds visually. 
+
+\subsection{Resolving the puzzle}
+
+We started this chapter with the puzzle of how we can know that a word can or cannot be part of a language just by hearing someone say the word.
+
+\begin{puzzlebox}
+    What is it about language sounds that tells you that they can or cannot be part of words in a particular language?
+\end{puzzlebox}
+
+The short answer is that each language uses only some of the sounds that humans can make. A word with sounds that are not part of your language is not a word in your language. The longer answer shows how to use minimal pairs and minimal sets to identify \glspl{segment} that are in a particular language. We extended that answer to look at which \glspl{feature} are critical to define the sounds of a language, including the features that distinguish sounds from each other. Those features are the distinctive features in the language.
+
+Identifying the sounds of a language gives the tools necessary to transcribe words of the language into the IPA. Finding the distinctive features of the language gives tools that are necessary to precisely characterize the sound patterns found in a language, a topic explored  next, in Chapters \ref{ch:distribution-only}, \ref{ch:complementary-distribution}, and \ref{ch:alternations}.  
+
+\subsection{Sounds and writing systems}\label{sec:sounds-writing}
+
+Throughout our discussion, we have presented words in three ways when possible — using the community's writing system (\gls{orthography}), using transcription in the \gls{IPA}, and using the word's meaning. For example, in our discussion of the  Potawatomi fortis/lenis contrast, we gave a minimal pair in Table \ref{ex:Potawatomi-fort-len-properties}a showing the community writing system, IPA, and meaning, repeated in Table \ref{ex:Potawatomi-take-2}.
+
+\begin{table} \caption{Potawatomi, repeated from Table \ref{ex:Potawatomi-fort-len-properties}a} \label{ex:Potawatomi-take-2}
+
+\begin{tabular}{lllll}
+&orthography&IPA transcription&meaning\\\hline
+ &\textit{pené}  &[p\tcg{ənɛː}] &`always'\\ %all from p. 19
+&\textit{bené}  &[b\tcg{ənɛː}] &`stop it'  \smallskip\\
+\end{tabular}
+\end{table}
+
+\is{orthography!vs. transcription|(}\is{transcription}To review, the orthographic presentation of a word and the transcription of the same word are similar in that both are visual presentations of the word. They are different because an orthography creates a word to be read, while a \gls{transcription} shows how  the spoken word sounds. In this work, we include IPA transcriptions because our focus is on the sound patterns of languages. The IPA transcriptions are meant to be consistent across languages, so we can use them to get a rough approximation of how each word sounds.
+
+\is{orthographic representation|(}We also include the orthographic representations where possible. These are useful if you happen to know one of the languages we are discussing, and are accustomed to the community writing system, but not accustomed to seeing words transcribed in the IPA. It is also useful even if you don't know the language, to see how different communities have dealt with problems they face in converting the sounds of a word to an alphabetic system, for writing words to be read.
+
+As an example, a challenge for the Potawatomi\il{Potawatomi!orthography|(}\is{orthography!in Potawatomi|(} community is how to represent different vowels in their written language. The example  in Table \ref{ex:Potawatomi-take-2} has two different vowels, [ə], which is written \textit{e}, and [ɛː], which is written \textit{é}. The orthographic system uses the same symbol, \textit{e}, for both vowels, except that one of the \textit{e}s has a diacritic above it, \textit{é}. (A \gls{diacritic} is an extra mark on a letter.) The two letters, \textit{e} and \textit{é}, indicate that the two vowels sound different from each other, which helps the writing system show that words are distinct from each other.
+
+With no further information, however, we might imagine that the vowel written \textit{e} is an advanced mid front vowel [e] and that the vowel written \textit{é} is the same vowel, but it is also high-toned [é] or  stressed,  [ˈe]. As the transcriptions show, neither of these corresponds to the pronunciation of either vowel. Rather,  \textit{e} is the way to write the central mid vowel [ə] while \textit{é} is the way to write a long, front, retracted mid  [ɛː]. The orthographic system helps you know how to pronounce the words only if you know the correspondences between the letters and the sounds. 
+
+We see from this example how important it is to explain the use of symbols even for a phonetic writing system, where each letter corresponds fairly directly to a single contrastive sound. Without knowing the correspondences between orthography and sound, Potawatomi words with  \textit{e} and \textit{é} are very likely to be mispronounced.\il{Potawatomi!orthography|)}\is{orthography!in Potawatomi|)}
+
+Explaining the pronunciation of each letter used in a community writing system is critical in dictionaries and in language classes in order for others to know how to pronounce words that are not transcribed with IPA symbols.\is{orthography!vs. transcription|)}\is{orthographic representation|)}
+
+\subsection{Using my hard-earned knowledge}\label{sec:contrast-use} \label{sec:inventory-hard-earned}
+
+Having worked through this chapter, you now understand how to determine the sounds that are critical in a language, the contrastive sounds. These are the sounds that allow us to perceive words as different from each other simply by the way they sound.  You have developed skills to figure out the specific features that result in sounds being contrastive. And you know how to use those features in visually presenting the sounds of your language.  How does this kind of knowledge serve a language worker?
+
+\medskip
+
+\noindent\textbf{Language learning.}\is{language learning}  An early lesson for students is to learn the sounds of a language. By knowing which sounds are contrastive, a teacher knows  which sounds the students must learn. Sometimes the sounds to be learned  are not contrastive in the language of instruction. When such sounds are quite similar to each other, they may require special attention in learning both how to perceive the sounds and how to produce them.  Knowing the distinctive feature that distinguishes two such sounds gives the teacher clues about how to help students, especially with production. Some of the pronunciation teaching tips from Chapter \ref{ch:signals} may be useful if you are faced with this situation.
+
+
+\medskip
+
+\noindent\textbf{Language resources — dictionaries, grammars, orthographies.}\is{language resources|(} Some communities want a writing system for their language, to create books, grammars, and dictionaries. Writing systems use letters that generally correspond to the contrastive sounds in the language, so knowing those sounds  is a critical step.
+
+Sometimes there are sounds in a language for which there is no obvious symbol on a keyboard. Communities make different decisions in these cases. For example, speakers of a language with contrastive  velar [x] and  uvular [χ] may choose to use the letter \textit{x} for both sounds because \textit{x} is easy to type. However, this can lead to confusion — if you don't already know a word with \textit{x} in it, you won't know whether to use velar [x] or uvular [χ] is you read \textit{x}. There are different options available, that avoid the confusion. One is to use a diacritic to indicate one of the sounds.  For instance, an underlined \textit{x} — \uline{\textit{x}} — could be used for the uvular fricative [χ], saving \textit{x} for the velar fricative.  Another option is to create a \textit{digraph} — a sequence of two letters to indicate one sound. For example, \textit{xh} might be used to indicate the uvular fricative.
+
+There is a concern with digraphs. Suppose the language uses the letter \textit{h} to represent  [h], \textit{x} to represent [x], and \textit{xh} to represent [χ].  In this case, a person seeing a word written with \textit{xh} might think it means the sound [χ], but the correct pronunciation is [xh], or vice versa. Depending on the number of words of each type, this sort of ambiguity might be very frustrating for people trying to use a writing system to correctly pronounce words.
+
+A writing system specific to a language is quite useful in creating a dictionary:\is{dictionary-making} if the entire language can be written using letters from the \textit{ABC} alphabet, then there is an order already established for dictionary entries. However, some communities choose to introduce special symbols for specific sounds, as in the examples above for [χ]. In this case, decisions must also be made about the order of those letters along with the other letters used, to standardize the order of entries in the dictionary.\is{language resources|)}
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}\is{language documentation and description|(} A description of the sounds of a language is the foundation of a general description of a language. Without understanding the sounds, it is hard to represent words; without words, we can't make sentences. The sounds are the starting point.
+
+In a description, the consonant and vowel inventories provide a snapshot of the sounds, a very handy reference tool. They also provide structure for a follow-up discussion that explains how the sounds are made. Many descriptions augment those explanations with a list of words illustrating the sounds in a variety of contexts, and showing minimal pairs, near-minimal pairs, or context pairs to establish contrast. Such word lists are useful for  learners because they give examples to practice with, to learn to pronounce and perceive the contrasts.
+
+Inventories are also useful to help when creating language documentation. The consonant and vowel inventories give a guide to the sounds that will ideally be represented in  recordings of the spoken language.\is{language documentation and description|)}
+
+\medskip
+
+\noindent\textbf{Language revitalization.}\is{language revitalization|(} Efforts to re-awaken a language include increasing the resources written in the language in an effort to make it easier to use the language on a daily basis. To do this, a first step is having a writing system to use when creating materials. A writing system also facilitates  active engagement with the language, through texting or emailing, list-making, and other daily casual uses — including labeling objects in our homes to make it easier to practice and remember words. There are also passive ways that written language supports a community revitalization effort, through road signs, building signs, product names, and so on.
+
+Depending on the resources available about your language, revitalization may involve a fair amount of ``behind the scenes'' detective work, especially when most (if not all) resources about the language are written works. This situation can be especially challenging when the written resources span centuries, are written with varying degrees of attention to sounds, and from different points of view (including the primary language spoken by the recorder). It may be necessary in such a case to reconstruct the consonant and vowel inventories of a language from piecemeal records. Understanding that an inventory shows the contrastive sounds in a language gives an important tool for interpreting the resources available to you. (It's important to remember that you may be reading an author who had no understanding of the concept of contrastive sounds or inventories.) 
+
+A reasonable strategy when dealing with multiple resources separated by time and language of researcher is to create the inventory for each resource and then compare those inventories with each other. The goal is to be able to appropriately pair distinct symbols to understand how the representations of sounds differ from each other. Doing so empowers you to cross-reference between sources, essentially creating a single unified source from  many separate writings. 
+
+Sometimes, when the gaps in the record are quite large, it can be helpful to compare the inventories of related languages to the inventory you have reconstructed for your own language, provided inventories are available for the related languages. Finding contrasts of a particular type in related languages gives an idea of types of contrasts to look for in your own language. This does not mean you will find evidence of those contrasts — it may be that the record is too sparse; we also know that related languages  are not identical to each other (though they do bear similarities). 
+
+Once you are fairly confident about the sounds of your language, you know the sounds to use in creating a new word for your language. Typically, this is done when a community discovers the need for a word that is not in the historical record (perhaps because no one recorded it; perhaps because the concept came into the community after the language was first recorded). Another source for adding words is to search related languages, and then adapt the sounds of the word from the related language to the sounds and sound patterns of your own language. 
+
+There is more to creating words than simply using sounds from your language; in subsequent chapters we look at the way that sounds are distributed in a language so that you know not only what sounds are appropriate to use but also where in a word those sounds are most appropriate.\is{language revitalization|)}
+
+\medskip
+
+\noindent\textbf{Reading linguist's resources about your language.}\is{linguistic resources} Linguists often write for other linguists, rather than for speakers of a language. This means that there are many specialized terms in linguistic writings — even in descriptions of languages. In this chapter, we have made use of the terms — and concepts — of contrast, minimal pairs, distinctive features, and inventories. These are all terms that you are likely to find in a linguist's description of the sounds of a language.
+
+One resource that may be of interest to you is a series of articles called \textit{Illustrations of the IPA}, in  the \textit{Journal of the International Phonetic Association}. These are known more casually as \textit{JIPA Illustrations}. \textit{JIPA Illustrations} are short articles that blend description and documentation, listing and describing the contrastive sounds of a language, with example words that are linked to recordings if you read the articles online. You can find the \textit{JIPA Illustrations} here: \url{https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/illustrations-of-the-ipa}. The material in Chapter \ref{ch:signals} and this chapter has prepared you for reading these articles. (You might get bogged down in some of those articles by reference to \textit{allophones} and \textit{phonemes}; if so, Chapter \ref{ch:complementary-distribution} will be helpful.)
+
+\section{Conclusion}
+
+Through reading this chapter, you have learned what is meant when we talk about the contrastive sounds of a language. You have also learned how to determine whether there is evidence that sounds are contrastive, by using minimal pairs, near-minimal pairs, and context pairs.  With these skills, you can identify the  sounds that contrast in your language.
+
+You have also learned how to use those contrastive sounds to identify the distinctive features for your language. We do this by calling on the features introduced in Chapter \ref{ch:signals} and isolating the one feature that is different in the descriptions of a pair of contrastive sounds. 
+
+You have learned how to use those distinctive features to create charts showing the contrastive segments of your language, both the consonants and the vowels. We reviewed the conventions about column and row labels, and when it is appropriate to put two symbols in one column.
+
+Knowing the contrastive sounds of your language is the beginning of understanding the system that gives your language its unique phonology. One of the first things we notice — and you may have already noticed this — is that even though we have found the consonants and the vowels of a language, we still cannot be confident that any sequence of those vowels and consonants makes a viable word in the language — in fact, most sequences do not make viable words. We also need an understanding of the distribution of the sound segments of the language — where each type of sound can be found in a word. The remaining chapters of this book examine the distribution of consonants and vowels, and the role of distribution in creating the music of each language.
+
+% \printbibliography[heading=subbibliography,notkeyword=this]
+\end{document}

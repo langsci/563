@@ -1,0 +1,437 @@
+
+\noindent{\textbf{\ilas{Conventions throughout book}}}
+
+
+\begin{puzzlebox}
+This is an example of a puzzlebox,  where the puzzle question goes for a chapter. If we like the boxes without a symbol (like this one) we can use this formatting for other box types, by changing their commands.
+\end{puzzlebox}
+
+\begin{enumerate}
+    \item \textbf{Bite-sized information} \\$\rightarrow$ Keep sections \& subsections to under 2 pages long, and on the whole closer to a page or less. \\$\rightarrow$ Add more sections or reduce information content to meet this convention.
+    \item \textbf{Bolding and italicization}
+    \begin{enumerate}
+        \item Use bolding in each chapter to highlight sounds that we want the reader to pay attention to. The first time it is used in each chapter, include a footnote saying that the key sounds are bolded to make them more obvious here and elsewhere. (We don't want to do this just once in the book in case some readers don't read the whole thing!)
+        \item Use italics for technical terms the first time they are introduced in a chapter. Likely this will be in a Terms-linguists-use box.
+        \item Some subsubsubsubheadings use bold or italics, with bold under the number heading and italics under the bold headings. This may not be the best way to do this -- alternatives welcome! Whatever we do,  let's be consistent. (See the ``Using my hard earned knowledge'' section of Chapter 4, 6, 7, or 8 for an illustration.)
+        \item Do not use bold, italics, or underlining for emphasis.
+    \end{enumerate}
+    \item \textbf{Data entry format}
+    \begin{enumerate}
+        \item italics for orthography
+        \item IPA in square brackets
+        \item italicized square brackets for IPA that we created based on sources, until we can check it with author
+        \item glosses in single quotes
+        \item Use `quote', not 'quote' (check code to understand!).
+    \end{enumerate}
+\item \textbf{Box types: italics indicate what to fill in. If there is a ``\{\}'', that means put in the curly brackets with nothing in them.} (add explanation of box symbols in introduction)
+    \begin{enumerate}
+        \item $\backslash$qa\{\textit{question goes here}\}\{\textit{answer goes here}\}\\$\rightarrow$ symbol = question mark \\NOTE: these are the Comprehension checks
+
+\item $\backslash$begin\{puzzlebox\}\\
+\textit{the question used in the puzzle-promise for the chapter}
+\\$\backslash$end\{puzzlebox\}\\
+$\rightarrow$ symbol = none\\
+NOTE: see existing examples for format.
+
+
+
+
+
+\item $\backslash$begin\{storybox\}\\
+\{\textit{title}\}\\\{author (leave empty if author = chapter-author)\}\\\{\textit{story by community member relating to use of materials}\}\\$\backslash$end\{storybox\}\\$\rightarrow$  symbol = people\\NOTE: this uses the same symbol as the peoplebox, but a different command in case we want to have 2 different images.
+
+
+\item $\backslash$begin\{peoplebox\}\\\{\textit{name of person being discussed}\}\\\{author (leave empty if author = chapter-author)\}\\\{\textit{introduction to particular people, e.g. an author, a community member, etc.}\}\\$\backslash$end\{peoplebox\}\\$\rightarrow$  symbol = people\\NOTE: this uses the same symbol as the storybox, but a different command in case we want to have 2 different images.
+
+\item $\backslash$begin\{refreshbox\}\\\{\textit{term being refreshed}\}\\\{\textit{author's name (leave empty if author = chapter-author)}\}\\\{\textit{reminder about something that has already been introduced. End with a line telling the chapter(s) where it is discussed fully}\}\\$\backslash$end\{refreshbox\}\\$\rightarrow$ symbol = refresh symbol
+
+\item $\backslash$begin\{termsbox\}\\\{Terms linguists use: \textit{term being defined}\}\\\{author (leave empty if author = chapter-author)\}\\\{\textit{Explanation of some linguistic term relevant to the text}\}\\$\backslash$end\{mylangbox\}\\$\rightarrow$  symbol = eth\\NOTE: See next point below about what to do with ``terms linguists use'' -- format, indexing, label, tracking
+
+\item $\backslash$begin\{mylangbox\}\{Exploring my language\}\\\{\textit{author (leave empty if author = chapter-author)}\}\\\{\textit{challenge to use information just given when exploring your own language, and a note on how the answer might be used}\}\\$\backslash$end\{mylangbox\}\\$\rightarrow$  symbol = pencil
+
+\item $\backslash$begin\{miscbox\}\{\textit{Box title\}}\\\{\textit{author (leave empty if author = chapter-author)}\}\\\{\textit{explanations that go a bit away from the main point of the chapter}\}\\$\backslash$end\{miscbox\}\\$\rightarrow$  symbol = scroll
+
+    \end{enumerate}
+    \item \textbf{Terms linguists use}
+    \begin{enumerate}
+        \item Use `termsbox' environment.
+        \item Title format: Terms linguists use: Term\\ $\rightarrow$ if you need to use a comma in the title, put the comma between curly brackets like this \{,\}. If you don't, LaTeX doesn't know how to compile it.
+        \item Label each term: $\backslash$label\{box:tlu-term\}
+        \item Index each term TWICE in the box\\$\rightarrow$ $\backslash$is\{term\} to give \textit{term} an entry in the index\\
+        $\rightarrow$ $\backslash$is\{terms linguists use!term\} to put \textit{term} as a subentry under the heading \textit{terms linguists use}\\
+        $\rightarrow$ If there are multiple terms in one box (e.g. the box on roots, affixes, and stems) create separate index entries for each item. In this case, there would be two entries for root, two for affix, and two for stem.
+        \item Add (in correct alphabetical order!) each term to the file 00\_terms.tex along with a page reference
+    \end{enumerate}
+
+\end{enumerate}\vspace{10pt}
+
+
+\textbf{Terms linguists use -- including 00\_terms.tex}
+
+\input{chapters/00_terms}
+
+~\\
+
+
+
+\ilas{General structure: \\
+(i) Puzzle with canonical example of something everyone can observe, explicit question, brief answer \& chapter promise\\
+(ii) list is ``too list-y''! Collapse by not explaining so much here, e.g. tangible -- Sam: highlight reel of applications -- remove categories, create conceptual groups; asking questions in the Promises section? nonina vs. nonna (Navajo) -- written the same way but pronounced differently -- some people modify writing to reflect it. Navajo: canonical CVCVC; codas are coronal, glottal. But some CC onsets, C2 is almost always [x] -- traditionally ``aspiration'' but not what people really do. (Athabaskan aspiration (VOT) is really long.)}
+
+\ilas{What can everyone observe? then get at other layers in the rest of the chapter.}
+
+\ilas{Add language locations and families}
+
+\ilas{Puzzle length good; Promise list needs to be shorter.}
+
+\ilas{Bullet list of key applications?}
+
+\ilas{family, glottocode, where spoken, pages at back}
+
+\ilas{use endonyms; acknowledge both endonym and exonym where we have information on both}
+
+\ilas{further reading: examples of documentation works that illustrate the phenomenon}
+
+\ilas{Add explicit question: Why do speakers know that the person who says X comes from A and the person who says Y comes from B?}
+
+
+FIVE COMPONENTS TO A LANGUAGE'S UNIQUE SIGNATURE -- repeat this throughout volume
+
+\begin{enumerate}
+    \item Sounds (sounds, contrast, inventories)
+    \item Variation
+    \item Phonotactics
+    \item Distribution
+    \item Alternation
+\end{enumerate}
+
+
+\textbf{Chapter 1. Introduction. Why use this chapter (or book? -- see conclusion also)?}
+
+Gives information of value to community language workers; shows what that value is 
+
+Linguistics tools -- 
+
+Accessible: Pedagogical design ``chunked'' 
+
+Broaden knowledge about Indigenous languages generally since all examples are from those languages.
+
+\begin{enumerate}
+    \item General: 
+    \item Teachers: 
+    \item Learners:
+    \item Orthography:
+    \item Dictionaries:
+    \item Documentation:
+\end{enumerate}
+
+~\\
+
+\textbf{Chapter 2. Making sounds, signs; IPA. Why use this chapter?}
+
+What is articulation? Broad strokes of how sounds are created with the body; terms for different sound properties and effect of those concepts on the sound; transcription (what it is) vs. orthography; why we might want two ways of representing sounds in print
+
+\begin{enumerate}
+    \item General
+    \begin{itemize}
+        \item Understand how a language is communicated physically -- the sounds or the signs
+         \item Generally: Understand publications reporting on  words in your language
+    \end{itemize}
+        \item Teachers: Teach someone how to articulate the subparts of words in a language
+        \item Learners: Figure out the sounds/signs of new words that you hear/see
+        \item Orthography: How it is different from IPA
+        \item Dictionaries: Representation of words (orthography)
+        \item Documentation
+        \begin{itemize}
+            \item Figure out the sounds of new words that you hear/see
+            \item Building blocks for figuring out patterns in language
+            \item Have tools for determining general patterns in your language, to facilitate all of the above
+            \item Reading descriptions of your language's sounds in the literature (if someone says ``there's a post-alveolar affricate'', what do they mean?, etc.)
+        \end{itemize}
+\end{enumerate}
+
+~\\
+
+\textbf{Chapter 3. Contrast. Introduction. Why use this chapter?}
+
+What does ``contrast'' refer to in this context? Ways to identify contrast. Inventories, minimal sets. Transcription vs. orthography.
+
+\begin{enumerate}
+    \item General
+    \begin{itemize}
+        \item Learn how to determine sounds/signs that distinguish words in your language
+        \item Learn the properties of those sounds/signs 
+        \item Relate orthography to sounds
+    \end{itemize}
+    \item Teachers: Sounds/signs that students must learn to distinguish
+    \item Learners: Determining that words are different because there is some contrastive sound/sign in that word pair
+    \item Orthography: Identify which sounds/signs are the most important to represent orthographically, and why
+    \item Dictionaries: Which \textit{letters} to use as page headers; alphabetizing; orthography generally
+    \item Documentation
+    \begin{itemize}
+        \item Reading transcription systems in the literature
+        \item Reconstructing transcription for a largely non-spoken language by using print resources from different times/authors
+        \item relating sounds of your language to sounds of a related language
+    \end{itemize}
+    \item Expansion: sounds to use in creating neologisms 
+\end{enumerate}
+
+~\\
+
+\textbf{Chapter 4. Variation. Why use this chapter?}
+
+Explain: what is variation, types of variation, source of variation, issues with variation. 
+
+
+\begin{enumerate}
+    \item General
+    \begin{itemize}
+        \item Understand why people who ``speak the same language'' still can sound different from each other
+        \item Decoding the nature of variation found in your language so that decisions can be conscious, not accidental
+        \item What is conveyed by different variations (gender, location, age, etc.)
+        \item Precise understanding of sound properties of different variants
+    \end{itemize}
+    \item Teachers: Make conscious decisions about which variant(s) to teach
+    \item Learners: Understand why people sound different but are still fluent speakers
+    \item Orthography: do variations show in orthography, or do we choose a standardized spelling system for all variants?
+    \item Dictionaries: conscious decisions about representing different variations
+    \item Documentation
+    \begin{itemize}
+        \item Awareness of variation when collecting language forms, to try to keep variants separate
+        \item In using existing materials, determining whether differences between sources represent different idiolects or dialects, or different times of recording
+        \item Conscious decision about transcribing free variation, etc.
+    \end{itemize}
+    \item Expansion: how to change sounds of words in related languages so they sound like words in your language and can be used to fill in gaps in the lexicon/dictionary
+    \item From group brainstorming session
+\begin{enumerate}
+    \item Variation is valid, how it’s represented is important $\rightarrow$ better understanding 
+    \item variation can help inform decision-making around language teaching, documentation, planning, etc. etc. 
+    \item Groups: knowledge-holders, rememberers, speakers, learners, teachers, revitalizationists, 
+reclamationists, activists, administrators, policy-makers, researchers and linguists
+    \item Examining dyads (pairings) of groups / populations may be useful? \\
+        e.g. speaker-learner, teacher-learner, speaker-teacher
+\item Working definitions to clarify discussions    
+\begin{itemize}
+    \item Knowledge-holders: some who knows the culture and language to a degree that goes beyond surface knowledge
+    \item Speakers:         those who can speak their language*™ 
+    \item Rememberers:    not all knowledge holders are rememberers; they are a type of knowledge-holder
+    \item Revitalizationists:     … 
+\end{itemize}
+\item Reasons (proposed, by population / group)   
+\begin{itemize} 
+\item Teachers:   \\combatting prescriptivism! teachers by nature are prescriptive yet language has variation. Which variety do you teach, esp. if your dialect isn't the ``mainstream'' one? \\Ofelia: Tohono O’odham class \textit{mi:stol} vs. \textit{mi:tol} -- ``if your grandma says \textit{mi:tol}, you say \textit{mi:tol} and don't listen to my \textit{mi:stol}'' \\can be very salient for learners of heritage languages -- sound like my family but also be understood!\\when students discover general pattern, can generalize in their own experience to do forward and reverse engineering to get from dialect to another -- expands language user's abilities to understand 
+\item  Learners: identify and learn own variety\\understand why people who speak the same language can sound different\\Kevan: Navajo dialects \textit{nanana} vs. \textit{nanna} for `you go walking' -- important to know because you really have to listen for the middle [n] {\sc you.sg} (morpheme form varies by dialect) -- really critical to listen for this as learner/important to emphasize it as a teacher.\\Yanna men's and women's speech -- [k] vs [kʰ]; ...[na] vs [...h] (Sam -- American Indian Languages Cultural and Social Contexts -- digital through library -- p. 275 on different words in different generations) Also animal talk in Cocopa (Langdon, Margaret. ``Animal talk in Cocopa.'' \textit{International Journal of American Linguistics} 44.1 (1978): 10-16.)
+\item Administrators, Policymakers, \& Language planners: distribution of funding\\Language vs. dialect -- linguistic continuum; political challenge (nightmare) \\(Kevan: Ute, one federally recognized language vs. four variations)
+\item Activists:     …
+\end{itemize}
+\item Activities
+\begin{itemize}
+    \item orthography design
+    \item dictionary making
+    \item documentation
+    \item language planning
+\end{itemize}
+\item Keywords
+\begin{itemize}
+    \item prescriptivism
+    \item descriptivism
+    \item authenticity, ``sounding like your elders''
+\end{itemize}
+\end{enumerate}
+\end{enumerate}
+
+~\\
+
+\textbf{Chapter 5. Phonotactics. Why use this chapter?}
+
+what is phonotactics, what does it tell us about a language; well-formed words as sequences of well-formed syllables; it isn't all syllables (harmony; assimilation)
+
+\begin{enumerate}
+    \item General
+    \begin{itemize}
+        \item Tips on determining  syllables of a language
+        \item 
+    \end{itemize}
+    \item Teachers: types of errors that might be made
+    \item Learners: what a word ``looks like'' in the language 
+    \item Orthography: syllabary vs. alphabetic systems -- where a syllabary is less effective
+    \item Dictionaries: hyphenation? When a word is likely not from the language itself, for etymology/borrowings
+    \item Documentation: Understand discussions of syllables, epenthesis, and deletion in resources
+    \item Expansion: pronunciation of borrowed words
+\end{enumerate}
+
+~\\
+
+
+\textbf{Chapter 6. Complementary Distribution. Why use this chapter?}
+
+What it is (explained briefly). (Chapter shows how to analyze it, intro does not.) 
+
+\begin{enumerate}
+    \item General: 
+    \item Teachers: appropriate pronunciations; generalize distribution to facilitate learning; influence of native language allophony on language being learned
+    \item Learners: ``sounding right''
+    \item Orthography: ways orthographies can differ from transcription (writing one sound for both contexts where 2 sounds are in complementary distribution); number of letters vs. transparency of pronunciation
+    \item Dictionaries: 
+    \item Documentation: understanding underlying representation concept in order to understand some sources on a language
+\end{enumerate}
+
+~\\
+
+\textbf{Chapter 7. Morpheme analysis. Why use this chapter?}
+
+\begin{enumerate}
+    \item General: find word-internal parts
+    \item Teachers: more generalization = less memorization; help learners see patterns
+    \item Learners: expand vocabulary
+    \item Orthography: ?
+    \item Dictionaries: how to represent polymorphic entries
+    \item Documentation: understand literature; tie back to URs
+    \item Expansion: make neologisms consistent with morphology of language
+\end{enumerate}
+
+~\\
+
+
+\textbf{Chapter 8. Alternation. Why use this chapter?}
+
+\begin{enumerate}
+    \item General: 
+    \item Teachers: 
+    \item Learners:
+    \item Orthography:
+    \item Dictionaries:
+    \item Documentation: understand literature
+\end{enumerate}
+
+~\\
+
+
+
+\textbf{Chapter 9. Conclusion. Why use this book?}
+
+\begin{enumerate}
+    \item General: 
+    \item Teachers: 
+    \item Learners:
+    \item Orthography:
+    \item Dictionaries:
+    \item Documentation:
+\end{enumerate}
+
+~\\
+
+
+
+
+\ea \et{4-line example, middle two aligned -- (top line not aligned word-by-word)}
+
+    a. katamaːwḛ́ːʍ nakištḭkatká̰n\\
+        ~~~~\gll ka-tamáː-ʔḛː-w nak=kin-štḭkát-ka̰n \\
+            \textsc{opt}-lie.down-\textsc{deb}-\textsc{1pl.sub} \textsc{loc}=1\textsc{po}-sleeping.mat-\textsc{pl.po} \\
+        \glt ~~~~`Let’s lie down on our sleeping mats!'
+        
+    b. a:'jtzananú: chiwíx xli:lh’a:'nankán\\
+        ~~~~\gll a̰ːxtsananúː čiwíš ḭš-liː-ɬ’a̰ː-nan-kan \\
+             long.ago rock \textsc{past}-\textsc{inst}-plow-\textsc{dtrns}-\textsc{idf} \\
+        \glt ~~~~`Long ago they plowed with rocks.'
+\z
+
+\protectedex{
+\ea\label{ex:examplelabel0}
+\gll  Jean aim-e                 Marie \\
+      John love-\textsc{3s.pres.ind}  Mary \\
+\glt ‘John loves Mary.’
+\z }
+\il{French} %Add "French" to language index for this page.
+
+\ea
+\gll cogito                           ergo      sum \\
+     think.\textsc{1sg}.\textsc{pres} therefore \textsc{cop}.\textsc{1sg}.\textsc{pres}\\
+\glt `I think therefore I am.'
+\z
+\il{Latin} %add "Latin" to language index for this page
+
+
+\protectedex{
+\ea\label{ex:examplelabel1}
+\begin{enumerate}[label={\alph*.}]
+\item template for a list in a numbered example \item this list has 3 items in it. 
+\item Labeled with letters, not numbers.
+\end{enumerate}
+\z }
+
+
+\ea \et{4-line example, middle two aligned -- (top line not aligned word-by-word)}
+
+    a. katamaːwḛ́ːʍ nakištḭkatká̰n\\
+        ~~~~\gll ka-tamáː-ʔḛː-w nak=kin-štḭkát-ka̰n \\
+            \textsc{opt}-lie.down-\textsc{deb}-\textsc{1pl.sub} \textsc{loc}=1\textsc{po}-sleeping.mat-\textsc{pl.po} \\
+        \glt ~~~~`Let’s lie down on our sleeping mats!'
+        
+    b. a:'jtzananú: chiwíx xli:lh’a:'nankán\\
+        ~~~~\gll a̰ːxtsananúː čiwíš ḭš-liː-ɬ’a̰ː-nan-kan \\
+             long.ago rock \textsc{past}-\textsc{inst}-plow-\textsc{dtrns}-\textsc{idf} \\
+        \glt ~~~~`Long ago they plowed with rocks.'
+\z
+
+\protectedex{
+\ea\label{ex:examplelabel2}
+\gll  Jean aim-e                 Marie \\
+      John love-\textsc{3s.pres.ind}  Mary \\
+\glt ‘John loves Mary.’
+\z }
+\il{French} %Add "French" to language index for this page.
+
+\ea
+\gll cogito                           ergo      sum \\
+     think.\textsc{1sg}.\textsc{pres} therefore \textsc{cop}.\textsc{1sg}.\textsc{pres}\\
+\glt `I think therefore I am.'
+\z
+\il{Latin} %add "Latin" to language index for this page
+
+
+\protectedex{
+\ea\label{ex:examplelabel3}
+\begin{enumerate}[label={\alph*.}]
+\item template for a list in a numbered example \item this list has 3 items in it. 
+\item Labeled with letters, not numbers.
+\end{enumerate}
+\z }
+
+~\\
+\section{Reminders for whole volume}
+
+\ilas{Google spreadsheet on languages, language families, chapters for languages in volume; use to make a map for inclusion?}
+
+\ilas{Note to selves: What to do with theoretical things (like URs)}
+\begin{itemize}
+    \item What it means/what it does
+    \item Why it has been proposed
+    \item What the pitfalls are
+\end{itemize}
+
+Major components of the unique sound signature of a language
+
+\begin{enumerate}
+    \item Sounds
+    \item Variation 
+    \item Phonotactics
+    \item Complementary distribution
+    \item Alternation
+\end{enumerate}
+
+
+
+
+\ilas{Integration of signs -- ideas/what does Sam think?}
+\begin{itemize}
+    \item Back \& forth in one chapter
+    \item all sounds then all signs in one chapter
+    \item separate chapter
+    \item separate volume
+    \item boxes throughout
+\end{itemize}
+
+
+\newpage

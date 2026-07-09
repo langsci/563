@@ -1,0 +1,1296 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona}}% and  Nelson Santiago \affiliation{University of Arizona}}
+
+\abstract{\noabstract}
+
+\title[Morphemes]{Parts of a whole: Morphemes}
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+  \togglepaper[7]%%chapternumber
+}{}
+
+\pagenumbering{arabic} %Toggle off when using Main.tex. This command gives arabic instead of roman numbering for the file.
+
+
+ \begin{document}
+%   \maketitle
+%   \label{ch:ingredients}
+
+  
+
+  % \maketitle
+  % \label{ch:ingredients}
+
+  \noindent\da{Dear readers, \\~\\
+  thank you so very very much for agreeing to be an early reader of this chapter. We are very grateful to you for any ideas you can give us about ways to make this chapter more accessible and more helpful to other readers. Any time you need to read a paragraph 2 or more times to understand it, please let us know. That will help us identify places where the text needs to be modified for clarity. \\~\\If you have ideas how that can be done please tell us! Knowing that something needs to be changed to make it more useful is not the same as knowing how to make that change. Your guidance is appreciated.\\~\\
+  If you want to know more about the book that this chapter will be part of, please turn to the next page. Otherwise, skip ahead to p. \pageref{start-here} to start reading the chapter itself!\\~\\
+  Thank you so very very much!\\~\\
+  Diana Archangeli and The Saguaro Group
+  \newpage
+  \noindent Background about this chapter\\~\\
+  This chapter is part of a book that is being written for community language workers. If the book is not useful to that population, we have failed in our mission. \\~\\
+  The book itself is part of a project that is described at this website: \url{https://sites.google.com/email.arizona.edu/ilas-ua/}.\\~\\
+  Each chapter follows the same structure, beginning with a puzzle and a promise, proceeding through examples and strategies, and concluding with ways that having this knowledge about your own language can be useful to a community language worker. There are exercises designed to help gauge how well the reader is understanding the text (answers are found at the end of the chapter) and there are guided explorations into your own language.\\~\\
+  To situate this chapter in our volume, it is Chapter 7; 
+  the content of the other chapters is sketched below.
+  \begin{enumerate}
+      \item Chapter 1. Introduction. An explanation of the goals of the project and of the book.
+      \item Chapter 2. Phonetics. How different sounds are produced and how they sound.
+      \item Chapter 3. Inventories. Although humans can produce lots of different sounds, they don't use all the different sounds in one language. This chapter examines how to determine which sounds are important in a single language.
+      \item Chapter 4. Variation. Speakers who speak the same language can still sound quite different from each other, due to dialectal, idiolectal, and free variation. Each type is explained and along with strategies to identify the types and properties of variation that you encounter.
+      \item Chapter 5. Syllables. While words are made of sounds, not any sequence of sounds is a possible word in a language -- even when the sounds are all sounds in the language. This is because sounds are organized into phonological units called syllables, and words are made up of well-formed syllables. This chapter explains the concepts and the strategies to determine the possible syllables in a language.
+      \item Chapter 6. Complementary distribution. It is possible to propose a word that is made up of the sounds of a language bundled together into well-formed syllables in that language, and still not have a word that sounds authentic. This is because there are some sets of sounds that occur in complementary distribution -- for example one sound in the set is always followed by a vowel and the other sound in the set is always followed by a consonant. This chapter presents and illustrates the concept and explains strategies of how to determine whether sounds are in complementary distribution or not.
+      \item Chapter 7. Morphology. This chapter (the one you are looking at here) addresses how words are composed of roots, prefixes, suffixes, etc. The strategies in this chapter show how to find the roots and affixes. This chapter has very little of a phonological nature in it; a key role is to set up the concept of ``alternation''.
+      \item Chapter 8. Alternations. When affixes are added to roots to make a word, an affix or a root may sound different depending on what other morphemes are in the word, called \textit{alternation}. This chapter explains and illustrates shows what alternation is, and gives strategies for finding alternation in your own language.
+      \item Chapter 9. Conclusion. A review of the skills learned and why they are useful.
+  \end{enumerate}
+  }
+  \newpage
+  \maketitle
+  \label{ch:ingredients}
+  \label{start-here}
+\noindent \textbf{Here's a puzzle.} Zenzontepec Chatino is an Otomanguean language spoken in Oaxaca. Suppose that you're learning Zenzontepec Chatino, and you're excited to finally be able to follow along when your teacher tells a story. \label{page:ingredients-start}
+
+You hear the sentence \textit{lēʔ nkutiyaa tzaka kwijnyaʔ} %\textit{[lēʔ ŋɡutijaa ʦaka kʷihnʲaʔ]} \slp{What about presenting the data like this: \textit{lēʔ nku-tiyaa tzaka kwijnyaʔ} [lēʔ ŋɡutijaa ʦaka kʷihnʲaʔ]? I think this might be clearer for the reader (and mirrors how language data is presented in the literature).} 
+and happily recognize most of the words --  \textit{tzaka}  means `one' and \textit{kwijnyaʔ} means `mouse'...what about that mouse? \textit{nkutiyaa} -- something to do with `arriving' you think, because  that's what other words ending with \textit{...{tiyaa}} mean. Will the mouse arrive? Did the mouse arrive? Is it arriving? How can you tell? %See  footnote \ref{fn:ZChatino_orthography} about our use of italics and square brackets.} %Campbell 2017 p. 4 for mouse sentence, 
+
+A hand shoots up and a student announces that the mouse has arrived. The teacher challenges the class to change the sentence to mean that the mouse is arriving -- someone offers the word \textit{nte\textbf{tiyaa}} %\textit{[nde\textbf{tijaa}]} 
+-- like \textit{nku\textbf{tiyaa}} it ends with \textit{...\textbf{tiyaa}}, but the start is different. The teacher smiles approvingly.\footnote{Our source for most of the Zenzontepec Chatino information if \citet{Campbell:2014}. The sentence about the mouse, however, is from \citet{Campbell:2017}.  We continue to use the convention of boldface font to draw attention to sounds or sequences of sounds that are important in our discussion. We also use gray font to show parts of words that are not the focus of our discussion.} \vspace{4mm}%nte-tiyaa p. 344 in Campbell 2014
+
+
+\begin{puzzlebox}
+%\textbf{Do we memorize all these different forms of words, or is there some system to make it easier?}\\
+\textsf{\textbf{How do some words help us to understand other words?}}
+\end{puzzlebox}\vspace{4mm}
+
+The answer starts with the observation that words can be made up of smaller parts, like a bracelet can be made up of beads on a string, and that these smaller parts combine in different ways to make different words. In the Zenzontepec Chatino words \textit{nkutiyaa} and \textit{ntetiyaa}, we can think of  \textit{tiyaa} as the ``bead'' meaning `arrive' and other parts as the beads that tell us about whether the action is completed (\textit{nku})   or on-going (\textit{nte}). 
+
+%\slp{Q: Should we present (esp. bound) morphemes with hyphens indicating boundaries? E.g. [ngu-] and [nde-]? Or better to leave those out?}
+
+These smaller parts, these beads on the string, are called \textit{morphemes}.\label{defn:morpheme} In words with multiple morphemes -- \textit{polymorphemic}\label{defn:polymorphemic} words -- each morpheme contributes meaning to the whole. Understanding morphemes and how to combine them in words is an important part of  understanding and creating vocabulary for a language. If an `arrive' bead (\textit{tiyaa}) is combined in a word, we get an `arrive' meaning; if the word includes the bead \textit{nku}, it means the action has been completed, and so on.
+
+The organization of morphemes within a word is not directly a major component of a language's unique sound signature.%\footnote{\slp{still thinking of how to talk about "sound signatures" inclusive of sign languages}} 
+However, knowing a bit about \emph{morphology}\label{defn:morphology} -- the study of words and morphemes -- sets us up to understand alternation, so it is a necessary precursor to Chapter \ref{ch:alternations}.\footnote{\da{Dear readers, where you see ``Chapter ??'', we will fill in the correct numbers once the book is finished.}} \\
+
+\noindent \textbf{Here's our promise.} After reading this chapter, you will be able to look at words in a language to determine whether there are smaller parts that contribute to their meaning. Your skills will enable you to identify the morphemes themselves and to use that knowledge to build likely words in the same language. Language workers can use this knowledge in many ways, for example when designing language lessons, developing dictionaries, and helping community members create missing words to revitalize a language authentically. You will also be in position to examine how sounds and morphemes interact within words, the topic of Chapter \ref{ch:alternations}.
+%\slp{Q: Maybe preview here about how morphology interacts with phonological alternations?} \da{Is the foreshadowing in the last sentence (added due to SLP's remark) useful or confusing? Ideas on better ways to say it?} \slp{Maybe simplify a bit, something like: "You will also be in position to examine how sounds and morphemes interact (within words)"?}
+
+These applications, and more, are discussed at the end of the chapter. Now, let's dig into the morpheme relations inside of words!
+
+
+\begin{termsbox}{Morpheme, morphology, polymorphemic}{}
+\label{box:tlu-morpheme}
+\is{morpheme}\is{morphology}\is{polymorphemic}\is{terms linguists use!morpheme}\is{terms linguists use!morphology}\is{terms linguists use!polymorphemic}
+\end{termsbox}   
+
+
+%\da{NOTE: In ZC figures, palatalization of t, n, l after [i] has been added, and ɾ is used instead of r and ʷ for w when post-velar. IPA conversions according to source. We also still need to add dental marker to t, l, n (and d?). We need to triple check that this has been done correctly, and then check all with Campbell, if he'll do it. See list above of items to ask him about. Double-check list with this chapter and other chapters before sending it to him.}
+
+\section{Introduction: What are morphemes?}
+
+%\tyn{Just wanted to be more accurate. Maybe: Morphemes are famously described as the smallest linguistic unit with a meaning or \textit{a grammatical function}.} \da{I'm holding off on this change -- I worry that it is getting too pedantic.} 
+Morphemes are famously described as the smallest meaningful units {in a language}. Some morphemes can appear as words by themselves -- such as \textit{kwijnyaʔ} `mouse' {in Zenzontepec Chatino}.\footnote{Examples are given in Campbell's practical orthography (\citealt{Campbell:2014}), since we are not concerned about details of the pronunciation in this chapter. Because cited items are in the practical orthography, they are italicized.} Other words are composed of more than one morpheme. {As we learned above,} the Zenzontepec Chatino words \textit{nku\textbf{tiyaa}} `arrived' and \textit{nte\textbf{tiyaa}} `arriving' each have a similar part -- \textit{tiyaa} -- and a similar meaning -- `arrive'. This suggests that \textit{tiyaa} is a morpheme meaning `arrive'. The other parts of \textit{\textbf{nku}tiyaa} and \textit{\textbf{nte}tiyaa} -- \textit{nku} and \textit{nte} -- are also morphemes. They each contribute a different type of meaning, telling us about the nature of the ``act of arriving'' (whether it is completed, or whether it is on-going).
+
+In this chapter, we first show how to use \textit{subtractive analysis}, a method to identify the morphemes in a word, and then we see how to test an analysis. Unlike in preceding chapters, here we use one language, Zenzontepec Chatino, for our examples. We do this because the analysis builds on itself: we see in this chapter how discovery of one morphological pattern leads to other discoveries about the language.  Finally, we play with our knowledge of Zenzontepec Chatino morphology!  
+
+
+
+\section{Discovering the ingredients of a word}
+
+We start by revisiting \textit{nkutiyaa} and \textit{ntetiyaa}, to understand the steps that led us to examining this word pair. 
+
+We work with pairs of words to help focus our attention on minimal differences . This is important as a way to get started; it is also a familiar strategy. For example, minimal pairs (Chapter \ref{ch:contrast}) are pairs of words that differ by only one sound -- and ideally these sounds differ by only one feature! 
+
+\subsection{It starts with two words}
+
+The word pair \textit{nkutiyaa} and \textit{ntetiyaa}  is interesting because in part the sounds and the meaning are the same and so are related, and in part the sounds and the meaning are different and so are not related. Let's look at a few more word pairs to fully understand this idea.
+
+Generally, if we randomly grab two words from a language, they will sound different from each other and they will mean different things. The two Zenzontepec Chatino words \textit{kweʔę}  `air' and \textit{telā}  `night' are an example. There is nothing similar in the sounds or in the meanings. They are completely unrelated words.\footnote{Zenzontepec Chatino has nasal vowels, as we see in \textit{kweʔę} [kʷ\~eʔ\~e]  `air'. A nasal vowel is indicated in the practical orthography with a little hook under the rightmost nasal vowel, as in \textit{\k{a}} and \textit{\k{e}}. (The hook is called an \textit{ogonek}.) In IPA, nasality is shown by a wavy line above the vowel: [ã] is a nasal [a], [\~e] is a nasal [e], and so on. The language also has high, mid, and low tones, and the same marks are used in both the Zenzontepec Chatino practical orthography for tones. Vowels marked with an acute accent, like \textit{á}/[á] and \textit{é}/[é], are high toned. Those with a macron, like \textit{ā}/[ā] and \textit{ē}/[ē], are mid toned. Those with no mark, like \textit{a}/[a] and \textit{e}/[e], are low toned. (In some publications, low tone is marked by a grave accent, like [à] and [è]; in some, mid tone is not marked.)  \textit{telā} [telā] `night', the first vowel is low toned and the second is mid toned.\footnote{In some publications, a vowel with no tone mark is mid toned, not low toned. Yes, this can be confusing. Ideally the authors are very very clear about the marks being used to indicate tone or other properties!} Tone plays a significant role in section \ref{sec:ZC-tone}.\label{fn:ZChatino_orthography}} %air p. 216; night p. 48
+
+It is possible to find words with related meanings and words with related sounds. Here are two words with related meanings: \textit{nanēʔ}  `belly of' and \textit{jlákū}  `stomach'. However, the sounds of these words are  completely different from each other. These are unrelated words that accidentally mean almost the same thing: these are different words with similar meanings.  % belly p. 148 stomach p. 53
+
+We can also find words with related sounds but unrelated meanings. For instance, in the word pair \textit{tiɁi}  `poor' and \textit{tiɁī}  `breath of', the sounds are almost completely the same, differing only by the tone (low or mid) of the final vowel. However, the meanings are quite different from each other. These are unrelated words that happen to sound almost alike: they are different words with similar sounds. %poor p. 87  breath p. 75
+
+We presented at three distinct types of unrelated words, summarized in (\ref{ex:morphemes-same-different}).
+
+\protectedex{\ea \et{Three types of unrelated word pairs}\label{ex:morphemes-same-different}
+
+\begin{tabular}{lllll ll}
+    &sounds &meanings   &word 1 & &word 2\\
+a.  &different  &different  &\textit{kweʔę} & `air' &\textit{telā} &`night' \\
+b.  &different &similar &\textit{nanēʔ} &`belly of' &\textit{jlákū} &`stomach'\\
+c.   &similar &different &\textit{tiɁi} &`poor' &\textit{tiɁī} &`breath of'
+\end{tabular}
+\z}
+
+Laid out this way, we can see that one type of word pair is missing -- a word pair with both similar sound and similar meaning. We find that in \textit{nkutijaa} `arrived' and \textit{ntetiyaa} `arriving'. There is similarity in sound -- the sequence \textit{tiyaa} -- and there is similarity in meaning --  `arrive'. These similarities indicate that the words are related in both ways. But there are also differences in sound and meaning so we know that these are not the same word -- one word starts with \textit{nku} and means that some has already arrived while the other starts with \textit{nte} and means that the arriving is on-going. 
+
+
+
+\protectedex{\ea \et{A related word pair}\label{ex:ntetiyaa-nkutiyaa}
+
+% \da{gray and bold}
+
+% \begin{tabular}{lllll ll}
+% sounds &meanings   &word 1&&word 2 \\
+% different  &different  &\textit{\textbf{nku}\tcg{tiyaa}} &`\tcg{arriv}\textbf{ed}'&\textit{\textbf{nte}\tcg{tiyaa}} &`\textbf{is} \tcg{arriv}\textbf{ing}'\\
+% same &same &\textit{\tcg{nku}\textbf{tiyaa}} &`\textbf{arriv}\tcg{ed}'&\textit{\tcg{nte}\textbf{tiyaa}} &`\tcg{is} \textbf{arriv}\tcg{ing}'\\
+% \end{tabular}
+
+% \da{gray, no bold}
+
+\begin{tabular}{lllll ll}
+sounds &meanings   &word 1&&word 2 \\
+different  &different  &\textit{{nku}\tcg{tiyaa}} &`\tcg{arriv}{ed}'&\textit{{nte}\tcg{tiyaa}} &`{is} \tcg{arriv}{ing}'\\
+same &same &\textit{\tcg{nku}{tiyaa}} &`{arriv}\tcg{ed}'&\textit{\tcg{nte}{tiyaa}} &`\tcg{is} {arriv}\tcg{ing}'\\
+\end{tabular}
+
+% \da{bold, no gray}
+
+% \begin{tabular}{lllll ll}
+% sounds &meanings   &word 1&&word 2 \\
+% different  &different  &\textit{\textbf{nku}{tiyaa}} &`{arriv}\textbf{ed}'&\textit{\textbf{nte}{tiyaa}} &`\textbf{is} {arriv}\textbf{ing}'\\
+% same &same &\textit{{nku}\textbf{tiyaa}} &`\textbf{arriv}{ed}'&\textit{{nte}\textbf{tiyaa}} &`{is} \textbf{arriv}{ing}'\\
+% \end{tabular}
+\z}
+
+Pairs with comparable similarity and difference in both sound and meaning  are the kind of pairs we are most interested in when we are trying to understand the morphemes of a language. Sorting out the role of the similarities and differences in making words is the heart of morphological analysis.
+
+%\da{Should I ask that the icon in the top left be in the outer margin (rightside on odd pages, leftside on even pages), aligned with the title of the box (here \& elsewhere)?}
+
+\qa{
+
+%\cjr{Add about beginning or end of word is a place to look. Sam: what about readers who are aware of  terms like prefix, suffix? Forward reference? Text saying `we're getting to this'?}
+
+Here are some words in Hopi, a Uto-Aztecan language that we use for the comprehension checks in this chapter. Make a note of your answers because they may be useful in answering later comprehension checks! \label{morph-qa:morph-relations}%\cjr{Add more scaffolding to other comprehension checks.}
+
+Which of these words might be \textit{morphologically related} because part of the words share a common sequence of sounds and a common meaning while the rest of the word has different sounds and different meaning. Be sure to inspect the entire word! Similarities may be found at the beginning of a word or at the end of a word! (Review the discussion of (\ref{ex:ntetiyaa-nkutiyaa}) if you are struggling with this question.) \vspace{5pt}
+
+\begin{tabular}{lll p{2in}ll}
+     a.&\textit{tokìltoyna} &[tokìltojna] &`set a date' \\%Hill+ p. 599
+    b.&\textit{toko'ma}&[tokoʔma]&`putting on weight'\\%Hill+600
+     c.&\textit{tokìltoynani} &[tokìltojnani] &`will set a date' \\ %Hill+ p. 599
+     d.&\textit{sakiwta} &[sakiwta]&`be lucky with a girl, have a date with a girl'\\%Hill+ 489
+\end{tabular}\vspace{5pt}
+
+What is it about the words that leads you to your answers?
+}{The words \textit{tokìltoyna} and \textit{tokìltoynani} (in a. and c. respectively) are likely to be morphologically related; the other two words are not. Let's look a little more closely.
+
+The words [tokìltojna] and [tokìltojnani] are almost completely the same, differing only at the end of the word-- one ends with [na] and the other with [ni]. And the meanings are very similar -- both refer to setting a date. There is similarity in sound and in meaning. (The term \textit{suffix} is used for morphemes added at the end of a word, and \textit{prefix} for morphemes added at the beginning of a word. These terms are introduced on p. \pageref{box:tlu-prefix-suffix-infix}.)
+
+The other two words are different. While [tokoʔma] starts the same way, with [tok...], the meaning (`to put on weight') is quite different from `to set a date'. The sound similarity seems to be accidental. 
+
+It isn't likely that [sakiwta] and [tokìltojna] are related either. They do not share sounds, and the meanings are quite different too. (With [sakiwta], the `date' has to do with going out with a girl, while [tokìltojna] means something like `schedule and event'.)
+}
+
+\subsection{Representing words and morphemes}
+
+Part of what we want to show in language classes, dictionaries, etc., is the sounds and meaning for each word of the language. This sounds trivial, but sometimes it can be challenging. One type of challenge is that there can be  a mismatch between concepts in the language and concepts in the language we are using for  translations (like we are using English here).  %Another type of challenge is that some words are polymorphemic, made up of more than one morpheme -- how to we represent polymorphemic words? We address these challenges in this section.
+
+In discussing such mismatches, we introduce approaches that are helpful in representing meanings despite the mismatches. These approaches, or conventions, are useful in understanding some writings by linguists because they also use the conventions.
+
+\subsubsection{Meaning mismatches and the dot.convention}
+
+The meanings mismatch arises when the  language being described uses one morpheme to express a concept that does not match up with any single morpheme or word in the language being used for describing. We see this in several Zenzontepec Chatino morphemes. For example, the morpheme \textit{lakwā} means `get counted', a concept that English uses two words to express. 
+
+There are two general ways that this kind of gloss (definition) is represented in linguistic writings. One way is intuitive: we just write out the translation -- `get counted'. 
+
+The other way is a little less intuitive, but it focuses our attention on the fact that the language being described is different from the language being used to make the description. Instead of separating words in the translation with a space, we separate them with a dot (``.'') -- `get.counted'.\footnote{The dot.convention and  others like it presented in this chapter are laid out in \citet{Comrie+:2015} (available online at  \url{https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf}). \citet{Comrie+:2015} provides a complete set of conventions for language glossing, called the Leipzig Glossing Rules, or the Leipzig Conventions. We do our best to follow  these conventions in our glosses. }
+
+An advantage of using dots to separate meanings in the translation of a single word is that we can then use spaces only to separate words in the utterance being described and align those words with a single dot-separated gloss. This is illustrated  in (\ref{ex:dot.convention-illustrated}). 
+Note how the left edge of each Zenzontepec Chatino word is aligned with a gloss -- for instance, there is a big white space to before \textit{tzaka} so that \textit{tzaka} can align with the word `one'. This shows that \textit{tzaka} means `one'. Note also that the gloss aligned with each word is either a single word or is a group of words connected by the dot ``.''. White space is used only to separate both words and their corresponding glosses.\footnote{``Completive'' indicates that the action of ``arrive.there'' has been completed. A loose translation is `arrived there'. We return to this point in section \ref{sec:small-caps}.} 
+
+\protectedex{\ea \et{Dot.convention illustrated}\label{ex:dot.convention-illustrated}
+
+\gll \textit{lēʔ} \textit{nkutiyaa} \textit{tzaka} \textit{kwijnyaʔ}\\
+then completive.arrive.there one mouse\\
+\z}
+
+\subsubsection{Three-line glosses}
+
+The dot convention is used in \textit{three-line glossing}.\index{three-line gloss}\label{defn:three-line.gloss} A three-line gloss has (you guessed it!) three lines. The top line shows the words of the language being described (in this case Zenzontepec Chatino). The second line shows the meanings of morphemes, using dots to separate information when a single word is inadequate for translation. The third line shows a translation. 
+
+We give two examples of three-line glosses here, one with the single word \textit{lakwa} and one with our sentence from the introduction to this chapter. In each case, the first line shows the words in Zenzontepec Chatino; the second line shows the word-by-word gloss.  The  third line shows the intuitive translation. 
+
+When there is only one word, as in (\ref{ex:3-line-gloss-lakwa}), all three rows are aligned at the left.
+
+\protectedex{
+\ea \et{Three-line gloss example -- single word}\label{ex:3-line-gloss-lakwa}
+
+\gll    \textit{lakwa} \\     
+        get.counted\\
+\glt    `get counted'\\
+\z }
+
+When the three-line gloss contains more than one word, as with the sentence in (\ref{ex:3-line-gloss-sentence}), the words in the first line and the glosses in the second line are aligned so that the left edge of each item -- word and meaning -- match up. In some cases, there can be quite a bit of white space to ensure the alignment. However, the third line, with the intuitive translation, aligns only at the left. There is no extra spacing between words because the words in the intuitive translation do not necessarily match the words or the order of words in the language being described.
+
+\protectedex{
+\ea \et{Three-line gloss example -- sentence}\label{ex:3-line-gloss-sentence}
+
+\gll \textit{lēʔ} \textit{nkutiyaa} \textit{tzaka} \textit{kwijnyaʔ}\\
+then completive.arrive.there one mouse\\
+\glt `Then a mouse arrived there.' \\
+\z }
+
+
+\begin{termsbox}{Three-line gloss}\label{box:tlu-3-line-gloss}\is{three-line gloss}\is{terms linguists use!3-line gloss}
+\end{termsbox}
+
+In addition to using the dot.convention in three-line glossing, another advantage  is that it emphasizes differences between the language being described and the language used for writing the description. When we write about a language, we use the language that we use for writing -- in this book, we are writing in English and we use English for the glosses of our words. For example, we give English glosses for the Zenzontepec Chatino words,  \textit{ntetiyaa} `is arriving', and \textit{nkutiyaa} `arrived'. 
+
+However, English translations reflect the way the English language is structured. Just a little familiarity with another language can show that English translations do not necessarily work well. For example, English requires different forms depending on who is arriving -- `am arriving', `are arriving', `is arriving', but many languages do not require different forms to indicate who is doing the action. (We call this person the \textit{actor}.) Still other languages might require more forms than English has: English uses `are arriving' for three actors, for `we', `you', and `they', while other languages might have different forms for each of the different actors. Using English translations can imply that a language functions like English when it doesn't. %\cjr{Define `actor'}
+
+This situation leads to a second convention, one that makes use of the difference between \textit{content} and \textit{function} morphemes.
+
+\subsubsection{Content and function and the {\sc small caps} convention}\label{sec:small-caps}
+
+The meanings discussed above focus on the basic meaning of a word -- `arrive', `get.counted'. This type of morpheme is called the \textit{content} morpheme because it provides the core meaning. But as we have just seen, some words carry more information than just their content. There is also information about who is carrying out an action, whether the action is on-going or completed, and so on. The words -- and morphemes -- that provide this information are called \textit{function} words and \textit{function} morphemes. 
+
+Small capital letters (``small caps'') are conventionally used  to indicate that a word or morpheme is providing function information. Plain text is used for content words and content morphemes. We revisit our three-line gloss sentence example with the ``small caps'' convention in mind. Note how {\sc completive} is now written in small caps, showing the function part of the meaning of \textit{nkutiyaa}.
+
+
+\protectedex{\ea \et{Three-line gloss example -- sentence}
+
+\gll \textit{lēʔ} \textit{nkutiyaa} \textit{tzaka} \textit{kwijnyaʔ}\\
+then {\sc completive}.arrive.there one mouse\\
+\glt `Then a mouse arrived there.' \\
+\z }
+
+
+%These have different meanings -- with [ndetāká̃Ɂ]  `is suffering', the suffering is on-going while with [ŋɡutāká̃Ɂ] `suffered' the suffering took place in the past. 
+
+
+We know that both \textit{nkutiyaa} and \textit{ntetiyaa} have a base meaning of `arrive' in Zenzontepec Chatino, which is carried by the morpheme \textit{tiyaa}. We call this morpheme a \textit{content morpheme} because it carries the core meaning of the word; it is also the root or stem of the word (see p. \pageref{box:tlu-root-affix-stem} to see an explanation of \textit{roots} and \textit{stems}). 
+
+
+\textit{Function morphemes} carry another kind meaning, such as tense (like \textit{past} and \textit{future}) or case (which gives information about nouns and their role in a sentence, like subject or object). This is called ``grammatical meaning''. The function morphemes add this kind of information to the core meaning that a content morpheme has. For instance, \textit{nte} and \textit{nku} are function morphemes in Zenzontepec Chatino that provides tense information for \textit{tiyaa}. The core meaning of \textit{nkutiyaa} and \textit{ntetiyaa} is  `arrive', but these two words are different in whether the action is completed or not.
+
+ 
+\begin{termsbox}{Content{,} function}\label{box:tlu-content-function-morphemes}
+%\cjr{Maybe move this box, since it doesn't have to be right here.}
+\is{content}
+\is{terms linguists use!content}
+\is{function}
+\is{terms linguists use!function} 
+\end{termsbox} 
+
+There are many standard terms used by linguists for different functions. For instance, linguists use the label {\sc progressive} for on-going actions. Using this term allows us to gloss \textit{ntetiyaa} as `{\sc progressive}.arrive' instead of `is arriving'. Other functions have other conventional names, such as {\sc completive} for an action that is finished, and {\sc pregressive} for an action that is going to take place. 
+
+While  standard terms are listed in \citet{Comrie+:2015}, there are works that predate \citet{Comrie+:2015}, so there is a lot of variation in the definitions given to function morphemes. Additionally, some languages make use of function concepts that do not align well with established  terms. Ideally, authors are very careful about describing the use of the various function morphemes that appear in their work.
+
+%\da{Add pregressive to above; standard terms exist, but people create their own too. When you do this on your own, may need to be creative. Also comment on this is the Exploring my language box.}
+
+These terms can be quite long and so are often abbreviated to just a few letters. For example, {\sc progressive} might be abbreviated {\sc prg} or {\sc prog} and {\sc completive} might be abbreviated {\sc compl} or {\sc cpl}.   There are some standard abbreviations introduced in the Leipzig Glossing Rules (\citealt{Comrie+:2015}; \url{https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf}), but some authors create their own abbreviations. Unfortunately, sometimes abbreviations are used without explanation, which can be very frustrating for the reader. 
+
+Using these standard terms,  rather than simply using the intuitive English equivalent, helps separate properties of the language being described from properties of English. We are aligning the meanings of words to their use in the described language,  Zenzontepec Chatino in our examples here, rather than in the language used for description, like the English we use in this volume. 
+
+Another value to using function terms rather than intuitive glosses is that it  helps show meaning similarities and differences in word pairs. With \textit{ntetiyaa} `{\sc prg.}arrive' and \textit{nkutiyaa} `{\sc cpl}.arrive', we can easily see the similarity -- `arrive' -- and the difference --  {\sc prg} and {\sc cpl}.%suffer Campbell 2014 p 203
+%With [ŋɡutāká̃Ɂ] `suffered', the suffering is finished; linguists use the term {\sc completive}, abbreviated {\sc cpl}, (also {\sc perfective}) for actions that are finished. (We talk about the use of the ``.'' in section \ref{sec:dot-hyphen}.) 
+
+%\cjr{Transition in the above from `is suffering' to `{\sc prg}.suffer'. Use the above to introduce 3-line glosses.}
+
+
+With these conventions, we are ready to start exploring words that are made up of more than one morpheme -- polymorphemic words.
+
+
+
+
+\section{Relations in a word pair}
+
+%In this section, we walk through the two words \textit{nte-tāk\k{á}ʔ} [ndetāká̃Ɂ]  `{\sc prg.}suffer', and \textit{nku-tāk\k{á}Ɂ} [ŋɡutāká̃Ɂ] `{\sc cpl.}suffer', identifying the steps we use to find similarities and differences. 
+
+In this section, we walk through our two words, \textit{ntetiyaa}   `{\sc prg.}arrive', and \textit{nkutiyaa}  `{\sc cpl.}arrive', identifying the steps we use to find similarities and differences. 
+
+When we examine the sounds of these two words, we see that the end of the word is the same and the beginning is different, as shown in (\ref{ex:ZC-arrive}). 
+
+
+\ea \et{A pair of words}\label{ex:ZC-arrive}
+
+\begin{tabular}{llll ll l ll}
+
+&\textit{same }   &  &\textit{different}\\
+&sounds&meanings&sounds&meanings\\
+a.  &\textit{\tcg{nte}{tiyaa}}&`\tcg{{\sc prg}}.{arrive}'&\textit{{nte}\tcg{tiyaa}} &`{\sc prg}.\tcg{arrive}'&(`is arriving')\\
+
+b.  &\textit{\tcg{nku}{tiyaa}}&`\tcg{{\sc cpl}}.{arrive}'&\textit{{nku}\tcg{tiyaa}}   &`{\sc cpl}.\tcg{arrive}'&(`arrived')\\
+\end{tabular}
+\z 
+
+%\ea \et{A pair of words}\label{ex:ZC-suffer}
+
+%\begin{tabular}{llll ll l ll}
+
+%&\textit{same }   &  &\textit{different}\\
+%&sounds&meanings&sounds&meanings\\
+%a.  &[nde\textbf{tāká̃Ɂ}]    &`\textbf{suffer}.{\sc prg}'&[\textbf{nde}tāká̃Ɂ]   &`suffer.\textbf{{\sc prg}}'\\
+%b.  &[ŋɡu\textbf{tāká̃Ɂ}]    &`\textbf{suffer}.{\sc cpl}'&[\textbf{ŋɡu}tāká̃Ɂ]   &`suffer.\textbf{{\sc cpl}}'\\
+%\end{tabular}
+%\z 
+
+By isolating the part that is the same in both sound and meaning in the two words, we identify one of the morphemes -- \textit{tiyaa} `arrive'. 
+
+\qa{\label{morph-qa:similar-part}Here is another pair of words in Hopi, to build on your knowledge from the Comprehension check  on p. \pageref{morph-qa:morph-relations}. Find the part that is the \textit{same in both sound and meaning} in each pair. \vspace{5pt} \label{morph-qa:Hopi-paki}
+
+\begin{tabular}{lllll}
+     a.&\textit{pakima} &[pakima]&`enter.{\sc completive}'    &$\sim$ ~ `entered'  \\%Hill+ p. 380
+     b.& \textit{pakito}&[pakito]&`enter.{\sc pregressive}' &$\sim$ ~ `go to enter'%Hill+ p. 380
+\end{tabular}}{The part that is the same is \textit{paki} and `enter'. 
+
+To see this, we can array the two Hopi words to show what is the same, following the model of (\ref{ex:ZC-arrive}).\vspace{5pt}
+
+\begin{tabular}{llll ll l ll}
+        &\textit{same }   &  &\textit{different}\\
+        &sounds&meanings&sounds&meanings\\
+    &[\textbf{paki}ma]  &`\textbf{enter}.{\sc completive}'&[paki\textbf{ma}]   &`enter.\textbf{{\sc completive}}'  \\
+    &[\textbf{paki}to]     &`\textbf{enter}.{\sc pregressive}'&[paki\textbf{to}]  &`enter.\textbf{{\sc pregressive}}'  \\
+\end{tabular}~\\ \vspace{5pt}
+
+We have identified one of the morphemes: [paki] `enter'!
+}
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:related-or-not}
+
+Find two words in your language that you think are morphologically related. Also  find two words that you think are unrelated. Test your pairs! \label{qa:morph:challenge:word-pair}
+
+\begin{enumerate}
+    \item Is there a shared meaning between the two words? (Yes or no)
+    \item Is there a difference in meaning between the two words? (Yes or no)
+     \item Is there a shared sound\label{term:sound} sequence between the two words? (Yes or no)
+    \item Is there a difference in sound sequence between the two words? (Yes or no)   
+\end{enumerate}
+
+If you answer ``yes'' to all 4 questions -- that is, there is both common meaning and common sound, but also there is a difference in meaning and a difference in sound -- you have identified a potential pair of related words. If you answered ``no'' to any of the questions, then the words are not likely to be morphologically related to each other.
+
+This practice can be a first step in understanding relationships among words in your language. 
+\end{mylangbox}
+
+%\ilas{Is it too soon for this question?}\\
+%\tyn{Not really, at least from my perspective, they are just yes/no question, but not they are asking the readers to do lexical decomposition. At this step, the training goal is to let them find out whether or not they have something in common, right?}
+%~\\
+
+
+
+
+
+\subsection{Subtractive analysis}\label{morph-sec:subtractive-analysis}
+
+Once we have isolated what we think is a morpheme shared in a word pair, we can ``subtract'' its sounds and meaning to find out what other morphemes are present in each word. In this case, we subtract \textit{tiyaa} `arrive' from our two words and are left with two more sound-meaning pairings. In (\ref{ex:ZC-arrive-subtract}), we show subtraction by putting  the subtracted sounds and meaning in gray font. We see a pairing between nte and {\sc prg} and another pairing between \textit{nku} and {\sc cpl}.
+
+
+\ea \et{Subtract \textit{tiyaa} `arrive'}\label{ex:ZC-arrive-subtract}
+
+\begin{tabular}{llll ll l ll}
+%&&\textit{same.different}&\textit{same }   &&\textit{different}\\
+a.  &\textit{nte\textcolor{medgray}{tiyaa}}&`{\sc prg}.\textcolor{medgray}{arrive}' \\%&[nde\underline{tāká̃Ɂ}]    & &[\underline{nde}tāká̃Ɂ]    &\\
+b.  &\textit{nku\textcolor{medgray}{tiyaa}}&`{\sc cpl}.\textcolor{medgray}{arrive}'\\%&[ŋɡu\underline{tāká̃Ɂ}]   & &[\underline{ŋɡu}tāká̃Ɂ]   &\\
+\end{tabular}
+\z 
+
+
+%\begin{tabular}{llll ll l ll}
+%&&\textit{same.different}&\textit{same }   &&\textit{different}\\
+%a.  &[nde\textcolor{medgray}{tāká̃Ɂ}]&\textcolor{medgray}{suffer.}{\sc prg} \\%&[nde\underline{tāká̃Ɂ}]    & &[\underline{nde}tāká̃Ɂ]    &\\
+%b.  &[ŋɡu\textcolor{medgray}{tāká̃Ɂ}]&\textcolor{medgray}{suffer.}{\sc cpl}\\%&[ŋɡu\underline{tāká̃Ɂ}]   & &[\underline{ŋɡu}tāká̃Ɂ]   &\\
+%\end{tabular}
+%\z 
+
+From this subtractive analysis, we have isolated three morphemes, both form and meaning:  \textit{tiyaa} `arrive', \textit{nte} {\sc progressive}, and \textit{nku} {\sc completive}. We also know that \textit{tiyaa} comes at the end of the word. 
+
+
+With this information, we can make two general statements about Zenzontepec Chatino word structure, one about words that start with \textit{nte} and one about words that start with \textit{nku}, given in (\ref{ex:ZC-nde-ngu}). 
+
+\protectedex{
+\ea \et{Generalizations about word parts in Zenzontepec Chatino\il{Zenzontepec Chatino}}\label{ex:ZC-nde-ngu}
+
+\begin{enumerate}[a.]
+    \item A verb that starts with \textit{nte}  shows that the action is on-going, called {\sc progressive}.
+    \item A verb that starts with \textit{nku} shows that the action has been completed, called {\sc completive}.
+\end{enumerate} 
+\z }
+
+
+\qa{\label{morph-qa:subtractive-analysis}Here is a pair of Hopi words, familiar from the Comprehension check on p. \pageref{morph-qa:Hopi-paki}, where you identified the morpheme \textit{paki} [paki] `enter'.  
+
+Now use subtractive analysis to find the sound-meaning pairs that make up the other morpheme in each word. Give a statement telling how these morphemes combine to make words. %We have given part of the meaning in a more abstract form to make identifying the morphemes and their meanings a little easier.  \vspace{5pt}
+
+\begin{tabular}{lll lll}
+
+    a. &\textit{pakima} &[pakima]&`enter.{\sc completive}'  &$\sim$ ~ `entered'  \\%Hill+ p. 380
+    b. & \textit{pakito}&[pakito]&`enter.{\sc pregressive}'  &$\sim$ ~ `go to enter'\\%Hill+ p. 380
+\end{tabular}}{
+Using subtractive analysis, we remove [paki] from these words. What is left is the affixes.\vspace{5pt}
+
+\begin{tabular}{lll lll}
+
+    a. &[\tcg{paki}ma]&`\tcg{enter}.{\sc completive}'  \\%Hill+ p. 380
+    b. &[\tcg{paki}to]&`\tcg{enter}.{\sc pregressive}'\\%Hill+ p. 380
+\end{tabular}
+
+In [pakima], we see that the syllable [-ma] corresponds to the completive meaning, `entered'. With [pakito], the final syllable [-to] corresponds to the pregressive meaning, which gets translated as `go to ...': [pakito] `go to enter'.
+
+We have identified two more morphemes, the affixes [-ma] {\sc completive} and [-to] {\sc pregressive}. Both attach at the end of the root: [pakima], [pakito] (and not [mapaki] or [topaki]!). This is different from  our Zenzontepec Chatino example, where the morphemes attach at the beginning of the word.
+}
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:morph-related-words}
+
+%\da{Add something in this box about possibly needing to make up function word definition terms -- ones that speak to your language.}
+
+%\ilas{Check to make sure any terms have been well-introduced in the chapter} %\da{done, March 2023}
+
+Take the word pair in your language that you think is morphologically related -- the pair you found in  the exploration on p. \pageref{mylang:related-or-not}.
+\begin{enumerate}
+    \item Find a morpheme that is common between the two members of your pair by finding the part that has the same meaning and the same sounds.
+    \item Use the analysis method from the chapter (subtractive analysis) to figure out the other morphemes in your pair.
+    \item List your three morphemes, giving both sound and meaning. (You may need to be a little creative when defining the function morphemes in your language. That is ok -- aim to find ones that resonate with your language and with speakers of your language! And see p. \pageref{box:tlu-content-function-morphemes} is you need a reminder about \textit{function} morphemes!)
+    \item Make a statement about how to combine your three morphemes.
+\end{enumerate}
+
+
+Use statements like the one you just made {to help community members identify morphemes in your language. You could also use these statements to structure a language lesson and even to sketch out parts of your grammar!} %in a grammar sketch of your language!
+%\ilas{Add Applications: ... and list 2-3 in each box.}
+\end{mylangbox}
+
+
+\subsection{The parts of polymorphemic words}
+
+Languages often have words that are made up of single morphemes. These can be words of different types. In our puzzle, we used the sentence \textit{lēʔ nkutiyaa tzaka kwihnyaʔ}  `then a mouse arrived'. This sentence has three Zenzontepec Chatino words that have only one morpheme: \textit{lēʔ} `then', \textit{tzaka}  `one', and \textit{kwihnyaʔ}  `mouse'. Words with only one morpheme are called \textit{monomorphemic}.\is{monomorphemic}  We also determined that  the word \textit{nkutiyaa}  `arrived' has two morphemes -- \textit{nku} and  \textit{tiyaa}, making it \textit{polymorphemic}.\is{polymorphemic} 
+
+\begin{termsbox}{Monomorphemic, polymorphemic}\label{box:tlu-monomorphemic}\is{monomorphemic}\is{polymorphemic}\is{terms linguists use!monomorphemic}\is{terms linguists use!polymorphemic}
+    
+\end{termsbox}
+
+% Linguists have different names for different types of morphemes. We look at \textit{roots}, \textit{stems}, and \textit{affixes} here. Morphemes that form the meaning-sound base for a word are called \textit{roots} --   [tāká̃Ɂ] `suffer' is a root. Some roots have a specific meaning, but some don't have a clear meaning until they are combined with some affix. When there is a clear meaning for a root or for a compilation of root and affix(es), we call the unit a \textit{stem}. (A root may or may not be a stem.)  Morphemes that attach to roots and stems are called \textit{affixes}; \tyn{affixes attach to a root or stem. It typically has an abstract meaning, and cannot occur by itself.} They can precede a root or stem, as we see with [nde] and [ŋɡu], in which case they are called \textit{prefixes}, while the ones that follow roots and stems are called \textit{suffixes}.
+
+%\tyn{I re-wrote it. But please feel free to use the original one if mine is not good.}\\
+
+
+We can see that the polymorphemic word \textit{nkutiyaa} is made up of a content morpheme, \textit{tiyaa} `arrive', and a function morpheme, \textit{nku} completive. The terms `content' and `function' tell us the type of meaning of each morpheme, but they don't tell us much else. We have some other terms that provide more information: generally, morphemes can be categorized into \textit{roots},  \textit{affixes}, and \textit{stems}. 
+
+\begin{termsbox}{Root{,} affix{,} stem} \label{box:tlu-root-affix-stem}\is{root}\is{terms linguists use!root}\is{affix}\is{terms linguists use!affix}\is{stem}\is{terms linguists use!stem}
+\end{termsbox}
+
+Morphemes that form the sound and content base for a word are called \textit{roots} -- \textit{tiyaa} `arrive' is a root: it carries the basic meaning of the word and it cannot be divided into smaller meaningful units. Some roots have a specific meaning, but some don't have a clear meaning until they are combined with an affix.  
+
+An \textit{affix} must attach to a root or a stem. Affixes usually have a functional or grammatical meaning, and they do not form a word by themselves. For example, \textit{nte} and \textit{nku} need to attach to \textit{tiyaa}, and cannot be used alone. 
+
+In some cases, roots do not have a clear meaning by themselves, and only get a clear meaning when an affix is attached. We use the term \textit{stem} for a unit with a clear meaning, whether it is made  of  a root alone, or is made of a combination of a root and affix(es).
+
+
+\begin{termsbox}{Prefix{,} suffix}%, infix} 
+\label{box:tlu-prefix-suffix-infix}\is{prefix}\is{terms linguists use!prefix}\is{suffix}\is{terms linguists use!suffix}
+%\is{infix}\is{terms linguists use!infix}
+\end{termsbox}
+%\begin{termsbox}{Terms linguists use: prefix{,} suffix{,} infix}{}
+
+There are special terms for different types of affixes, terms that you may already be familiar with! An affix preceding a root or stem is called \textit{prefix}, while an affix following a root or stem is named \textit{suffix}. We have seen examples of these in the text. A hyphen is used after a prefix to show that it attaches at the beginning of a form: \textit{nku-}. With a suffix, the hyphen comes at the beginning. We give an example of suffixes in section \ref{sec:morph-2-affixes}.
+
+%In some languages, an affix can even occur inside a root, which is called \textit{infix}. Infixes are marked with a hyphen on both sides of the morpheme.  \ilas{For example, [tuwa] `foreigner' is pluralized by infixing the pluralizer [-ɬ-] before the final syllable of the singular form in Oaxaca Chontal (Tequistlatecan): [tu-ɬ-wa] `foreigners' (\citealt{Jensen:1990}).} 
+% \footnote{There are a number of noun classes in Oaxaca Chontal. Each of these noun classes use their own method to get pluralized. Infixing [ł] is only used by one of the classes.}
+%For example, [mávit̪] `lion' is pluralized by infixing the pluralizer [m] in Pima (Uto-Aztecan): [má-m-vit̪] `lions' (\citealt{Riggle:2006}). 
+%\ilas{We need an example where the base does not have an [m] in it, so there's no confusion with reduplication?}
+% \da{Tianyi, I took out the Pima example since the source isn't included and vetted for ethics.}
+% \tyn{Yes, I have provided the source, cited after that. Is ethical test necessary for NLLT journal papers?}
+
+
+
+
+
+
+
+\subsection{Refining three-line glosses}\label{sec:dot-hyphen}
+
+Now that we understand about morphemes and how words can be made up of more than one morpheme (the polymorphemic words), we can write words in two different ways -- as whole words (\ref{ex:ZC:words-morphs}a) or as a sequences of morphemes, showing the word structure (\ref{ex:ZC:words-morphs}b) -- or as bracelets vs. as beads in a string, if you liked that analogy! The morpheme beads are separated from each other with a hyphen, as shown in the righthand column  of (\ref{ex:ZC:words-morphs}).
+
+\protectedex{\ea \et{Conventions for representing polymorphemic words}\label{ex:ZC:words-morphs}
+
+\begin{tabular}{llllll}
+a.  &\multicolumn{2}{l}{``whole word''}&b. &\multicolumn{2}{l}{``word  structure''}\\
+    &\textit{ntetiyaa}&`{\sc prg}.arrive'&&\textit{nte-tiyaa} &`{\sc prg}-arrive'\\
+
+    &\textit{nkutiyaa}&`{\sc cpl}.arrive' &&\textit{nku-tiyaa}&`{\sc cpl}-arrive'\\
+\end{tabular}
+\z }
+
+Notice that in the whole word glosses in (\ref{ex:ZC:words-morphs}a), the meanings are separated by a period ``.'' while in the word structure glosses in (\ref{ex:ZC:words-morphs}b), the meanings are separated by a hyphen ``-''.  The ``.'' shows a meaning for the word being glossed without showing any of the  structure inside the word -- even when that structure exists, as it does with `{\sc prg}.arrive'. When a ``.'' is used, the order of the meanings is irrelevant -- any order can be used. The ``.'' is only used in glosses, not in the words being glossed.\footnote{Some sources use some other symbol instead of ``.'', such as ``:''. Again, this can be confusing. We hope that the authors are very clear on their conventions!}
+
+The ``-'' shows structure inside words, and is used in both words and glosses so that we can see how meanings and sounds correspond. A ``-'' is used to separate morphemes in a word and to separate meanings in its gloss, and the order of the meanings and the morphemes correspond to each other. These conventions may also be combined, as in  \textit{nte-kīt\~é} `{\sc prg}-get.snapped', in (\ref{ex:dothyphen}).\footnote{You may also see a plus sign ``+'' or an equals sign ``='' separating morphs, instead of the hyphen ``-''. The use of these symbols is less standard, and ideally the author will clearly state what is meant by the ``+'' or ``='' symbol.}
+
+\qa{Here are our two words from Hopi from earlier comprehension checks (on p. \pageref{morph-qa:Hopi-paki} and p. \pageref{morph-qa:subtractive-analysis}): [pokima] and [pokito]. Represent each word and its meaning in two ways using the conventions described here -- the ``whole word'' conventions  and the ``word structure'' conventions.\label{morph-qa:conventions}}{
+In the `whole word' column, there is no internal structure shown in the Hopi words and individual meanings in the glosses are separated by `.' to show that we make no claims about how the meanings align to morphemes. \vspace{5pt}
+
+\begin{tabular}{ll lll}
+    &whole word&&word structure\\
+    &[pokima] &`enter.{\sc completive}' &[poki-ma]&`enter-{\sc completive}' \\
+    &[pokito] &`enter.{\sc pregressive}'&[poki-to]&`enter-{\sc pregressive}'\\
+\end{tabular}
+
+~\\\vspace{5pt} 
+In the `word structure' column, we separate the root and the affix with a hyphen `-', both in the phonological string and in the meaning. The meanings are sequenced so meaning order matches the order of morphemes in the word.}
+
+
+
+Both the whole-word and the word-structure systems are used in writings about languages, often in the same work. Including a ``-'' to separate morphemes can help learners understand the structure of words but the hyphens can also lead the unsuspecting to think that the sequence of sounds is really two words, not one. On the other hand, when learners are not aware of word-internal structure, it can take longer to understand a language and to see the relations among words. Each system has advantages and disadvantages to be aware of!
+
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:conventions}
+
+    Take the two words that you identified when exploring your language on p. \pageref{mylang:morph-related-words} and represent each in terms of the ``whole word'' conventions and the ``word structure'' conventions. 
+    
+    Comparing the two representations can start a discussion about what information to include in a dictionary!
+\end{mylangbox}
+
+\subsection{Summary}
+
+We have spend more space in this section on conventions than we have on subtractive analysis. That is because the conventions require a lot more explanation. However, if your goal is to better understand a language, subtractive analysis is truly critical.
+
+Subtractive analysis allows us to identify morphemes and their meanings in complex words. The result of subtractive analysis allows us to make statements about how morphemes combine to make words. Once we have an analysis, we can test the statements to determine their validity by looking at more words. When such statements are valid, they can help in interpreting  words that we hear and in creating new words. 
+
+With this focus on finding the roots and affixes, it may appear that all words are composed of more than one morpheme. But there are morphemes that are words all by themselves. (The term \textit{free morpheme} refers to a morpheme which can stand on its own as a word. A \textit{bound morpheme} cannot stand alone -- a bound morpheme must be attached to some other morpheme (which itself might be free, but might also be a bound morpheme). Some roots are free, some are bound; affixes are always bound morphemes.) 
+
+%\cjr{What about ``bound'' and ``free'' morphemes?} \da{Let's decide... this is a good place to introduce them.}
+
+
+We  turn to how to test an analysis now. But first we pause to identify morphemes in your language as root, prefix, or suffix.
+
+
+%It's worth pointing out that the three monomorphemic words play different roles in the sentence:  \textit{kwihnyaʔ}  `mouse' is a \textit{content} word, because it tells us what the sentence is talking about (`mouse'); the other two are \textit{function} words -- \textit{lēʔ} `then' places the sentence in a temporal context, and \textit{tzaka} `one' (translated as `a' in the sentence) tells us a bit more about the mouse. As we see here, both content words and function words can be monomorphemic.
+
+
+\begin{mylangbox}{Exploring my language}{}\label{mylang:label-morphs}
+You have already identified several morphemes in your language, in the explorations on p. \pageref{mylang:related-or-not}, p. \pageref{mylang:morph-related-words}, and p. \pageref{mylang:conventions}. Now label each of the morphemes that you found as a root, a prefix, or a suffix. 
+
+This kind of morpheme identification is often  used in a grammar sketch as well as in structuring lesson plans and in brainstorming ideas for organizing dictionary entries.
+\end{mylangbox}
+
+
+
+\section{Testing our morphological analysis}
+
+If the pattern that we identified by subtractive analysis is a general pattern in Zenzontepec Chatino, we should find more verbs with the same pattern. (If we can't find additional verbs that behave the same way, then we need to look for other morphologically-related word pairs to figure out what is going on.)
+    
+To test the analysis, we look for other verbs that start with \textit{nte-} and have {\sc progressive} meaning, and we look for verbs that start with \textit{nku-} and have {\sc completive} meaning. There are several verbs that fit these criteria; some are shown in (\ref{ex:ZChatino-prg-&-cpl-prefixes}). 
+
+This is the same  prefix pattern that we described in (\ref{ex:ZC-nde-ngu}), but using different verbs: here's how we can tell. The words in (\ref{ex:ZChatino-prg-&-cpl-prefixes}) have the prefixes in bold font. Each column illustrates only one prefix. Using the glosses and the phonological forms, we can identify these as \textit{nte-} `{\sc progressive}' (in the lefthand column) and \textit{nku-} `{\sc completive}' (in the righthand column); these prefixes are  bolded in (\ref{ex:ZChatino-prg-&-cpl-prefixes}). The {\sc progressive} is translated by `is...ing' in English (e.g. `is boiling'). The {\sc completive} is translated by the past tense in English (the \textit{-ed} in \textit{boiled} and \textit{got} with the other words. 
+
+
+\protectedex{\ea \et{\textit{nte}-stem and \textit{nku}-stem are common in Zenzontepec Chatino\il{Zenzontepec Chatino}}\label{ex:ZChatino-prg-&-cpl-prefixes}
+
+\begin{tabular}{lll lll} 
+
+	%&{\sc progressive}	&&{\sc completive}	&stem gloss	\\%&Campbell source\\ \hline
+a.  &\textit{{nte}\tcg{lákwi}}   &`{is} \tcg{boil}{ing}  {\sc itrn}' 
+    &\textit{{nku}\tcg{lákwi}}   &`\tcg{boil}{ed} {\sc itrn}'\\  %&`boil.({\sc itrn})'  \vspace{1mm}\\%&2014, p. 187 
+    
+b.  &\textit{{nte}\tcg{n{ā}{á}}} &`{is} \tcg{gett}{ing} \tcg{cleared (field)}'
+    &\textit{{nku}\tcg{n{ā}{á}}} &`{got} \tcg{cleared (field)}' \vspace{1mm}\\%&2014, p. 196\vspace{3mm} \\
+
+%c. &\underline{nde}{tāk\~{á}}  
+%    &\underline{ŋɡu}{tāk\~{á}}&suffer    &2014, p. 204 \vspace{3mm} \\
+c.  &\textit{{nte}\tcg{lakwā}}    &`{is} \tcg{gett}{ing} \tcg{counted}'  
+    &\textit{{nku}\tcg{lakwā}}    &`{got} \tcg{counted}' \\%&2016, p. 12 \vspace{3mm}\\
+
+d. &\textit{{nte}\tcg{nyax\k{e}ʔ}} &`{is} \tcg{gett}{ing} \tcg{angry}'
+    &\textit{{nku}\tcg{nyax\k{e}ʔ}}&`{got} \tcg{angry}' \vspace{1mm}\\%&2016, p. 12 \vspace{3mm}\\
+\end{tabular}
+\z}
+
+
+%\cjr{Break (\ref{ex:ZChatino-prg-&-cpl-prefixes} into 2 figures, one focusing on stems and one on prefixes.}
+
+Once the prefixes are identified, the stems are much easier to find -- do subtractive analysis and strip off the prefixes to reveal the stems! We show this in (\ref{ex:ZChatino-prg-&-cpl-stem-focus}) by putting the prefixes and their translations into gray font.
+
+
+\protectedex{\ea \et{Subtracting \textit{nte}- and \textit{nku}-  in Zenzontepec Chatino words}\label{ex:ZChatino-prg-&-cpl-stem-focus}
+
+\begin{tabular}{lll lll} 
+
+	%&{\sc progressive}	&{\sc completive}	&stem gloss	\\%&Campbell source\\ \hline
+a.  &\textit{\tcg{nte}lákwi}   &`\tcg{is} boil\tcg{ing}  {\sc itrn}' 
+    &\textit{\tcg{nku}lákwi}   &`boil\tcg{ed} {\sc itrn}'\\  %&`boil.({\sc itrn})'  \vspace{1mm}\\%&2014, p. 187 
+    
+b.  &\textit{\tcg{nte}{n{ā}{á}}} &`\tcg{is} get\tcg{ting} cleared (field)'
+    &\textit{\tcg{nku}{n{ā}{á}}} &`\tcg{got} cleared (field)' \vspace{1mm}\\%&2014, p. 196\vspace{3mm} \\
+
+%c. &\underline{nde}{tāk\~{á}}  
+%    &\underline{ŋɡu}{tāk\~{á}}&suffer    &2014, p. 204 \vspace{3mm} \\
+c.  &\textit{\tcg{nte}lakwā}    &`\tcg{is} get\tcg{ting} counted'  
+    &\textit{\tcg{nku}lakwā}    &`\tcg{got} counted' \\%&2016, p. 12 \vspace{3mm}\\
+
+d. &\textit{\tcg{nte}nyax\k{e}ʔ} &`\tcg{is} get\tcg{ting} angry'
+    &\textit{\tcg{nku}nyax\k{e}ʔ}&`\tcg{got} angry' \vspace{1mm}\\%&2016, p. 12 \vspace{3mm}\\
+
+
+    \end{tabular}
+\z}
+
+Looking closely at each row in (\ref{ex:ZChatino-prg-&-cpl-prefixes}) shows similarity of sound and of meaning, that together tell us that the words in each row have the same stem -- the sounds left when affixes are removed (or grayed out!) and the meanings left when the affix translation is removed. 
+
+For example, in the first row, (\ref{ex:ZChatino-prg-&-cpl-prefixes}a), we see \textit{\tcg{nte}lákwi} and \textit{\tcg{nku}lákwi}. The part that is left  in both words is \textit{lákwi} -- the same sound sequence. When we look at the glosses, we see the same meaning is left when the meaning of the prefixes is grayed out: `boil {\sc itrn}` is common in `\tcg{is} boil\tcg{ing}  {\sc itrn}'  and `boil\tcg{ed} {\sc itrn}'. (The abbreviation {\sc itrn} stands for {\sc intransitive}.)\footnote{An {\sc intransitive} verb has an actor only: \textit{ntelákwi} `(it) was boiling' -- there is no person refered to who is making the water boil. This contrasts with {\sc transitive} verbs, which have both an actor and something/someone acted upon --  \textit{nkwēkulákwiūʔ} `they boiled (it)'. The transitive/intransitive contrast is more significant in a discussion of morphology and syntax than it is in a discussion of phonology, so we do not expand on it here.}% \cjr{TOO MUCH! Put in morphology volume!} In other cases, the transitive and intransitive verbs are not related to each other, for example, \textit{u-t-ano}  `leave.{\sc trn}' and \textit{túʔu} `leaves.{\sc itrn}', where the words are phonologically (as well as morphologically) quite different from each other. }%LEAVE p. 205 and p. 60 in 2019 tu?u p. 40, utano p. 58
+%COOK p. 69 itrn, 203 trn; EAT p. 107 intrans, p. 226 trans  
+
+
+
+%\tyn{Do we set italic and non-italic here in the examples on purpose?}
+%Returning to our patterns: The rest of the word in each row is the same, underlined in (\ref{ZChatino-prg-&-cpl-verbs-roots}). MOVED TO FLOTSAM...
+
+These words have the  sound-meaning relations that we identified in (\ref{ex:ZC-nde-ngu}): words starting with \textit{nte-} show {\sc progressive} meaning while those starting with \textit{nku-} have {\sc completive} meaning. We conclude that  we have successfully identified a pattern that extends beyond the pair of words that we started with. Subtractive analysis doesn't always work this neatly, but when it does, you can celebrate -- you have identified morphemes in your language and sorted out the appropriate pattern!
+
+While searching for words to find out whether the pattern extends in the language, you might come across other words that puzzle you -- words that appear to share a pattern with the words you've already identified, but that don't quite fit. You might find only one of the two members of a pair because the forms you have don't include the other member. Or you might find a form with a different beginning of the word, such as  \textit{\textbf{nti}lákwi} `boils ({\sc itrn})' and \textit{\textbf{ki}lákwi} `will boil  ({\sc itrn})' (compare those to \textit{\textbf{nte}{lákwi}} and \textit{\textbf{nku}{lákwi}} from (\ref{ex:ZChatino-prg-&-cpl-prefixes}a)!).  The next section explores what you can do with these kinds of discovery.%boil forms: Campbell 2014 p. 187
+
+%\cjr{Add scaffolding within comprehension checks to let people know they are flipping to suffixes, etc.}
+
+\qa{In the Comprehension check on p. \pageref{morph-qa:subtractive-analysis}, you identified two Hopi suffixes, and you worked with them in the Comprehension check on p. \pageref{morph-qa:conventions}. Here, we see how form alone can lead us to suspect a morphological relation. 
+
+Based on the forms of these Hopi words, which ones form a pair that you suspect might share the same Hopi suffix pattern that you've been working with? \vspace{5pt}
+
+\begin{tabular}{llp{.5cm}lll}
+a.   &\textit{hawto}&[hawto] \\ %Hill+ p. 65
+b.  &\textit{aaku}&[ʔaaku]\\ %Hill p. 4
+c.  &\textit{hàwqa}&[hàwqa] \\ %Hill+ p. 65
+d.  &\textit{hawma}&[hawma] \\ %Hill+ p. 64
+\end{tabular}~\\ \vspace{5pt}
+
+Give a reason for your answer before you look at our answer!
+
+}{The pair a/d shares the pattern from p. \pageref{morph-qa:subtractive-analysis}. They both begin with [ʔaʔki] and one ends with [-to] while the other ends with [-ma], just like [pakito] and [pakima].  
+
+You might have puzzled about [ʔaʔkivu] because the word starts the same way, leading to the suspicion that maybe [-vu] is another suffix of interest. This is something to check on with other words!
+
+While the word in b, [ʔaaku], has a similar beginning, it is not the same. So this one is the least likely to be morphologically related to the others.
+
+In case you are fond of knowing the meanings too, here are the same words with their glosses and their word structure shown. You can see from the meanings that three of these words are related, sharing the meaning `descend, go down'.\vspace{5pt}
+
+\begin{tabular}{lllllll}
+a.   &\textit{hawto}&[haw-to] &`be going down' or `descend-{\sc pregressive}'\\ %Hill+ p. 65
+b.  &\textit{aaku}&[ʔaaku] &`spoon, ladle'\\ %Hill p. 4
+c.  &\textit{hàwqa}&[hàw-qa] &`one who has gone down' or `descend-{\sc relativizer}\\ %Hill+ p. 65
+d.  &\textit{hawma}&[haw-ma] &`to have gone down' or `descend-{\sc completive}' \\ %Hill+ p. 64
+\end{tabular}~\\ \vspace{5pt}
+
+}
+
+
+\begin{mylangbox}{Exploring my language}{}%\cjr{Add scaffolding by referring back to previous Exploring my language results.}
+Get the list of morphemes in your language that you used in the exploration on p. \pageref{mylang:label-morphs}.
+
+Now you will test your analysis of these morphemes in your language!  Find two other similar word pairs in your language, using the affix or affixes that you identified already. Write them down! 
+
+Sets like this, using the same affixes but different roots, are useful in teaching and learning a language and in setting up a dictionary, among other uses.
+\end{mylangbox}
+
+
+
+\section{Having fun with the analysis}
+
+Now that we have a morphological analysis that we are pretty sure is on the right track, we can have some fun discovering the language in new ways. We can  uncover other affixes when we encounter them, we can identify  stems that we haven't learned yet, and we can create new words that we've never heard before!
+
+\subsection{Uncovering other affixes}
+
+Now that we know two verbal prefixes in Zenzontepec Chatino, we can use that knowledge to identify other verbal prefixes. For example, suppose we know  the words \textit{ntenāa} `{\sc prg}.get.cleared (field)' and \textit{nkunāa} `{\sc cpl}.get.cleared (field)'. First, pause for a moment to reflect: using subtractive morphology, what is the stem for `get cleared (field)'?
+
+If you thought that the stem meaning `get cleared (field)' is  \textit{nāa}, you are correct! And now imagine that you hear someone say \textit{kināá}. From the context you think they are talking about clearing a field sometime in the future. And from the sounds, you suspect that this is a verb root that you know, \textit{nāa} `get cleared (field)'. 
+
+You examine the words and see that the beginning is different (see (\ref{ex:CZ_get.clear.field}) for a reminder)! Using subtractive morphology, this time you can remove \textit{nāa} `get cleared (field)' -- what is left is the prefix \textit{ki-}. Context again can help sort this out -- \textit{ki-} is used when an action hasn't started yet. (\citealt{Campbell:2014} calls this {\sc potential}, abbreviated {\sc pot}. It is intuitively translated as `will' or `is going to'.)%words p.197 dissertation
+
+
+\protectedex{\ea{\et{Subtractive morphology in action!}\label{ex:CZ_get.clear.field}
+
+\begin{tabular}{llllll}
+a.  &{familiar}\\
+    &\textit{nte\tcg{nāá}} &`{\sc cpl}\tcg{.get.clear.field}'&$\sim$ ~ `got clear (field)'\\
+    &\textit{nku\tcg{nāá}}  &`{\sc cpl}\tcg{.get.clear.field}'&$\sim$ ~ `is getting clear (field)'\\
+b.  &{discovery}\\
+    &\textit{ki\tcg{nāá}} &`{\sc pot}\tcg{.get.clear.field}'&$\sim$ ~ `will get clear (field)'
+\end{tabular}}
+\z }
+
+In (\ref{ex:CZ_get.clear.field.hyphens}), we add hyphens to the forms from (\ref{ex:CZ_get.clear.field}) to make the morphological structure clear.
+
+
+
+\ea{\et{Illustrating the \textit{ki-} prefix} \label{ex:CZ_get.clear.field.hyphens}
+
+\begin{tabular}{llllll}
+a.  &{familiar}\\
+    &\textit{nte-{nāá}} &`{\sc cpl}{-get.clear.field}'&$\sim$ ~ `got cleared (field)'\\
+    &\textit{nku-{nāá}}  &`{\sc cpl}{-get.clear.field}'\\
+b.  &{discovery}\\
+    &\textit{ki-{nāá}} &`{\sc pot}{-get.clear.field}'&$\sim$ ~ `will get cleared (field)'
+\end{tabular}}
+\z 
+
+
+At this point, if you really were working with Zenzontepec Chatino, you would want to ensure that this is a pattern and not just one verb that is different from all others, so you would look for more words.
+
+In fact, there are a lot of \textit{ki-}initial words with {\sc potential} meaning. Some are given in (\ref{ex:ZC.prg-pot-hab}) (these words are from \citealt{Campbell:2016}).
+
+\ea \et{Support for \textit{ki-} {\sc pot} in Zenzontepec Chatino}\label{ex:ZC.prg-pot-hab}
+
+\begin{tabular}{lll ll ll} 
+    &\multicolumn{2}{l}{\sc progressive}  &\multicolumn{2}{l}{\sc potential}\\
+a.  &\textit{nte-xik\k{a}}&`is choosing'  &\textit{ki-xik\k{a}}    &`will choose' \\%&\citet[156]{Campbell:2016}\\
+b.  &\textit{nte-kiʔi} &`is getting toasted'  &\textit{ki-kiʔi}    &`will get toasted'  \\ %&\citet[156]{Campbell:2016} \\
+c.  &\textit{nte-sā\k{á}} &`is falling over' &\textit{ki-sā\k{á}}  &`will fall over'\\%&\citet[157]{Campbell:2016}\\
+d.  &\textit{nte-kaʔne} &`is getting beaten'   &\textit{{ki}-kaʔne}    &`will get beaten'\\% &\citet[157]{Campbell:2016}\\
+e.  &\textit{nte-kit\k{ē}ʔ}&`is getting snapped' &\textit{ki-kit\k{ē}ʔ} &`will get snapped'  \\%&\citet[157]{Campbell:2016}\\`
+f.  &\textit{nte-sū}  &`is coming off'  &\textit{ki-su}       &`will come off' %&\citet[157]{Campbell:2016}\\
+\end{tabular}
+\z
+
+\qa[Mosiah Bluecloud]{\label{morph-qa:Hopi-affixes} 
+
+We have used two Hopi words in several Comprehension checks in this chapter, the words [pakima] `entered' (enter.{\sc completive}) and [pakito] `go to enter' (enter.{\sc pregressive}). Here are two more Hopi words. Can you answer the questions about them?
+
+\begin{enumerate}[a.]
+    \item What tells us that \textit{tsáwikma} [ʦáwikma] is {\sc completive}?%Hill 624
+
+\item What tells us that  \textit{tsáwikto} [ʦáwikto]  is {\sc pregressive}?%Hill 624
+
+\item Bonus question: What is the verb stem?
+\end{enumerate}
+}{
+
+\begin{enumerate}[a.]
+    \item {[-ma]} shows that [ʦáwikma] is {\sc completive}: [ʦáwik-\textbf{ma}].
+
+\item {[-to]} shows that [ʦáwikto] is {\sc pregressive}: [ʦáwik-\textbf{to}].
+
+
+\item Bonus: The verb stem in these three words is [ʦáwik]. You can figure this out by stripping off the suffixes: [\textbf{ʦáwik}-ma], [\textbf{ʦáwik}-to]. ([ʦáwik] means `come-undone', but there is no way to figure that out without a semantic context.)
+\end{enumerate}
+}
+
+\subsection{Identifying other stems}
+
+Once you've figured out the verbal prefixes \textit{nte-}, \textit{nku-} and \textit{ki-}, you can subtract these from new words that you encounter to discover new verb stems. Suppose, for example, that you're in a conversation and someone uses the word \textit{nte-lítiʔ}. Context tells you that it likely means `is.sinking'. And you have the tool to identify the stem for `sink' -- subtraction! As illustrated in (\ref{ex:CZ_sink}), you can subtract \textit{nte-} from the beginning of the word and simultaneously subtract {\sc progressive} from the meaning of the word. You're left with  a sound string and its meaning, in this case \textit{lítiʔ} `sink'.
+
+\ea{\et{Subtractive morphology in action!}\label{ex:CZ_sink}
+\begin{tabular}{llllll}
+
+a.  &word   &\textit{ntelítiʔ}   &`{\sc progressive}.sink' &$\sim$ ~ `is sinking'\\
+b.  &morphemes&\textit{nte-lítiʔ}   &`{\sc progressive}-sink'\\
+c.  &subtract \textit{nte-}&\textit{\tcg{nte-}lítiʔ}    &`\tcg{{\sc progressive}}-sink'\\
+d.  &conclusion&\textit{\textbf{lítiʔ}} &`sink'
+
+\end{tabular}}
+\z 
+
+\qa{Try subtractive morphology yourself! Here are two new words from Hopi. What are the stems in these words? Use subtractive analysis! (See the Comprehension checks on p. \pageref{morph-qa:similar-part} and p. \pageref{morph-qa:Hopi-affixes} to remind yourself of the suffixes for the {\sc completive} and {\sc pregressive}.)  
+
+\begin{tabular}{ll ll ll}
+     a.&\textit{kwúrukma}&[kʷɯʐɯkma]&`collapse.in.a.heap.{\sc completive}'\\
+        &               &           &$\sim$ ~        `collapsed.in.a.heap'   \\%Hill+ 188
+     b.&\textit{ùutato}&[ʔɯ̀ɯtato]  &`close.{\sc pregressive}' \\
+        &               &           &$\sim$ ~  `go.to.close' \\%Hill+ p. 717
+    
+\end{tabular}
+}{Following the model of familiar meanings, we can guess that `collapsed.in.a.heap' is `collapse.in.a.heap.{\sc completive}'. We know that [-ma] is a {\sc completive} suffix. Subtracting [-ma] from [kʷɯʐɯkma] leaves [kʷɯʐɯk], which we guess means `collapse.in.a.heap'. (A dictionary seach shows we are right.
+
+For [ʔɯ̀ɯtato] `go.to.close', we know that the `go.to' meaning, called {\sc pregressive}, is added by the suffix [-to] and this word end with [-to]. We subtract [-to] from [ʔɯ̀ɯtato] and are left with [ʔɯ̀ɯta], which we guess means `close'. Again a dictionary search confirms this analysis.
+
+Note that when you work with your own language, you may not have a dictionary to check your analysis. Your analysis will be a journey of discovery.}
+
+\begin{mylangbox}{Exploring my language}{}
+
+Subtractive analysis can help language students learn how to understand more about the language they are learning. Using the affixes that you have identified in the exploration on p. \pageref{mylang:morph-related-words}, create a list of four words that students of your language might use to practice subtractive analysis in order to learn how to build their vocabulary. 
+\end{mylangbox}
+
+
+\subsection{Creating new words}\label{sec:word-creation}
+
+Once you have started to understand the morphology of a language, you can put affixes together with stems to create likely words to express meanings that you want to share.  For example, suppose you already know that \textit{nkulákwi} means that something has already `boiled'. But what do you say if the soup is still boiling? We do this by adding the known affixes to the known stems. From \textit{nkulákwi}, we can identify \textit{lákwi} as the stem meaning `boil'. And we know that \textit{nte-} is the prefix for the {\sc progressive}. So we can add these two morphemes together and produce \textit{nte-lákwi} `{\sc progressive}.boil' to convey that boiling is on-going.
+
+Basically, if we know stems and prefixes, we can subtract one prefix and add in another to create new words to suit our situation. 
+
+%l\cjr{Add (`is getting snapped') etc.}
+
+\protectedex{\ea \et{Subtracting and adding prefixes}\label{ex:dothyphen}
+
+\begin{tabular}{llllll}%words from Campbell 2016 p. 157
+
+a.  &{known}  &\textit{nte-kīt\k{é}}    &`{\sc prg}-get.snapped' &$\sim$ ~ `is getting snapped'\\
+    &{subtract} \textit{nte-}  &\textit{\tcg{nte-}{kīt\k{é}}} &`\tcg{{\sc prg}-}{get.snapped}'\\
+    &{add} \textit{nku-} &\textit{\textbf{nku}-kīt\k{é}}   &`{\sc \textbf{cpl}}-get.snapped'&$\sim$ ~ `got snapped'\\ ~\\
+
+b. &{known}   &\textit{nku-káʔne}    &`{\sc cpl}-get.beaten' &$\sim$ ~ `is getting beaten' \\
+&{subtract} \textit{nku-} &\textit{\tcg{nku-}{káʔne}} &`\tcg{{\sc cpl-}}{get.beaten}'  \\
+    &{add} \textit{nte-} &\textit{\textbf{nte}-káʔne}    &`{\sc \textbf{prg}}-get.beaten'&$\sim$ ~ `got beaten'\\
+\end{tabular}
+\z }
+
+It is possible that we might use a stem that follows a different pattern from the one we've been working with here. For example, suppose we heard \textit{nte-te\k{e}} `is carrying'. Subtraction gives us the stem \textit{te\k{e}} `carry'; we might then cheerfully add \textit{nku} to create \textit{nku-te\k{e}} `{\sc cpl-}carry'. And a more fluent speaker might laugh a little at us because fluent speakers say \textit{nkwi-te\k{e}}, not \textit{nku-te\k{e}}. This can be discouraging, but it is also very important -- unexpected forms, that don't ``follow the rules'' are forms that teach us more about the intricacies of a language. If you don't attempt new words, you may never discover other properties of the language! We explore some of the ramifications of unexpected forms in the next section. %Campbell 2014 p. 196
+
+
+
+\begin{mylangbox}{Exploring my language}{}
+
+In doing either of these explorations, it may help to review your answers to the explorations that you have already done in this chapter.
+
+If you are a language teacher, create a similar exercise using a known polymorphemic word from your language with morphemes that you already know. You can use your questions to discover a new word or to teach someone else how to expand their vocabulary. 
+
+If you are wondering about making a dictionary of your language, try creating a dictionary entry for a polymorphemic word, showing the word and its meaning but also the morphemes of the word so that others can use the entry to relate your form to other words in the language.
+\end{mylangbox}
+
+\section{Four surprises we can learn from}
+
+We look at four kinds of surprises that arise when playing with the morphology of a language.
+
+\subsection{Patterns aren't necessarily  general!}
+
+In our discussion of Zenzontepec Chatino, we focused on verbs that use \textit{nte-} {\sc progressive} and \textit{nku-} {\sc completive}. However, in Zenzontepec Chatino, some verbs use different prefixes! You may have noticed that we slipped in a different {\sc completive} form in section \ref{sec:word-creation} with the word \textit{nkwi-te\k{e}} `{\sc cpl}-carry'. Looking at more Zenzontepec Chatino forms shows that there are, in fact, several different prefixes to express {\sc completive}. Three ways are shown here. Each set of examples includes both a {\sc progressive} form and a {\sc completive} form. We see that in each set of examples, the {\sc progressive}  always has the prefix \textit{nte-} (in the lefthand column). 
+
+Note that the {\sc completive} prefix differs in each set. In (\ref{ex:ZC_nku_completives}) we see the familiar \textit{nku-}.
+
+%\citet{Campbell:2011}; items in [...] from 2014
+
+\protectedex{\ea \et{Examples with \textit{nku-} {\sc completive}} \label{ex:ZC_nku_completives}
+
+\begin{tabular}{ll ll ll}
+        &\multicolumn{2}{l}{\sc progressive}  &\multicolumn{2}{l}{\sc completive}   \\
+      &\textit{nte-jnii}  &`is growing up'  &\textit{\textbf{nku}-jnii} &`grew up'\\%grow 2014 p. 85 and 150
+ %   a.   &[ndehnĩĩ]    &[\textbf{ŋɡu}hnĩĩ] &`to grow up'\\ %2014 p. 85, 150 %died, fled, got angry, got loose, got, opened, rolled up?, was born p. 197, got disgusted, woke up, grew up, snapped, fell, became skinny, dried
+        &\textit{nte-to\k{o}} &`is standing'   &\textit{\textbf{nku}-to\k{o}}    &`stood'\\%nte-too 2011 p. 236; nku-too 2014 94
+        %&[ndetõõ]    &\textit{nku-to\k{o}}    &`to stand'\\%2014 p 98, 94
+       % &\textit{ntē-jnyá} &\textit{nku-jnyá}&`quake'\\ %2014 151, 65
+       % &[ndēhnʲá̃] &[\textbf{ŋɡū}hnʲá̃]&`to quake'\\ %2014 151, 65
+        %&ndelakʷi    &ŋɡulakʷi   &`to drain or run off'\\
+       % &ndesū      &ŋɡusū      &`to come loose'\\ 
+\end{tabular}
+\z} 
+
+In (\ref{ex:ZC_nkwi_completives}) we see \textit{nte-} for the {\sc progressive} just as we saw in (\ref{ex:ZC_nku_completives}). We also see the briefly mentioned \textit{nkwi-} for the {\sc completive}, not the familiar \textit{nku-}.
+
+\protectedex{\ea \et{Examples with \textit{nkwi-} {\sc completive}} \label{ex:ZC_nkwi_completives}
+
+\begin{tabular}{ll ll ll}
+        &\multicolumn{2}{l}{\sc progressive}  &\multicolumn{2}{l}{\sc completive}   \\
+    %&\textit{nte-i-nēɁe}      &\textit{nkwi-i-nēɁe}  &`again-throw'\\% 2014 p. 210 %mixed, prevail/withstand, search for, fixed, finish, picked it up, 
+     %   &[ndeɁnʲiʦoɁō]&[\textbf{ŋɡʷi}ɁnʲiʦoɁō] &`to fix'\\%2014 210
+        &\textit{nte-te\k{e}}   &`is carrying'  &\textit{\textbf{nkwi}-te\k{e}}   &`carried'\\%2014 p. 196
+        %nkwi-sóɁ `pick.up' %2014 p. 88
+        &\textit{nte-taa}&`is finishing' &\textit{\textbf{nkwi}-taa} &`finished'\\ %2019 p. 60 nte-taa; 2014 p. 49 nkwi-taa
+        %&[ndetẽẽ]     &[\textbf{ŋɡʷi}tʲẽẽ]    &`to carry'\\%2014 p. 196
+\end{tabular}
+\z} 
+
+Finally, in (\ref{ex:ZC_nka_completives}) the {\sc progressive} again uses the prefix \textit{nte-}. The {\sc completive}, however, has a new form, \textit{nka-}. 
+
+\protectedex{\ea \et{Examples with \textit{nka-} {\sc completive}} \label{ex:ZC_nka_completives}
+
+\begin{tabular}{ll ll ll}
+        &\multicolumn{2}{l}{\sc progressive}  &\multicolumn{2}{l}{\sc completive}   \\
+        %&[ndelukwā]  &[\textbf{ŋɡa}lukwā] &`sweep' \\ %2014 p. 86, 90 
+    &\textit{nte-nee} &`is demanding'&\textit{\textbf{nka}-nee}&`demanded'\\%2014 p. 210
+   % &[ndenẽẽ] &[\textbf{ŋɡa}nẽẽ] &`to demand'\\%2014 p. 210
+    %&ndesuweʔ   &ŋɡasuweʔ   &`to smooth (it) out'  \\
+    %&[ndēlāɁá]  &[] &`to blow'\\ %2014 216, 
+   % &[ndehjā]  &[ŋɡahjā̃ã] &`to play'\\%2014 65
+    &\textit{nte-tāá} &`is giving'&\textit{\textbf{nka}-tāá} &`gave'\\ %nde-tāa p. 351 nga-taa p. 352
+    %&\textit{[ndetāá]} &[\textbf{ŋɡa}tāá] &`to give'\\ %nde-tāa p. 351 p. 99 [ngatāa] gave 2014 p. 214
+       
+     % &ndesesu    &ŋɡasesu    &`to fall over'\\
+      %&ndelakʷā   &[ŋɡalakʷā]  &`to count (it)'    \\
+        %&ndelʲaʔā   &ŋɡalʲaʔā   &`to smell (it)'\\ 
+\end{tabular}
+
+\z }
+
+In Zenzontepec Chatino, when you learn a verb, you also have to learn which {\sc completive} prefix is used with that verb. We can say that verbs are divided into groups base on the completive prefixes. Linquists call groups like this \textit{lexical classes.} 
+
+The term \textit{lexical class}\label{term:lexical-class} relates to the \textit{lexicon}, the term used by linguists for information about a language's words and morphemes that just has to be memorized because it does not follow a general pattern. If you read about a relation being \textit{lexical} it means that it is not a general pattern, but rather it is idiosyncratic and has to be memorized. (The words \textit{lexicon} and \textit{dictionary} are sometimes used synonymously, to mean a list of words of a language.)
+
+Returning to Zenzontepec Chatino, each lexical class has its particular form of the {\sc completive} prefix. Zenzontepec Chatino has one lexical class that uses \textit{nku-}, including \textit{jnii} `grow.up' and \textit{to\k{o}} `stand'. It  has another lexical class that uses \textit{nkwi-}, including \textit{te\k{e}} `carry' and \textit{taa} `finish'. And it has a lexical class that requires \textit{nka-}, which includes \textit{nee} `demand' and \textit{tāá} `demand'.  In learning or teaching a language, it can help to identify properties of lexical classes. Sometimes such classes have properties that help unify them -- and make them easier to learn; in other cases, we simply have to memorize which words belong in which class. The {\sc completive} classes must be learned -- there is no unifying property. In section \ref{sec:ZC-tone}, we give an example of phonologically-defined lexical classes.
+
+%\cjr{Can we add an example where the phonology determines the class?}
+
+
+
+\begin{termsbox}{Lexical class, lexicon{,} lexical}{}\label{box:tlu-lexicon-lexical}\is{lexicon}\is{lexical}\is{terms linguists use!lexicon}\is{terms linguists use!lexical}    \label{box:tlu-lexical-class}
+    \is{lexical class}
+    \is{terms linguists use!lexical class}
+\end{termsbox}
+
+
+
+\subsection{There can be more than one affix in a word!}\label{sec:morph-2-affixes}
+
+By now, we are quite comfortable with saying that Zenzontepec Chatino verbs have the structure \textit{prefix-stem}, and the prefix tells us something about how the action takes place. Finding a word like \textit{nteʔne}, we suspect the first part means {\sc progressive}, and we are right -- this is the word for `{\sc progressive}.do' (roughly, `is doing'), so by subtraction we assume that \textit{ʔne} means `do'. All is well.%Campbell 2014 p. 341 
+
+But then we encounter more words with the sequence \textit{nteʔne} -- which surprisingly have something else at the \textit{end} of the word: \textit{nteɁne\textbf{\k{a}Ɂ}} and \textit{nteɁne\textbf{ūɁ}}. 
+
+\protectedex{\ea \et{Something at the end of the word!}\label{ex:ZC-suffixes}
+
+\begin{tabular}{llll}
+    a. &\textit{nteɁne\textbf{\k{a}Ɂ}}  &`is doing' followed by \textit{\k{a}Ɂ}\\
+    b. & \textit{nteɁne\textbf{ūɁ}}&`is doing' followed by \textit{ūɁ}
+\end{tabular}
+\z}
+
+
+The final vowel and [Ɂ] are new to us. These are unexpected, so we consider subtractive analysis. A first step is knowing the meanings:  they are translated as \textit{nteɁne\k{ā}Ɂ} `I am doing' and \textit{nteɁneūɁ} `they are doing'. 
+
+\protectedex{\ea \et{Translations of the words in (\ref{ex:ZC-suffixes})}
+
+\begin{tabular}{llll}
+    a. &\textit{nteɁne\textbf{\k{a}Ɂ}} &`I am doing' \\
+    b. &\textit{nteɁne\textbf{ūɁ}}     &`they are  doing' 
+\end{tabular}
+\z}
+
+Putting these meanings into a  technical translations, we see that both involve {\sc progressive} and `do', but the actor in each case is different -- in one case actor is also the speaker (the ``I'', or `{\sc 1.singular}') and in the other case the actor is some group of people not being addressed by the speaker (``they'', or `{\sc 3.plural}').%2014 p. 214 and p. 215
+
+Before turning to our next topic, we pause briefly to explain the use of terms like {\sc 1.singular} and {\sc 3.plural} to describe who is performing an action. These terms help us to express the meanings of a language directly, rather than forcing intuitive English translations.
+
+\subsubsection{Person and number}
+
+When talking about unnamed actors in language, linguists use the following terms, generally referred to as \textit{person} and \textit{number}, rather than giving a translation in some other language (like English, as shown here). 
+
+\protectedex{\ea \et{Person/number terms}\label{ex:person-number}
+
+\begin{tabular}{lllll}
+%term&&meaning\\
+1st person  singular&1.{\sc sg}  &person speaking&`I'\\
+1st person plural&1.{\sc pl}  &people including the speaker&`we'\\
+2nd person singular&2.{\sc sg}   &person being spoken to&`you'\\
+2nd person plural&2.{\sc pl}   &people being spoken to&`you all'\\
+3rd person singular&3.{\sc sg}   &person being spoken about&`she', `he', `it'\\
+3rd person plural&3.{\sc pl}   &people being spoken about&`they'\\
+\end{tabular}\vspace{5pt}
+\z}
+
+These are also sometimes written without the dot: {\sc 1sg} and {\sc 1pl}, and so on. That is a shorthand that some authors use. So {\sc 1sg} is the same as {\sc 1.sg}, which is the same as {\sc 1.singular}, and so on. Authors do things differently, and are not always consistent!
+
+There is a lot of variation in how languages refer to these different groups. Some languages have different forms depending on the gender of the person being referred to.  Some languages differentiate the {\sc 1.plural} (`we') category depending on whether the speaker  is including the people being spoken to, called {\sc 1.plural.inclusive}, or is not including those people, called {\sc 1.plural.exclusive}. English does not distinguish inclusive and exclusive with one word  -- English speakers have to add a bunch of words to clarify. Other languages, including Zenzontepec Chatino, do  distinguish `we (inclusive)' from `we (exclusive)' ({\sc 1. plural.inclusive} vs. {\sc 1.plural.exclusive}). Here's an example; the two {\sc 1.plural} suffixes are bolded in (\ref{ex:ZC-incl-excl}), following the analysis in \citet{Campbell:2014}. You can see that they involve different sounds!
+
+\protectedex{\ea \et{{\sc 1.pl.inclusive} vs. {\sc 1.pl.exclusive} in Zenzontepec Chatino}\label{ex:ZC-incl-excl}
+
+\begin{tabular}{ll ll ll ll}
+     a.&\textit{\tcg{nkajyā}{\k{a}}}&`we (incl.) played'  &`{\sc 1.incl}.play'\\%214
+     b.&\textit{\tcg{ntaku}{ya}}&`we (excl.) eat'&`{\sc 1.excl}.eat'\\ %p. 334
+\end{tabular}
+
+\z}
+
+\noindent The inclusive and exclusive glosses are sometimes abbreviated as {\sc 1.incl} and {\sc 1.excl} as is done here, or even {\sc 1.inc} and {\sc 1.exc}, since  the {\sc plural} meaning is implied by the meaning of inclusive and exclusive. You may also see these without the dot: {\sc 1inc} and {\sc 1exc}. 
+
+Another difference you may find is that some languages distinguish between pairs and multiples, having a difference between {\sc 1.dual} (or {\sc 1.du}) and {\sc 1.plural} (or {\sc 1.pl}) and/or between {\sc 2.dual} (or {\sc 2.du}) and {\sc 2.plural} (or {\sc 2.pl}). Zenzontepec Chatino does not have this difference. Navajo makes this distinction, between singular, dual, and plural: note how the beginning of the words are different and so the meaning is also different. (The discussion and examples are courtesy of Kevan Joe.) %\ilas{do we know a language where it is found, where we could add 3 words, showing sg. du. and pl.?}
+
+%\da{Get a better example from Kevan!}
+
+\protectedex{\ea \et{2.{\sc singular, 2.dual, 2.plural} in Navajo}
+
+\begin{tabular}{lllll}
+
+a. &\textit{'i\l hosh}     &`you (singular) are going to sleep'\\
+b.  &\textit{'o\l hosh}    &`you two are going to sleep' (exactly two)\\
+c.  &\textit{da'o\l hosh}  &`you all are going to sleep' (more than two)\\
+
+\end{tabular}\z}
+
+
+Yet another person/number category you might find is  ``4th person'' -- a category that is different from 1st, 2nd, and 3rd person. If you believe you are encountering a 4th person category in your language, please carefully examine how it is used. These tend to not have a single definition, unlike 1st.person, 2nd.person, and 3rd.person. %\ilas{Example of no differentiation between he/she? }
+
+%\cjr{Include a figure like (\ref{ex:person-number}) with dual, 4th person, etc. Algonquin has 4th person (ask Mosiah or Sam). Navajo -- Kevan.} \da{Emailed Mosiah. Asked Kevan to write up a paragraph on Navajo -- participants in stories. E.g. coyote as 3rd person subject and some other character introduced using 4th person. Also used for in-law speech (mother-in-law/son-in-law)}
+
+
+\begin{termsbox}{Person, number}{}\label{box:tlu-person-number}\is{person}\is{terms linguists use!person}\is{number}\is{terms linguists use!number}
+\end{termsbox}
+
+\subsubsection{Person and number suffixes in Zenzontepec Chatino}
+
+Returning to our words \textit{nteɁne\k{ā}Ɂ} `I am doing' and \textit{nteɁneūɁ} `they are doing', we  can use our subtractive strategy to isolate the additional material and determine its meaning. %Campbell 2014 p. 214 I, 215 they
+
+\protectedex{
+\ea \et{Subtractive strategy with more than one affix}
+
+\begin{tabular}{lllll}
+a. &{word}  &\textit{nteɁne\k{ā}Ɂ} &`{\sc prg}.do.1.{\sc sg}'\\
+
+&{subtract} \textit{nte} &\textit{\tcg{nte}Ɂne\k{ā}Ɂ} &\tcg{{\sc prg}.}`do.1.{\sc sg}'\\
+&{subtract} \textit{Ɂne}&\textit{\tcg{nteɁne}\k{ā}Ɂ}   &\tcg{{\sc prg}.do.}`1.{\sc sg}'\\\vspace{1mm}
+&morphemes&\textit{nte-Ɂne-\k{ā}Ɂ} &`{\sc prg}-do-1.{\sc sg}'\\
+
+b.  &word  &\textit{nteɁneūɁ}&`{\sc prg}.do.3.{\sc pl}'\\
+&{subtract} \textit{nte} &\textit{\tcg{nte}ɁneūɁ}&\tcg{{\sc prg}.}`do.3.{\sc pl}'\\
+&{subtract} \textit{Ɂne}&\textit{\tcg{nteɁne}ūɁ}   &\tcg{{\sc prg}.do.}`3.{\sc pl}'\\
+&morphemes  &\textit{nte-Ɂne-ūɁ}&`{\sc prg}-do-3.{\sc pl}'\\
+\end{tabular}
+\z }
+
+By this strategy, we've isolated two suffixes, \textit{\k{ā}Ɂ} for 1.{\sc singular} and \textit{ūɁ} for {\sc 3.plural}. We find these same suffixes with the same meaning in other words, like \textit{nku-jwī-\k{a}Ɂ} `{\sc cpl}-get-{\sc 1.sg}' (`I got') and \textit{nakw\k{e}-ūɁ}] `said-{\sc 3.pl}' (`they said'), which suggests that this analysis is likely to be correct.%Campbell 2014 214, 96
+
+This example also shows how starting small, with a pair of words that are composed of a stem and one affix, can give us the basics for a more complex analysis, where words are made up of three -- or even more -- morphemes. Sometimes, prefixes stack up at the beginning of a word or suffixes stack up at the end of a word; watch for it in your language!
+
+%They are doing [ndeɁneuɁ] 215 pdf 238 
+%prog.do nte-?ne 341 pdf 364
+%I am doing [nde.Ɂne~ē~Ɂ] 214 pdf 237
+
+
+%nka-jny =úɁ they made 163 no IPA
+%nka-jnyā=āɁ IPA also
+%I made (a loft )pdf 236
+
+
+
+\begin{mylangbox}{Exploring my language}{}
+%\cjr{find words with 3+ morphemes in your language!}
+Can you find words with three (or even more!) morphemes in your language? 
+
+One way to do this is to take a word that you have already identified as having a root and an affix, and try to add another affix to the word. You may have to make a few attempts before you actually find a combination that really makes a word in your language!
+
+
+Finding such words -- and identifying the morphemes in those words -- is a necessary step in understanding some of the complexity of your language -- an understanding that is useful to anyone working with the words of a language!
+    
+\end{mylangbox}
+
+\subsection{There may not be a pattern!}
+
+Sometimes you will find forms in a language which simply do not fit into any pattern. In Zenzontepec Chatino, the verb meaning `say' has two forms only; both forms mean  both {\sc progressive}  and {\sc completive}, (\ref{ex:ZC_say}).  %, data from \citet{Campbell:2019} p. 66.
+
+\protectedex{\ea \et{Two verbs that do their own thing} \label{ex:ZC_say}
+
+\begin{tabular}{llllll}
+    &{\sc progressive}  &{\sc completive}\\
+a.  &\textit{nee}    &\textit{nee}    &`say, tell'\\
+b.  &\textit{nakw\k{e}} &\textit{nakw\k{e}} &`say, tell'\\
+%c.  &ndekʷātíɁ&ŋɡʷātíɁ&`know/realize'\\
+\end{tabular}
+\z }
+
+In general,  it is the common, frequently used words that behave differently, as is the case with `say', while less commonly used words tend to follow  regular patterns. 
+
+
+\subsection{Subtraction doesn't always remove segments!}\label{sec:ZC-tone}
+
+We've seen that suffixes can mark  person  in Zenzontepec Chatino  -- segments are added at the end of a word, \textit{-\k{ā}Ɂ} for {\sc 1.singular} and \textit{-\k{ū}Ɂ} for {\sc 3.plural}. The {\sc 2.singular} marker is different: {\sc 2.sg} is indicated by tone! Linguists use the term \textit{melody} to talk about tone and other features that are used this way, as morphemes.
+
+Compare the two words in (\ref{ex:ZC-2sg}). As a reminder about the representation of tones, the tones of the three vowels in \textit{nkulíjī} `{\sc cpl}.get.lost' are low [u] with no marking, high [í] with an acute accent, and mid [ī] with a macron.\footnote{Recall the way that tones are marked from footnote \ref{fn:ZChatino_orthography}. See also Chapter \ref{ch:signals} on tones.}
+
+\ea \et{A ``tone melody'' morpheme}\label{ex:ZC-2sg}
+
+\begin{tabular}{llllllll}
+a.  &\textit{nku-líjī} &`{\sc cpl}-get.lost' &$\sim$ ~ `got lost' \\
+b. &\textit{nkū-lījī} &`{\sc cpl}-get.lost.{\sc 2.sg}' &$\sim$ ~ `you got lost'\\ %p. 121
+\end{tabular}
+\z 
+%p. 131
+
+When we compare these words, we see that the segments are identical. This makes it a little tricky to perform subtractive analysis because there are no segments to subtract. But we do see a difference between the words: \textit{nku-líjī} `{\sc cpl}-get.lost' has a low-tone...high-tone...mid-tone sequence while we find mid-tones on every vowel in \textit{nkū-lījī}  `{\sc cpl}-get.lost.{\sc 2.sg}' . We suspect that mid-tone melodies mark  {\sc 2.singular}. Finding more verbs for {\sc 2.singular} supports this suspicion.
+
+\protectedex{\ea \et{Mid-toned 2.{\sc singular} verbs in Zenzontepec Chatino} \label{ex:ZC-2sg-M} %2014 p. 108-109, 121
+
+\begin{tabular}{llllllll}
+     a. &\textit{nkā-tūsúʔ} &`{\sc cpl}-grab'&$\sim$ ~ `grabbed'\\
+     &\textit{nkā-tūsūʔ} &`{\sc cpl}-grab.{\sc 2.sg}'&$\sim$ ~ `you grabbed'\\ 
+    % b. &\textit{nkā-tāá}  &\textit{nkā-tāā}  &`gave'\\
+     %c. &\textit{[ŋɡānītzāʔ]}  &{\sc cpl}.ask.{\sc 2.sg} &`you asked'\\
+ %    a. &\textit{nkā-tūsúʔ} &`{\sc cpl}-leave'&\textit{nkā-tūsūʔ} &`{\sc cpl}-grab.{\sc 2.sg}'\\ 
+    b.  &\textit{nkū-túʔu} &`{\sc cpl}-leave'&$\sim$ ~ `left'\\
+    &\textit{nkū-tūʔū} &`{\sc cpl}-leave.{\sc 2.sg}'&$\sim$ ~ `you left'\\ 
+    %c. &\textit{ntē-tákwi}  &`{\sc prg}-fly' &$\sim$ ~ `flying' &\textit{ntē-tākwī}    &`{\sc prg}-fly.{\sc 2.sg}'&$\sim$ ~ `you are flying'\\%121
+ %   c. &\textit{nkulíjī}&{\sc cpl}-get.lost'&$\sim$ ~ `got lost'&\textit{}
+\end{tabular}
+\z }
+
+The {\sc 2.singular} tonal morpheme results in mid tones on every vowel of the word.  
+
+This example shows that Zenzontepec Chatino has a tone melody to indicate {\sc 2.singular}. Other features can be used in a melody as well -- for example, if the vowels in a word appear with nasality in some context, we might talk of that context having a \textit{nasal melody}
+
+
+%In fact, Zenxontepec Chatino has another {\sc 2sg} tone pattern for some words, so there are two {\sc 2.sg} tonal melodies! %\cjr{Has melody been spoken about in references to tone before this chapter? If not, this term may not make much sense to readers.}The second melody is shown in (\ref{ex:ZC-2sg-LH}), where the {\sc 2.singular} forms all have a LH melody. %\cjr{I'm afraid the notation LH melody will be lost on readers if the acronym is not explained.}
+
+% \cjr{try again on finding verbs else ask Campbell for examples!}
+
+% \protectedex{\ea \et{Low-high toned {\sc 2.singular} tone melody}\label{ex:ZC-2sg-LH}
+
+% \begin{tabular}{ll ll ll}
+%      a.     &\textit{xikiyāʔ} &`pay of'\\
+%      &\textit{xikiyáʔ} &`your pay'\\
+%      b.&\textit{nkujiʔ\k{ī}}&`was turn of'\\
+%      &\textit{nkujiʔ\k{í}}&`was your turn'\\ %p. 120
+% \end{tabular}
+
+% \z}
+
+% This looks like another case of lexical classes -- \cjr{remind reader of what a lexical class is} In this case, there are two morphological forms for the {\sc 2.singular}. How does a Zenzontepec Chatino speaker know which tonal melody to use to show {\sc 2.singular}, mid-mid-mid tones (MMM) or low-low-high tones (LLH)? \cjr{more clarification on LMH as low-mid-high notation}
+
+% In this case, the answer has to do with the tones of the word when there is no {\sc 2.singular} morphology. If the word has a LLM pattern generally, it will have a LLH pattern to show {\sc 2.singular}. This is a case of lexical classes that have a unifying phonological property, making it easier to learn them (see p. \pageref{term:lexical-class} on lexical classes).
+
+% To see the unifying phonological property, look closely at the tones in (\ref{ex:ZC-tone-compared}). These words are the first member of each pair in (\ref{ex:ZC-2sg}),(\ref{ex:ZC-2sg-M}), and (\ref{ex:ZC-2sg-LH}) -- the words that do not have {\sc 2.singular} meaning;  (\ref{ex:ZC-tone-compared}a) gives the words that  have a MMM tone melody for the {\sc 2.singular} and  (\ref{ex:ZC-tone-compared}b) gives those that have a LLH tone melody. The leftmost column shows the tone melodies of the words without {\sc 2.singular} meaning. 
+
+% \cjr{Pull (\ref{ex:ZC-tone-compared}) apart, add glosses \& number where it was. Or maybe delete the LLH melody discussion after all.}
+
+% \protectedex{\ea \et{Tone comparison}\label{ex:ZC-tone-compared}
+
+% \begin{tabular}{ll ll ll}
+
+% a. &\multicolumn{3}{l}{MMM in {\sc 2.singular}}\\
+%     &LHM    &\textit{nku-líjī} &(\ref{ex:ZC-2sg})\\
+%     &MMH    &\textit{nkā-tūsúʔ} &(\ref{ex:ZC-2sg-M}a)\\
+%     &MHL    &\textit{nkū-túʔu} &(\ref{ex:ZC-2sg-M}b)\\
+% b.  &\multicolumn{3}{l}{LLH in {\sc 2.singular}}\\
+%     &LLM     &\textit{xikiyāʔ} &(\ref{ex:ZC-2sg-LH}a)\\
+%     &LLM    &\textit{nkujiʔ\k{ī}}&(\ref{ex:ZC-2sg-LH}b)\\
+% \end{tabular}
+
+% \z}
+
+% What we see is that words with a basic LLM tone pattern show the LLH melody for the {\sc 2.singular} -- and there are no LLM words that have MMM for the {\sc 2.singular}. In short, if a word has a LLM tone pattern, the {\sc 2.singular} form will have LLH. Otherwise, the {\sc 2.singular} form has a sequence of mid (M) tones.
+
+% Zenzontepec Chatino has \da{two} distinct tone melodies for the {\sc 2.singular}. Other features can be used in a melody as well -- for example, if the vowels in a word appear with nasality in some context, we might talk of that context having a \textit{nasal melody}. 
+
+%Another word that sometimes gets used instead of melody is \textit{template}, but melody is more commonly used for features and template for syllables. If a particular syllabification pattern is required in some context, that pattern can be called a \textit{template}. (The term melody is not used for syllable patterns.)
+
+\begin{termsbox}{Melody}{}\label{box:tlu-melody}\is{melody}\is{terms linguists use!melody}
+\end{termsbox} 
+
+
+%Interestingly mid tone is a marker not just on verbs but also on nouns, to show possession: \textit{ntoo} `face of' with only low tones but \textit{ntōō} `your face' with only mid tones, \textit{kilituɁ} `navel of' but \textit{kīlītūɁ} `your navel', and so on. % p. 109, p. 121
+It is very useful to have the dot ``.'' notation for representing the meanings of words that include tonal morphemes -- \textit{ntōō} `face.{\sc 2.sg}' -- since the tone is neither prefix nor suffix!
+
+Whether focusing on tones, nasality, or some other property, trying to pronounce the words aloud can really help you to pay very close attention to sound differences coupled with meaning differences -- which is critical in understanding the morphology of a language. 
+
+\subsection{Summary}
+
+In this section, we identified a few ways that morphemes can be surprising. There are many more ways that morphemes can surprise us. But in every case finding pairs of words with both same and different parts and isolating both the sameness and the difference gives us insight to test with subtractive analysis.
+
+%\qa{Here's the big challenge -- use your knowledge to identify a morphological pattern in your own language.
+
+%\begin{enumerate}
+%    \item Start with a pair of potentially related words.
+%    \item Find what is similar in both sound and meaning and subtract it to find the morphemes that differ in sound and meaning. You now have three morphemes.
+ %   \item Write down your morphemes, their meanings, and the statement that tells the order that they combine in.
+%    \item Seek other words with the same pattern to determine whether it is a general pattern.
+ %   \item Make a note of any surprises you encounter as you look at other words.
+%    \item Conclude whether you have identified a general pattern or a subpattern in your language.
+ %   \item Bonus: what do you make of the surprises you found?
+%\end{enumerate}}{\ilas{Answer questions} for new example from \ilas{ch 8 language}. Surprise -- allomorphs -- forward ref to alternations chapter!}
+
+%\cjr{Add: sets you up for next chapter!}
+
+
+
+\qa[Diana Archangeli \& Nelson Santiago]{
+
+Once you understand the answer to this comprehension check, you will be in good position for progressing to the next chapter, on \textit{alternations}. We use Hopi as our main example in that chapter, and the Comprehension checks in this chapter have already introduced you to some of the morphology of that language.
+
+Suppose you learn a new Hopi word, \textit{na'uywupma} [naʔuywupma], which means someone `climbed all the way up secretly' or they `sneaked right up'. What would you say if someone were `getting ready to sneak up'? (It may help to review section \ref{morph-sec:subtractive-analysis} and the Comprehension checks on p. \pageref{morph-qa:Hopi-paki} and p. \pageref{morph-qa:subtractive-analysis} before you start on this exercise!)
+
+Follow these steps to find out!\\
+\begin{enumerate}
+    \item The known word is [naʔuywupma] `sneaked right up'. The target word means `getting ready to sneak up'.
+    \item What is the Hopi suffix meaning that an action is completed (the {\sc completive})? \underline{~~~~~~~~} 
+    \item What are the sounds of the two morphemes? ~ ~ [naʔuywupma] = [ \underline{~~~~~~~~~~~~~~~~~~} + \underline{~~~~~~~~} ]
+    \item What is the morpheme that means `sneak up'? \underline{~~~~~~~~~~~~~~~~~~}
+    \item What is added to a verb to make the word mean `is about to happen' (that is, the {\sc pregressive} suffix)? \underline{~~~~~~~~~~~~~~~~}
+    \item Add this to the `sneak up' part of the word: [ \underline{~~~~~~~~~~~~~~~~~~} + \underline{~~~~~~~~} ]
+    \item This gives us [ \underline{~~~~~~~~~~~~~~~~~~~~~~~~~~} ] `is about to sneak up'!
+\end{enumerate} 
+}{The short answer is that the word you want is [naʔuywupto]. Here are the answers to each question that show how to figure this out. \\
+\begin{enumerate}
+    \item The known word is [naʔuywupma] `sneaked right up'. This is a completed action, so is likely to have the {\sc completive} suffix. The target word means `getting ready to sneak up', an action which hasn't taken place yet but is about to take place -- which is a {\sc pregressive} meaning. So the target word needs a {\sc pregressive} suffix. 
+    \item  {[-ma]} means {\sc completive}. 
+   \item The sounds of the two morphemes are [{naʔuywup}] and  [{ma}]
+   \item {[naʔuywup]} means `sneak up.
+   \item {[-to]} means {\sc pregressive} 
+  \item Add this to the `sneak up' part of the word:~ ~ [ {naʔuywup} - {to}]
+   \item This gives us [naʔuywupto] `is about to sneak up'!
+\end{enumerate}
+}
+
+%\da{Add in answer where to look if you have trouble with the answer.}
+
+\begin{mylangbox}{Exploring my language}{}
+For some languages, what is  known leaves many gaps. The community might wish to fill those gaps with words that could be authentic, rather than borrowing words from another language (like from another Indigenous language, or from Spanish, English, Portuguese, etc.) or creating words that do not fit the sound signature of the language.
+
+If you are in this situation, think of a meaning for which there is no known word in your language. Try creating a word, and then add the affixes that you identified in the explorations of this chapter. Do the words you created sound authentic to your ear? 
+
+If they do sound authentic, it's pretty exciting! If they don't, it might feel frustrating. But this is another place where you can learn something about your language by asking yourself ``why does this sound wrong?'' Using your many analytic skills, you might figure out why it sounds wrong.
+
+Some problems arise because of a mismatch between the function of the root and of the affix. For example, it might be that the root you've identified names an object, but the affixes you've identified tell about actions, not about objects.  If your created word refers to `cellphone tower' for instance, but your affixes tell whether an action is completed or on-going ({\sc completive} and {\sc progressive}, respectively), you will have a function mismatch and the word will sound funny to you. 
+
+On the other hand, if your affixes tell you whether there is one object or many objects ({\sc singular} and {\sc plural}), and you add the plural to your word to refer to many cellphone towers, it might still sound wrong. This could arise because there is an \textit{alternation} in your language which you haven't accounted for yet. The focus of the next chapter is alternation.
+    
+\end{mylangbox}
+
+\section{Discussion}
+
+In this chapter, we showed how words can be made up of subparts, called morphemes. We looked at how to identify those morphemes by using subtractive analysis in pairs of words that are related in both sound and meaning. With that useful tool, we then played with Zenzontepec Chatino -- finding new stems and new affixes, making new words, finding patterns that apply to some words but are not shared throughout the language, as well as noting words that don't fit any pattern at all. We also discovered that words don't have to have any affixes at all, and that affixes don't have to be segments. Have we learned everything of importance about morphology? And how can we put what we know to good use?
+
+\subsection{There's more to morphology!}
+
+ Morphology examines the structure inside of words. Since words are made of sounds or signs, there is an interface between phonology and morphology. In this chapter, we have explored adding prefixes and suffixes to words (\textit{prefixation} and \textit{suffixation}), using the strategy of finding word pairs and carrying out subtractive analysis. The critical word pairs have  similarities and differences in both sound and meaning, indicating a potential morphological relation. Subtractive analysis involves removing the part that is the same in both words and  leaving the parts that are different, in order to find morphemes within the word -- the sound-meaning pairing of a subpart of the word.
+ 
+ There are other morphological patterns, including \textit{circumfixation}, where a prefix and a suffix must co-occur surrounding a root,  \textit{infixation}, where an affix appears inside of a root, %\ilas{[remove preceding if we keep the example on p. \pageref{box:tlu-prefix-suffix-infix}]} 
+ and \textit{zero affixation}, where there is a meaning difference but no phonological change. This gives only a small taste of the variety we find in word structure, both in the sounds and in the meanings.  %morphological structure of a language is much more various than subtracting affixes from bases. Many non-concatenative patterns are found in different languages. For instance, in Huallaga Quechua, the first person singular of verbs is formed by \textit{lengthening} the final vowel of the verb stem (\citealt{Weber:1989}).} 
+ Since this book is focused on the sounds and signs of language, we do not go further into morphological structure -- we just add a warning that there is much more to the morphological story than has been sketched here. % There is a lot more to morphology that can be useful.-- enough that The Saguaro Group intends to edit a second volume, just focused on morphology.
+
+ \begin{termsbox}{Circumfixation, zero affixation}\label{box:tlu-circum-zero}\is{circumfixation}\is{zero affixation}\is{terms linguists use!circumfixation}\is{terms linguists use!zero affixation}
+     
+ \end{termsbox}
+ 
+%\ilas{Should we add some one-line teasers about topics that volume might include? If so, what should be on that list?}
+
+There is clearly a phonological component to morphological analysis -- subtractive analysis involves finding the sound similarities and differences that identify different morphemes within a word pair. In some cases, sound sequences that really look like they are the same morpheme are not completely identical. We saw an example of this in (\ref{ex:ZC_nkwi_completives}):  the root in [ndetẽẽ]   `{\sc prg}.carry' and the root in  [ŋɡʷitʲẽẽ] `{\sc cpl.}carry' are slightly different -- the former has [tẽẽ] while the latter has [tʲẽẽ] -- the initial consonants differ between [t] and  [tʲ]. This is called an \textit{alternation}; alternations are the topic of Chapter \ref{ch:alternations}.
+
+
+\subsection{Using my hard-won knowledge}\label{sec:ingredients-use}
+
+With this chapter under your belt, you know about morphemes -- the sound-meaning pairs that together make up some of our words. And you have developed the skills to isolate morphemes in a language, identifying what their sounds are, what their meanings are, and what order they follow in a word. You've seen how this can extend a person's use of a language, both in discovering stems and affixes that were previously unknown and in using known forms in more contexts. Are there other ways that these skills can help a community language worker?
+
+\textbf{Language classrooms.} Teachers and students alike can make great use of understanding the internal structure of words. The more a teacher understands about the morphological complexity of a language, the more that teacher is able to prepare lessons that help students build from simple  to more complex morphological patterns. A teacher can also create drills and conversation structures around different types of morphological patterns to help students become fluent in the whole pattern, not just in the items used in the classroom.
+
+As students get a better grasp of the morphology of the language they are learning, they open themselves to all of the discovery we undertook in this chapter. They learn to identify new stems and new affixes, and are able to use stems and affixes in new (for the student!) constructions. This would allow students to increase their ability to communicate fluently. Morphology is an amazing tool for increasing the number of words a student can use and understand!
+
+\textbf{Language resources -- lexicons, grammars, orthographies.} In developing a lexicon, communities  make  decisions about how to represent morphologically complex words -- or whether to include them at all. In some cases, the decision might be to include all the words. For Zenzontepec Chatino, this would mean including both \textit{ntetiyaa} `{\sc prg}.arrive' and \textit{nkutiyaa} `{\sc cpl}.arrive', etc. Another decision might be to list stems without prefixes (\textit{tiyaa} `arrive', but not \textit{ntetiyaa} or \textit{nkutiyaa}); a third choice would be to list stems and put the prefixes as part of a sub-entry -- \textit{tiyaa} `arrive'; \textit{nte-}, \textit{nku-} -- with a comment about how to use the prefixes in the preamble to the lexicon. The last is a strategy that is useful when a language has lexical classes with different morphology, as we have seen in Zenzontepec Chatino -- the lexicon entry shows which class a verb belongs to by listing the prefixes to use. There are other imaginable decisions one might make, depending on what is most useful for speakers of the language. The better the morphology is understood, the more thought can go into these decisions.  
+
+Grammars can be structured to start with simple morphology and build to more complex morphology, as we did in our discovery process in this chapter. There is nothing absolute these decisions, though. For example, we have seen that the same person markers are used to mark the actor with a verb and to indicate possession. A person constructing a grammar must decide how to represent such ``dual function'' morphemes. The choices will depend on what works for the intended audience.
+
+\textbf{Language documentation and description.} A good language description is not simply a list of observations about a language. The most useful descriptions explain and clarify the structure of the language, including the structure of words (the language's morphology). A good description of the morphology of a language is not simply a list of the morphemes and how they attach to words -- it is organized in a way that makes the structure of words accessible to readers. The strategies in this chapter can be used to identify morphemes in a language that form the foundation of a clear and concise description. 
+
+\textbf{Language revitalization.} Morphology provides several means of growing the vocabulary, which can be critical in revitalization efforts.
+
+As noted above, understanding basic morphology of a language expands a learner's vocabulary and fluency dramatically: a learner no longer needs to learn every single word, but can learn a root morpheme and then use morphology to create additional words to fit the desired meaning. Conversely, understanding morphology also adds significantly to a learner's comprehension, with each part of a word giving the learner a clue about the  meaning of the whole. Such rapid vocabulary expansion can give a learner a needed lift in the somewhat daunting task of trying to revitalize a language.
+
+In cases where earlier attempts at description and documentation are incomplete, a grasp of morphology boosts revitalization efforts: once the sounds and meaning of a root are identified, authentic words can be hypothesized by adding prefixes and suffixes to fill in gaps when the records fall short. Where a root is missing, one might be hypothesized (perhaps based on roots in a related language or dialect; see Chapter \ref{ch:variation}) and affixes then added appropriately. 
+
+Sometimes records include apparent monomorphemic words. Once the morphology is understood, a researcher might find that an apparent monomorphemic word might have a prefix or suffix that is familiar, allowing the researcher to suggest a previously unidentified root -- which can then be affixed to create new words, again growing the vocabulary.
+
+
+\section{Conclusion}
+
+Roots, stems, and affixes figure prominently in many language descriptions: you now have an understanding of these concepts and can use them in talking about your language.
+
+You know that morphologically related words have sound and meaning differences due to different morphemes in each, but also have similarity of sound and meaning -- a shared morpheme. And you know how to identify such word pairs.
+
+You also know how to perform subtractive analysis, to determine whether there is a systematic prefix-root or root-suffix relation to identify in your word pair. You might even find a circumfix-root-circumfix in your language, or a root-and-infix pattern! And you know the steps to take to verify whether a pattern you have found is pervasive in the language.
+
+Finally, with the ideas in section \ref{sec:ingredients-use} as inspiration, you are ready to use this knowledge as you work with your language!
+
+\begin{miscbox}{If you want to learn more...}{}\label{box:morph:more}
+
+For a general linguistic explanation of \textit{morphology}, see  Chapter 4 in \textit{Language Files} (Department of Linguistics at The Ohio State University). You can also find a more complete exploration of morphology in \textit{Understanding morphology} (\citealt{Haspelmath+:2013}), a text written for linguists, accessible at \url{https://arkitecturadellenguaje.files.wordpress.com/2012/12/understanding-morphology-second-edition.pdf} %\textit{Haspelmath, M., \& Sims, A. (2013). Understanding morphology. Routledge.}}
+
+\noindent\da{Dear readers, we want to include a few sources about morphemic (de)composition and community language worker applications. Do you have any recommendations of books or articles to include here?}
+
+%\citet{Zingler:2022} gives a survey of infixation in the languages of Americas.
+
+There are many more descriptions of morphological systems  to read about; here are a few: ...
+
+\noindent\da{Dear readers, we want to list 3-5 descriptions, with language name, family, source. Do you have any recommendations for works to include here, works that give very clear and complete descriptions of the morphology of an Indigenous language of the Americas?}
+
+\end{miscbox}
+
+~\\
+
+%\noindent\da{Dear readers, the list of terms below, under the heading "Terms linguists use" are a list to put into a  list at the end of the book (not the end of individual chapters), along with the page numbers where each term is introducted. Would you suggest that we include anything else in the list (e.g. short definitions) to make the list useful to readers? (There will be an index and each of these terms will be in the index.)}
+
+%\showallterms
+
+\showallanswers
+\printbibliography[heading=subbibliography,notkeyword=this]
+\end{document}

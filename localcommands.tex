@@ -1,0 +1,341 @@
+\newcounter{example}[section]
+
+\newenvironment{example}{\ea}{\z}
+
+\newcommand{\guidelineinglight}{\begin{enumerate}\item Guideline 1\end{enumerate}}
+%ADDED BY ARCHANGELI
+\setlist{noitemsep,topsep=0pt}
+\newcommand{\da}[1]{\textcolor{green}{#1}}
+%\newcommand{\tyn}[1]{\textcolor{teal!80!black}{#1}}
+\newcommand{\ilas}[1]{\textcolor{red}{#1}}
+\newcommand{\et}[1]{#1}
+\newcommand{\bg}[1]{\textcolor{green}{#1}}
+\newcommand{\BookTitle}{\textcolor{red}{BookTitle}}
+\newcommand{\GroupName}{Saguaro Group}
+
+\newcommand{\rb}[1]{\textcolor{green}{#1}}
+
+\newcommand{\gv}[1]{\textcolor{magenta}{#1}}
+
+%to use \up{xxx} and \down{xxx} for superscripts and subscripts
+\newcommand{\superscript}[1]{\textsuperscript{#1}}
+\newcommand{\subcript}[1]{\textsubscript{#1}}
+\newcommand{\up}[1]{\textsuperscript{#1}}
+\newcommand{\down}[1]{\textsubscript{#1}}
+
+%So we can say \ipa{X} instead of \textipa{X}
+\newcommand{\ipa}[1]{{\color{pink}{#1}}}
+
+%for example titles so we can control their formatting globally, not locally. Original formatting has them bolded and followed by 2.5mm of vertical space. 
+
+%shorthand for dental consonants
+\newcommand{\dd}{d̪}
+\newcommand{\dl}{l̪}
+\newcommand{\dn}{n̪}
+\newcommand{\dt}{t̪}
+
+%\graphicspath{ {./figures/} }
+
+
+%Color definitions
+\definecolor{lightgray}{gray}{0.95}
+\definecolor{medgray}{gray}{0.75}
+%For colored highlighting
+% \hlc[pink]{hello}
+%\hlc[cyan!50]{hello}
+
+% \newcommand{\hlc}[2][yellow]{{%
+%     \colorlet{foo}{#1}%
+%     \sethlcolor{foo}\hl{#2}}%
+% }
+
+% \newcommand{\gabriela}[1]{\textcolor{pink}{#1}}
+
+
+% \newcommand{\gdlc}[1]{{\textcolor{magenta}{#1}}}
+
+\newcommand{\cclg}{\cellcolor{lightgray}}
+\newcommand{\ccg}{\cellcolor{gray}}
+\newcommand{\ccmg}{\cellcolor{medgray}}
+
+\newcommand{\tcmg}[1]{\textcolor{medgray}{#1}}
+\newcommand{\tcg}[1]{\textcolor{gray}{#1}}
+
+\newcommand{\ccdg}{\cellcolor{gray}}
+
+% \newcommand{\cjr}[1]{\textcolor{purple}{#1}}
+%ADDED BY SAM
+% \newcommand{\slp}[1]{\textcolor{olive}{#1}}
+
+%ADDED BY SASHA
+% \newcommand{\sa}[1]{\textcolor{violet}{#1}}
+
+%ADDED BY JESÚS
+% \newcommand{\jg}[1]{\textcolor{teal}{#1}}
+
+%ADDED BY KEVAN
+% \newcommand{\kj}[1]{\textcolor{cyan}{#1}}
+
+% ADDED BY ALICE
+% \newcommand{\ak}[1]{\textcolor{orange}{#1}}
+
+
+
+\newmdenv[linewidth=.4mm,linecolor=\lsSeriesColor]{puzzlebox}
+\newmdenv[linewidth=.4mm,linecolor=\lsSeriesColor]{trythisbox}
+
+\newmdenv[linewidth=.4mm,linecolor=\lsSeriesColor]{chapterbox}
+\newmdenv[linewidth=.2mm,linecolor=\lsSeriesColor]{topicbox}
+
+\newenvironment{questionbox}[2]{
+    \begin{tblsframedsymbol}{#1}{question}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+
+\newenvironment{answerbox}[2]{%Title is: Exploring my language. Use for challenges that interface with the speakers language.
+    \begin{tblsframedsymbol}{#1}{test}
+    \ifx #2\empty\else
+    {#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+\newenvironment{signbox}[2]{
+    \begin{tblsframedsymbol}{#1}{signlang}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+\newenvironment{storybox}[2]{
+    \begin{tblsframedsymbol}{#1}{people}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+\newenvironment{peoplebox}[2]{%Use this box for descriptions about specific people
+    \begin{tblsframedsymbol}{#1}{people}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+
+
+
+
+\newbox\allfeatures
+\setbox\allfeatures=\vbox{}
+
+ \newenvironment{feature}
+ {%
+   \global\setbox\allfeatures=\vbox\bgroup
+   \unvbox\allfeatures
+ }%
+{%
+  \bigbreak
+  \egroup
+}
+
+ \newcommand{\showallfeatures}{\section*{Phonological features linguists use}\par\unvbox\allfeatures}
+
+ 
+\newmdenv[linewidth=.4mm,linecolor=\lsSeriesColor]{singlebox}
+
+
+\newenvironment{featuresbox}[1]{
+\begin{singlebox}
+{\textsf{\large{\textbf{Features introduced here:}}} 
+{{#1}\begin{feature}{#1}\end{feature}}}
+\end{singlebox} }
+{
+}
+
+
+\newenvironment{refreshbox}[2]{
+\begin{puzzlebox}
+\textcolor{\lsSeriesColor}{\raisebox{-7pt}{\includegraphics{tbls-refresh}}}
+{\textsf{\large{\textbf{#1}}} -- see Chapter {#2}.}
+
+\end{puzzlebox} }
+{
+}
+
+
+
+\newenvironment{mylangbox}[2]{%Title is: Exploring my language. Use for challenges that interface with the speakers language.
+    \begin{tblsframedsymbol}{#1}{pencil}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+
+
+
+
+\newenvironment{miscbox}[2]{
+    \begin{tblsframedsymbol}{#1}{book}
+    \ifx #2\empty\else
+    \textit{#2}\medskip
+    \fi
+}{
+    \end{tblsframedsymbol}
+}
+
+
+
+\newbox\allanswers
+\setbox\allanswers=\vbox{}
+
+\newenvironment{answer}
+{%
+  \global\setbox\allanswers=\vbox\bgroup
+  \unvbox\allanswers
+}%
+{%
+  \bigbreak
+  \egroup
+}
+
+\newcommand{\showallanswers}{\section*{Comprehension Check answers}\par\unvbox\allanswers}
+
+
+
+
+\newcounter{question}[chapter]
+
+\newcommand{\qa}[3][]{
+    \begin{questionbox}{Comprehension Check~\refstepcounter{question} \arabic{question}
+    \label{q:\arabic{chapter}:\arabic{question}}
+    }{#1}
+    #2
+    \end{questionbox}
+
+    \begin{answer}
+    \bigskip
+    % \subsection*{
+    {
+    \bfseries\large\noindent
+    Answer to comprehension check 
+    \ref{q:\arabic{chapter}:\arabic{question}}:
+    }\bigskip 
+    
+    \noindent 
+    #3
+    \end{answer}
+}
+
+
+
+
+
+
+
+\makeatletter
+\let\thetitle\@title
+\let\theauthor\@author
+\makeatother
+
+\newcommand{\togglepaper}[1][0]{
+  \bibliography{../localbibliography}
+  \papernote{\scriptsize\normalfont
+    \theauthor.
+    \titleTemp.
+    To appear in:
+    The Saguaro group (ed.),
+    Indigenous languages of the Americas and their structures: Sounds and gestures
+    Berlin: Language Science Press. [preliminary page numbering]
+  }
+  \pagenumbering{roman}
+  \setcounter{chapter}{#1}
+  \addtocounter{chapter}{-1}
+  \renewcommand{\lsSeries}{tbls}
+}
+
+\newcommand{\printanswer}{
+\medskip
+\ilas{ANSWER. (The answer will be moved to the back of the chapter; it is here for the convenience of writers and editors.}
+\medskip}
+
+\renewcommand{\printanswer}{}
+
+
+
+\newcommand{\textib}[1]{\textit{\hyperbf{#1}}}
+% \renewcommand*{\glstextformat}[1]{\textcolor{blue}{#1}}
+\renewcommand*{\glstextformat}[1]{\textcolor{blue!60!black}{#1}}
+
+
+
+\newcommand{\mainpoint}[1]{\textcolor{black}{#1}}
+\newcommand{\stoppoint}[1]{\textcolor{black}{#1}}
+
+\newcommand{\plan}[1]{\textcolor{black}{#1}}
+
+\newcommand*\rot{\rotatebox[origin=c]{90}}
+
+\newcommand{\introductiontitle}{Introduction}
+
+\newcommand{\soundstitle}{the foundation of oral language}
+\newcommand{\soundstitleshort}{Sounds}
+
+\newcommand{\morphemestitle}{The foundation of word-building}
+\newcommand{\morphemestitleshort}{Morphemes}
+
+\newcommand{\variationtitle}{Different but the same}
+\newcommand{\variationtitleshort}{Variation}
+
+\newcommand{\contrasttitle}{Where sounds meet language}
+\newcommand{\contrasttitleshort}{Contrast}
+
+\newcommand{\syllablestitle}{Putting segments into words}
+\newcommand{\syllablestitleshort}{Syllables}
+
+\newcommand{\distributiontitle}{Where sounds are found in words}
+\newcommand{\distributiontitleshort}{Distribution}
+
+\newcommand{\complementarydistributiontitle}{The same but different}
+\newcommand{\complementarydistributiontitleshort}{Complementary distribution}
+
+\newcommand{\alternationstitle}{Tuning into a language}
+\newcommand{\alternationstitleshort}{Alternations}
+
+\newcommand{\conclusiontitle}{Looking back and going forward}
+\newcommand{\conclusiontitleshort}{Conclusion}
+
+\renewcommand{\lsCollectionPaperCitation}{\relax}
+
+
+
+% \usepackage{chngcntr}
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+\ifbool{lsFloatCounterWithoutChapter}{
+    \renewcommand{\thefigure}{\arabic{figure}}
+    \renewcommand{\thetable}{\arabic{table}}
+    \renewcommand{\theequation}{\arabic{equation}}
+}{}
+
+
+\setcounter{tocdepth}{3}

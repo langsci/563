@@ -1,0 +1,88 @@
+\usepackage{langsci-branding}
+\usepackage{langsci-optional}
+\usepackage{langsci-gb4e}
+\usepackage{langsci-lgr}
+
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily,tabsize=2,breaklines=true}
+
+% add all extra packages you need to load to this file
+
+%ADDED BY ARCHANGELI
+\usepackage{tabularx,multicol}
+\usepackage{url}
+\urlstyle{same}
+\usepackage{ragged2e}
+\usepackage{arydshln} %to allow dashed lines in tables -- columns use : and rows use \hdashline
+\usepackage{multirow}% to allow "merge cell" effects across rows in tables
+\usepackage{array} %for vertical alignment within multirow context
+\usepackage[skins]{tcolorbox}
+\usepackage[shortlabels]{enumitem}% to allow changing label on enumerate to letters, roman numbers, etc. and to change spacing in lists
+\usepackage{longtable} %to allow tables to split across pages
+% \usepackage{tipa}%for IPA symbols where all else fails (esp diacritics)
+\usepackage{langsci-textipa}
+
+%for highlighting & strike out
+\usepackage{soul}
+\usepackage{color}
+
+\usepackage{langsci-tbls}
+\usepackage{cleveref}%for \cref to use when referring to sections
+
+\usepackage{fontspec} %for reversing text with \reflectbox{...}
+
+%\usepackage[colorlinks]{hyperref}
+\hypersetup{
+% linkcolor=blue
+%,citecolor=
+%,filecolor=
+%,urlcolor=
+%,menucolor=
+%,runcolor=
+%,linkbordercolor=
+%,citebordercolor=
+%,filebordercolor=
+%,urlbordercolor=
+%,menubordercolor=
+%,runbordercolor=
+}
+
+\usepackage{tabto}
+
+%\usepackage{pgf-pie} %for pie chart in Ch 6
+
+
+\usepackage[framemethod=default, linewidth=0.4mm]{mdframed}  
+
+\usepackage{lipsum}
+\usepackage{framed}
+
+%There are certain packages that must be loaded before glossaries, if they are required: hyperref, babel, polyglossia, inputenc and fontenc. (You don’t have to load these packages, but if you want them, you must load them before glossaries.)
+\usepackage[toc,acronym]{glossaries}
+
+\renewcommand*{\glossarypreamble}{%
+ Here's how you can use the glossary if you are reading a linked digital copy.
+\begin{enumerate}
+  \item     To get back to the page you started on, click on that page number in the glossary entry. You will be returned to the page where you originally clicked on the entry term.
+  \item     If you want more information in understanding a particular term, click on the page number that is bolded in the glossary entry. This  takes you to the page in the volume where  the concept is most fully discussed (the term is both italicized and blue on that page; click on it to get back to the glossary, and then click on your original page number to get to the page where you started).
+\end{enumerate}
+}
+
+\usepackage{bigdelim}
+\usepackage{stackengine}
+
+\usepackage[titletoc]{appendix}
+
+
+
+\usepackage[edges,linguistics]{forest}
+\usetikzlibrary{positioning}
+\usepackage{subfigure}
+
+\renewcommand{\thesubfigure}{\alph{subfigure}.}
+\makeatletter
+\renewcommand{\p@subfigure}{}
+\renewcommand{\@thesubfigure}{\thesubfigure\hspace{0.5em}}
+\makeatother
+
+\usepackage{langsci-branding}

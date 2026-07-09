@@ -1,0 +1,45 @@
+\glossarysection[\glossarytoctitle]{\glossarytitle}\glossarypreamble
+\begin{theglossary}\glossaryheader
+\glsgroupheading{glssymbols}\relax \glsresetentrylist %
+\glossentry{compl}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{145}}}%
+\glossentry{cpl}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{145}}}%
+\glossentry{du}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{172}}}%
+\glossentry{excl}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{171}}}%
+\glossentry{incl}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{171}}}%
+\glossentry{itrn}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{158}}}%
+\glossentry{pl}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{171}}}%
+\glossentry{pot}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{162}}}%
+\glossentry{prg}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{144}}}%
+\glossentry{prog}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{144}}}%
+\glossentry{sg}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{171}}}\glsgroupskip
+\glsgroupheading{A}\relax \glsresetentrylist %
+\glossentry{APN}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\textib{23}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{124}}}\glsgroupskip
+\glsgroupheading{I}\relax \glsresetentrylist %
+\glossentry{IPA}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsnumberformat{22}\delimN 
+		\setentrycounter[]{page}\textib{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{124}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{196}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{280}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{292}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{431}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{445}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{467}}}\glsgroupskip
+\glsgroupheading{N}\relax \glsresetentrylist %
+\glossentry{NAPA}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\textib{23}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{124}}}%
+\end{theglossary}\glossarypostamble

@@ -1,0 +1,950 @@
+\documentclass[output=paper]{langscibook}
+\author{Diana Archangeli\affiliation{University of Arizona}}
+\abstract{\noabstract}
+
+\title[\variationtitleshort]{\variationtitleshort: \variationtitle}
+
+
+
+
+\IfFileExists{../localcommands.tex}{
+  \addbibresource{../localbibliography.bib}
+  \input{../localpackages}
+  \input{../localcommands}
+  \input{../localhyphenation}
+}{}
+
+\begin{document}
+  \maketitle
+  \label{ch:variation}
+ \largerpage[-1]
+\noindent \textbf{Here's a puzzle.} Mamaindê\il{Mamaindê!variation puzzle|(}\il{Nambiquaran family} and Negarotê\il{Negarotê!variation puzzle|(} are both spoken in southern Amazonia in the Mato Grosso state of Brazil. They are both Northern Nambiquaran languages, and for the most part, speakers of one language understand speakers of the other. Suppose that two Northern Nambiquara speakers meet and, in the course of their conversation, one speaker uses the word [ˈhiuɾiɾu] `tree'. The other might conclude ``Aha – a person from Negarotê land’'.
+
+Or maybe that conversation took place further to the east, in the state of Tocantins, between speakers of the Macro-Je language Karajá\il{Karajá!variation puzzle|(}\il{Macro-Je family}. Someone nearby overhears  one of the speakers say [ɔwɔrʊ] `tree', and immediately decides ``that's a man''.
+
+\begin{puzzlebox}
+{How does a single word tell you about home town or gender?}
+\end{puzzlebox}
+
+The answer is that a specific sequence of sounds can do more than convey the meaning of a word — sounds may differ depending on where a person is from, their gender, their age, and other factors. In the Northern Nambiquaran\il{Nambiquaran family} languages, Negarotê speakers use a \gls{diphthong} [iu] where Mamaindê speakers use a long vowel [iː], so  Negarotê [\tcg{h}{iu}\tcg{ɾiɾu}] and Mamaindê [\tcg{h}{iː}\tcg{ɾiɾu}] both mean `tree'. In Karajá, women and men pronounce some words differently. One difference is that women use the sound [k]; men rarely do: To mean `tree', a woman might say either [{k}\tcg{ɔwɔrʊ}] or [\tcg{ɔwɔrʊ}], while a man says only [\tcg{ɔwɔrʊ}] and never [{k}\tcg{ɔwɔrʊ}]. Here and elsewhere, key sounds are in black text to make them more obvious, and the other sounds  are in gray text, to reduce them as a distraction from the point being made.\footnote{The example from the Northern Nambiquaran languages\il{Nambiquaran family} is from \citet[123]{Eberhard:2009}; we thank Dave Eberhard for checking and improving our discussion of Northern Nambiquara. The example from Karajá is from \citet[131]{Ribeiro:2012}; we thank \name{Eduardo}{Ribeiro} for his help improving this example. Neither source includes a practical orthography (that is, a writing system used by a community for reading and writing), so we give forms only in \gls{International Phonetic Alphabet} (IPA) symbols, showing their pronunciation. See Appendix \ref{Appendix-IPA} for descriptions of IPA symbols, as well as Chapter \ref{ch:signals} for full discussion.} %Nambiquara p. 131 Mamaindê p. 123 NO practical orthography given in either source
+
+The examples from the Northern Nambiquaran\il{Nambiquaran family} languages and from Karajá  illustrate that language forms can be different without having a difference in meaning — the differences provide social information, not information about meaning. The general phenomenon is called \gls{variation}. Variation occurs in all aspects of language — forms (sounds or signs) differ, words differ, sentences differ. Our focus is on variation in form. \il{Karajá!variation puzzle|)}\il{Mamaindê!variation puzzle|)}\il{Negarotê!variation puzzle|)}
+
+Variation is the first major component of a language's unique \gls{phonology}. In this chapter, we explore  three types of variation — dialectal, idiolectal, and free. We discover the beauty of variety within  language and learn the tools used to determine the phonological nature of each example.\medskip
+
+\noindent \textbf{Here's our promise.} After reading this chapter, you will be able to identify and analyze language variation when you come across it, determine whether it is a general pattern and if so, determine the properties. These skills are valuable — we use the same tools in Chapters \ref{ch:syllables}—\ref{ch:alternations}. Additionally, language workers can use their analysis to better explain variation in their language to students and other community members and  to inform decisions about ways to present their language in written form. 
+
+\medskip
+
+\noindent \plan{\textbf{Here's our plan.} }  We have three goals with this chapter. The first is to show that variation is everywhere and that it takes many different forms.  Next is to explain analytic tools for understanding patterns of variation in the sounds of a language. The last is to demonstrate that the analytic skills introduced here can be used to identify the phonological and phonetic properties of variation, regardless of the type of variation. These are very useful skills — we use the same basic steps throughout the book to  understand other types of sound patterns. 
+
+Here are more details about each section to help you  choose which ones are most important to you right now.
+
+\begin{enumerate}
+\item We begin with  \gls{dialectal variation}, in Section \ref{sec:dialectal-variation}. Dialectal variation distinguishes groups within a language community: Distinct groups speak different \glspl{dialect}. This section introduces the basic analytic steps for understanding a phonological pattern, making an explicit statement about that pattern, and testing that statement to make sure you've got everything right. \end{enumerate}
+
+The skills introduced in Section \ref{sec:dialectal-variation} are invoked throughout the remaining chapters in this book. We encourage you to read through the end of Section \ref{sec:dialectal-variation}, if you want to understand the analytic methods used to determine phonological patterns, whether they are the patterns of  dialectal variation, alternation, or something else. 
+
+\begin{enumerate}[resume]
+\item We next turn to \gls{idiolectal variation}, in Section \ref{sec:idiolectal-variation}. Idiolectal variation distinguishes individuals from each other; we each have our own \gls{idiolect}.  
+\item The final type of variation is \gls{free variation}, in Section \ref{sec:free-variation}. There may be  two different productions for the same form, used pretty much interchangeably. Free variation may mark a dialect or an idiolect.  
+\item The chapter concludes in Section \ref{sec:discussion-variation}. We expand on our answer to the chapter puzzle, including a summary of the analytic steps in Figure \ref{ex:variation-statements}. We also answer the question of where the many varieties come from, and we explore several different ways that knowledge about language variation is valuable for language workers.
+\end{enumerate}
+
+\begin{miscbox}{How speakers refer to  Mamaindê and Negarotê}{}
+
+Speakers of the language known as   Mamaindê\il{Mamaindê} call themselves [mamãint͡ʃiɾu]. If they refer to their language (which is not that often) they might say either [mamãint͡ʃiɾu nahaiʔɡiɾu] `the Mamaindê, their speech' or simply and more commonly [nũsa haiʔɡiɾu] `our speech'. The name Mamaindê is used by outsiders for both the people and their language; it is a pronunciation based on the word [mamãint͡ʃiɾu].
+
+Similarly, the language known by outsiders as Negarotê\il{Negarotê} gets its name from the term [naɡadoʔtʰu], which refers to the ethnic group. Reference to the language is either [naɡadoʔtʰu nahaiʔɡiɾu] `the Negarotê, their speech', or the more commonly used  [nũsa haiʔɡiɾu] `our speech'.
+
+This information was given to us by Dave Eberhard.
+\end{miscbox}
+
+\newpage
+\section{Introduction: What is variation?}\label{sec:variation-intro}
+\largerpage[2]
+{\Gls{variation}}\is{variation} in a linguistic context simply refers to different ways of producing language to mean the same thing. While differences can be found in the words used and in sentence structures, in this chapter we focus on differences in the sounds  themselves. Variation shows up  both within the speech of a community of speakers and in the speech of a single speaker.
+ 
+ \textit{\Gls[format=textib]{variation}}  (more specifically \textit{\gls[format=textib]{language variation}}) is a characteristic of human language. It describes the situation in which multiple different forms express the same meaning in different contexts according to factors outside of language directly, such as geography, social class, gender, etc. 
+ 
+\textit{\Gls[format=textib]{variety}}\is{variety} is  a general term for any distinctive form of a language or linguistic expression. For instance, a \gls{dialect} is any {variety} of a language spoken by a group of people that is different from other {varieties} of the same language. An \gls{idiolect} is the {variety} of a language that is spoken by an individual.
+
+  A \textit{\gls[format=textib]{variant}}\is{variant} is one of many  different ways to say the same word. It can be a single sound, or a word, and so on. For example, in Yauyos Quechua (Section \ref{sec:Yauyos Quechua}),\il{Yauyos Quechua!variation in liquids}\is{variation!in Yauyos Quechua} there are two liquid sounds, [l] and [ɾ], that are dialectal {variants}. Because [l] and [ɾ] are variants in this language, the forms [walmi] and [waɾmi] are {variants} of the same word, meaning `woman'.
+
+  \begin{storybox}{Variation in different O'otham communities}{\name{Angela}{Hughes}, O'otham}
+
+  
+O'otham is a Uto-Aztecan language.\il{Uto-Aztecan family}
+
+\is{variation!in O'otham|(}\il{O'otham!variation|(}``I was born and raised on the Gila River Indian Community (GRIC) in the Village of Santa Cruz. Our village is at the foothills of Sierra Estrella Mountains approximately fifteen miles south of Phoenix. For as far back as I can recall I have heard my family refer to us, our relatives, friends and any other persons who came to visit us from many surrounding O'otham areas as ``O'otham''. I remember relatives visiting or people coming to trade with my father. My father was a farmer and always had dried goods, hay, seasonal vegetables, desert harvest goods, and also livestock to sell or trade. When the visitors would leave he would mention who they were and where they came from. When these visits occurred I learned that there are O’otham but from a specific area and location.\hfill  \citet[8]{Hughes:2016}
+  
+\newpage
+The speech may differ from district to district or from village to village and in some cases neighbor to neighbor.
+
+  This came to my attention at a very early age when I heard my father talk about the sound of our neighbors' pronunciations. My father called it the \textit{O'oks chuchul ñeok} — the `old hens' talk. Our neighbors' talk is with sounds coming from a rounded mouth form with tongue resting making a nasal `pohk, pohk' similar to the sound of hens clucking. I heard the speech of relatives who came to visit from different village on Gila River, all with their own distinct sounds such as elongated words or speech that was very slow...
+As time progressed I heard other variations, from the \mbox{(S-)Onk}, Ak-chin and Tohono O'otham tribes.
+
+The variations of the way we speak are prominent in the O'otham language but there is also different ways of saying words. The words below are examples of certain words are pronounced in my village and how they are said... When I first heard the words as a child, I thought that the person was saying these words incorrectly.\smallskip
+
+\begin{tabular}{lll lll}
+Kwiva Ki:kam &other (village)\\
+chipk   &chikp&`work' \\
+hekapsh &hekachp &`quickly'\\
+vevkam &vevgam or vevam &`seven'\smallskip
+\end{tabular}
+
+  As time evolved I heard the variations from the Tribes of (S-)Onk, Ak-chin and Tohono O'otham. The Tohono O'odham ñeok is considerably difficult to understand because of differences in phonetics. Sometimes the words were completely different from Akimel O'otham especially with Ak Chin and Tohono O'odham.''\il{O'otham!variation|)}\is{variation!in O'otham|)}
+
+  \flushright{\citet[19-20]{Hughes:2016}}
+      
+  \end{storybox}
+
+
+ \section{Dialectal variation} \label{sec:dialectal-variation}
+
+ There are times when we meet a person and, from the moment the conversation begins, we have a good idea about some aspect of that person's life — perhaps where they grew up or something about their social community,  based simply on the way they produce their language. We know the same language, yet there are differences, and those differences identify each of us as a member of a particular community. These differences stem from \textit{\gls[format=textib]{dialectal variation}},\is{dialect} showing that we come from different communities despite knowing ``the same'' language. We say that these groups speak different {\glspl{dialect}} of the same language.
+
+ Dialect membership is reflected in our choice of words and grammatical structures, and it is also reflected in the way certain words are produced.
+
+Non-linguistic use of the word \textit{dialect}\is{dialect!non-linguistic use} can lead to confusion. For example, to emphasize shared history or shared culture between two communities, we may talk about the languages as ``dialects of one language'' even though the people cannot understand each other's speech. On the other hand, to emphasize differences between communities, we may say that the communities ``speak different languages'', even though there is no difficulty in understanding each other's speech.
+
+The term {dialect} has also been used to refer disparagingly to some people's language, as if the language that they speak is not really a language. 
+
+In this work, we use \textit{\gls[format=textib]{dialect}}  as linguists use the term, with no negative connotations — meaning simply the collection of words and grammar rules shared by a group of speakers of a particular language community. Given this definition, everyone who speaks a language also speaks a dialect. 
+
+\subsection{`Standard language'}
+
+When people talk about dialects, they may say something like  ``those people speak a dialect of the standard language''. Typically, a language has different varieties; sometimes one of these is thought of as the ``standard language''. This raises the question —  what is a \textit{\gls[format=textib]{standard language}}?\is{standard language|(}\is{dialect!vs. standard language}
+
+We start answering this by addressing what the standard language is not. It is not ``the most linguistically advanced form of the language''. Each variety of a language has linguistic legitimacy — viewing the standard language as the  one and only ``legitimate'' form of the language is a social or political statement, not a linguistic evaluation. ``Non-standard variants'' are not linguistically defective; they simply follow different rules.   
+
+Functionally, in many societies there is a variant of the language that is taught in community schools and to non-native speakers in language classes. This variant may be called the ``standard language''.  
+
+Dialectally, with many languages there is a regional variety that is thought of as the prototype for that language, the ``standard language''. 
+     
+Politically,  the variety spoken by the more privileged and powerful groups or communities is viewed as the ``standard language''. 
+
+Intentionally,  the ``standard language'' can be the result of deliberate language engineering, often carried out by a governmental organization. The process is known as \textit{\gls[format=textib]{standardization}}.\is{standardization}\is{standard language|)} {Standardization supports language revitalization by enabling the development of shared written materials, such as books and dictionaries, rather than requiring separate resources for each linguistic variety. It also encourages the use of a consistent written form for distributing information in the language.}
+
+\is{standardization!in Quechua}\il{Quechua!standardization}As an example of standardization, Dirección Nacional de Educación Indígena Intercultural Bilingüe (DINEIIB, the National Directorate of Bilingual Indigenous Intercultural Education) in Ecuador is responsible for standardizing Ecuadorian Quechua.\il{Ecuadorian Quechua}\il{Quechua family} The language planners identify words of Spanish origin that are  used in Quechua and replace them with a word from some regional Quechua variety or with a new Quechua-like word (a \textit{\gls[format=textib]{neologism}}).\is{neologism} (A word in one language that originated in another language is called a \textit{\gls[format=textib]{loanword}}. The act of doing this is called \textit{\gls[format=textib]{borrowing}}, so you will also see loan words referred to as borrowed words.) The goal is to facilitate the development of Ecuadorian Quechua and promote bilingual education for Indigenous people. However, standardized Quechua differs from the language used by many Quechua speakers on an everyday basis (\citet{King:2007}) because each speaker speaks the dialect of their community.
+
+\begin{storybox}{Standardization and variation in Otomi}{\name{Gabriela}{De la Cruz Sánchez}, Otomi}
+
+\noindent \is{standardization!in Otomi|(}\il{Otomi!standardization|(}
+    Standardization can influence linguistic attitudes and impact strategies aimed at revitalizing and promoting language use. That’s the case of Otomi, an Indigenous language spoken across eight states in Mexico, with multiple regional varieties. These varieties differ at all linguistic levels, and some are better documented than others.
+    
+A few years ago, Otomi-language textbooks were distributed in Indigenous primary schools in the State of Mexico. Teachers—either speakers of Otomi or Indigenous educators—were assigned to promote the language in these schools. However, the program was eventually discontinued, largely because students and teachers struggled with dialectal differences. In many cases, the materials were not understandable, and the teachers were unprepared to address dialectal differences. As a result, efforts to promote the language and culture often devolved into singing songs that didn’t always resonate with local elders, or performing dances in traditional clothing without deeper engagement.
+
+The dispersion of Otomi across varied environments—from arid deserts to humid regions—limits contact among speakers of different varieties. Additionally, the unequal availability of resources among different groups has hindered the understanding of the various language varieties, making the standardization process even more difficult. Discussions with scholars and politicians have proven insufficient without the direct involvement of speakers themselves. To achieve meaningful progress, it is essential to include local surveys, scholars from the region, and genuine community participation to foster a sense of ownership and pride in the language.\is{standardization!in Otomi|)}\il{Otomi!standardization|)}
+\end{storybox}
+
+
+In the remainder of this section, we present three examples to illustrate some of the ways that the production of words mark different dialects. We use specific analytic steps to determine the general patterns of variation identifying each dialect. These analytic steps can be used with any language, to clarify our understanding of dialectal differences (and other types of sound differences). Our first example shows variation in the \glspl{liquid}, [l] and [ɾ], in different dialects of Yauyos Quechua,\il{Yauyos Quechua!liquid variation|(} \is{variation!in Yauyos Quechua|(} a member of the Quechua family.\il{Quechua family}
+
+\subsection{Yauyos Quechua [l]∼[ɾ]}\label{sec:Yauyos Quechua}
+
+\largerpage
+Suppose you were trying to learn Quechua in the Yauyos province of Peru. You ask one person how to say `woman' and you're told to say [\tcg{wa}{l}\tcg{mi}]. Another person says you should say [\tcg{wa}{ɾ}\tcg{mi}]. Even though these words sound different, both are correct: The different ways of saying these words are used by speakers from different parts of the province.
+
+\begin{miscbox}{A note on Quechua}{}
+    
+Quechua is spoken in many parts of South America. Yauyos Quechua is spoken in  the Peruvian Andes. Our source is \citet{Shimelman:2017}. Shimelman's book describes the language spoken in the southern districts of the Yauyos province (hence the name Yauyos Quechua), which divides into five dialect groups, Apurí-Madeán-Viñac, Azángaro-Chocos-Huangáscar, Cacra-Hongos, Lincha-Tana and Liscay-San Pedro. 
+
+Our main discussion contrasts the speech from Cacra-Hongos with that from other regions. \citet[28]{Shimelman:2017} states ``I have chosen an orthography...'' — apparently, the writing system found in Shimelman's work is not community based, but rather is used as a convenience for the author. We convert Shimelman's system to IPA in accordance with the system Shimelman has set up. We are grateful to Aviva Shimelman for looking over our discussion of Yayos Quechua, and confirming that our conversion is on target. Aviva also told us that speakers will sometimes call their language \textit{shimi} `tongue, language' or \textit{Quechua} or \textit{lengue} when speaking Spanish.
+\end{miscbox}
+
+\subsubsection{Two regional dialects in Yauyos Quechua}\label{sec:var-Y-Quechua-l-r}
+
+Speakers from the Cacra-Hongos area are distinguished from speakers of the other Yauyos Quechua dialects in part because in Cacra-Hongos, speakers use the \gls{lateral} [l], where speakers of the other dialects use the \gls{tap} [ɾ], e.g. \textit{\tcg{ka}{l}\tcg{a:}} [\tcg{ka}l\tcg{aː}] vs. \textit{\tcg{ka}{r}\tcg{a:}} [\tcg{ka}ɾ\tcg{aː}] `I was'; \textit{{l}\tcg{una}} [l\tcg{una}] vs. \textit{{r}\tcg{una}}  [ɾ\tcg{una}] `person'; the second word in each pair is from the  Apurí-Madeán-Viñac dialect. %examples on pp 36, 118, 103, 43 respectively 
+
+The sounds that vary between these dialects are [l] and [ɾ]; both are in the \gls{natural class} called \glspl{liquid}, introduced in Chapter \ref{ch:signals} Section \ref{sec:liquids} which explains that the two liquids  are distinguished from each other by  tongue movement.
+
+As is often the case with languages, the [l]$\sim$[ɾ] dialect variation is not absolute: There are some words where even speakers of the Cacra-Hongos dialect use [ɾ]. Examples include   \textit{\tcg{uya}{r}\tcg{i:chu}} [\tcg{uja}ɾ\tcg{iːcu}] `I don't hear', \textit{\tcg{uya}{r}\tcg{ila:}} [\tcg{uja}ɾ\tcg{ilaː}] `I heard it', and \textit{{r}\tcg{igakuq}} [ɾ\tcg{iɡakoq}] `those who water/irrigate'. There are also words with [l] in all dialects, such as \textit{{l}\tcg{aqatu}} [l\tcg{aqatu}] `slug', \textit{{l}\tcg{ashta}} [l\tcg{aʃta}] `snow', and \textit{\tcg{a}{l}\tcg{paka}} [\tcg{a}l\tcg{paka}] `alpaca'.  %p. 23.
+There is no regular pattern: Usually, Cacra-Hongos [l] corresponds to [ɾ] in the other dialects, but there are some words  where [l] corresponds to [l] in all dialects and others where [ɾ] corresponds to [ɾ] in all dialects.  
+
+\begin{miscbox}{Writing in Yauyos Quechua}{}
+
+\is{orthography!in Yauyos Quechua}\il{Yauyos Quechua!orthography}You may remember that we use italics to show the spelling of words, like \textit{warmi} `woman', and  we put words in square brackets, like [wa{ɾ}mi] to show the pronunciation in symbols from the \gls{IPA}.\is{orthography!phonetic} Shimelman's way of writing these Quechua dialects is a \textit{\gls[format=textib]{phonetic writing system}} because the letter used for writing either the [l] or the [ɾ] reflects the sound that is used by speakers. For the Cacra-Hongos dialect, Shimelman  uses the letter \textit{l} in these words, where for the other dialects, she uses the letter \textit{r}. When there is a direct relation between the sound and its written form, the system is called a phonetic writing system.
+
+Phonetic writing systems make it easier for speakers to learn to read and write a language. The cost of this strategy is that writing in one dialect looks different from writing in another dialect: \textit{warmi} `woman' does not look like \textit{walmi} `woman'. With phonetic writing systems, as the sound differences between two dialects increase, so too do the differences between the written word in one dialect and its pronunciation in the other.  \end{miscbox}
+
+\qa{Suppose you are listening to two women in Yauyos speaking together. Here are some words that each one says:\\
+\begin{tabular}{ll ll lll}
+  \multicolumn{3}{c}{one woman says...}  &\multicolumn{3}{c}{the other woman says...} &gloss\\
+  &\textit{limpu}&{[limpu]}&&\textit{limpu}&[limpu] &`all'\\% CH p. 157 other p. 188
+  &\textit{paqarin}&{[paqaɾin]}&&\textit{paqarin}&[paqaɾin]&`tomorrow'\\%CH 295 other 300
+  &\textit{kilu}&{[kilu]}  &&\textit{kiru}&[kiɾu] &`tooth'\\%CH 74 other 21
+\end{tabular}\\
+Why is it more likely that the first woman is from Cacra-Hongos?
+}
+
+\begin{answerbox}{Here's our answer}{}
+
+The first woman is more likely to be from Cacra-Hongos because she says [kilu] while the second woman says [kiɾu] for `tooth'. As we have seen, in Cacra-Hongos, [l] typically corresponds to [ɾ] in other dialects. 
+
+The other words are all said the same way by both women so they do not give any clues. Remember that  [ɾ] is sometimes  found in the Cacra-Hongos dialect, even though [l] is often used in the dialect of Cacra-Hongos where [ɾ] is used in other dialects.\il{Yauyos Quechua!liquid variation|(}\is{variation!in Yauyos Quechua|)}
+\end{answerbox}
+
+\subsection{Two dialects in Kashibo-Kakataibo} \label{sec:kashibo-kakataibo-dialects}
+
+In our next example of dialectal variation, the pattern is quite interesting because there are two sets of variant sounds and the variation is consistent, but it occurs only in the middle of words.\is{variation!in Kashibo-Kakataibo|(}\il{Kashibo-Kakataibo!variation|(} The example comes from  dialects of Kashibo-Kakataibo, spoken in Peru; Kashibo-Kakataibo is sometimes identified as Cashibo.\il{Cashibo|see {Kashibo-Kakataibo}} With Kashibo-Kakataibo, we slowly work through the analytic steps   to take when you suspect there may be dialectal variation and you want to be sure that you understand the full pattern.\il{Pano-Tacanan family}\footnote{Kashibo-Kakataibo is in the Pano-Tacanan language family, spoken in the Ucayali province in Peru. We used the freely-available copy of the dissertation (\citealt{Zariquiey:2011}) as our source. The dissertation was later published as \citet{Zariquiey:2018}. We thank \name{Roberto}{Zariquiey} for taking the time to check our understanding of the Kashibo-Kakataibo languages. This checking was very important because some of the IPA forms shown here are created from the practical orthography based on the correspondences shown in \citet{Zariquiey:2011}; we did this with the words that were not given in IPA in the published works. }
+
+\subsubsection{The Kashibo-Kakataibo puzzle}\label{sec:var-KK-k-g}
+
+Imagine yourself in the situation where you hear two people pronounce the same word differently. For instance, one speaker of Kashibo-Kakataibo, might say [{pʊ́}k{ʊ}] while the other says [{pʊ́}ɡ{ʊ}]. You repeat these words aloud (yes, do it!) because you expect people to use the same word to mean the same thing, so you are a little surprised. 
+
+\begin{trythisbox}
+    \textit{Try this.} Say the two words aloud, [\tcg{pʊ́}k\tcg{ʊ}] and [\tcg{pʊ́}ɡ\tcg{ʊ}]. Listen for the difference; feel the difference as you say the two words.
+\end{trythisbox}
+
+Saying the words aloud may help you realize that these speakers almost use the same word: [\tcg{pʊ́}k\tcg{ʊ}] and [\tcg{pʊ́}ɡ\tcg{ʊ}] differ only by one sound, [k] or [ɡ]. And these two sounds differ only by one feature, \gls{[voice]}. Otherwise, both are in the sound class of \gls{dorsal} \gls{stop}: [k] is a \gls{voiceless} dorsal stop and [ɡ] is a \gls{voiced} dorsal stop. (As a reminder, we discussed features in Chapter \ref{ch:signals}, the glossary has a definition of [voice] as well as of other features, and  Appendix \ref{Appendix-distinctive-features} gives a list of segments and their features.)
+
+Imagine that you also know that the person who used [k]  comes from Yamina, along the Lower Aguaytía River, and the person who used [ɡ] from Sinchi Roca, along the San Alejandro River.
+
+The meeting of  a linguistic difference (sound) and a societal difference (place) raises the question of whether the differences are connected: Is using [k] or [ɡ] an indicator of the community you are from? It also raises the question of whether the choice between [k] and [ɡ] is the only dialectal difference. In this section, we go through the analytic steps that will answer these questions.
+
+
+\subsubsection{Is there a dialectal difference?}
+The [k]$\sim$[ɡ] question  identifies a \textit{potential} dialectal pattern. 
+
+\ea \et{Notice a difference!}
+
+\begin{tabular}{llllll}
+location difference&\multicolumn{2}{l}{Lower Aguaytía}&\multicolumn{2}{l}{San Alejandro}&gloss  \\
+  linguistic difference   &\textit{púku}  &[\tcg{pʊ́}{k}\tcg{ʊ}]   &\textit{púku}&[\tcg{pʊ́}{ɡ}\tcg{ʊ}]&`belly'\\
+\end{tabular}
+\z
+
+\is{variation!analysis|(}\is{analysis!strategies|(}\is{analysis!variation|(}We want to determine whether this is a single odd word, so we ask \textit{Are there more words with the [k]$\sim$[ɡ] relation?} We also want to know whether this is limited to one of the individuals we consulted, so we ask \textit{Does the use of [k] or [ɡ] align with the speaker's home town?} To answer these questions, we talk to more people from each community and we collect more words, marking down the pronunciation of each word and where the speaker is from.
+
+In this case, we do find more words with this pattern. Some of them are listed in (\ref{ex:kashibo-kakataibo_extend-k-g}). The sounds we are focusing on, [k] and [ɡ], are in normal black text, while other symbols are gray.
+
+\protectedex{
+\ea \et{Are there more examples? Yes — here are two more} \label{ex:kashibo-kakataibo_extend-k-g} 
+
+\begin{tabular}{llllll ll}
+     &\multicolumn{2}{l}{Lower Aguaytía}&\multicolumn{2}{l}{San Alejandro}&gloss \\
+a.  &\textit{chúkuma} &[\tcg{t͡ʃu}{k}\tcg{úma}]		&\textit{chúkuma} &[\tcg{t͡ʃu}{ɡ}\tcg{úma}] &`small'\\%792, orthography p. 342
+b.  &\textit{nipákëte} &[\tcg{nipá}{k}\tcg{ɨtɨ}]   		&\textit{nipákëte} &[\tcg{nipá}{ɡ}\tcg{ɨtɨ}]  &`fall, drop'\\%781 orthog p. 406
+\end{tabular}
+\z}
+
+We keep track in our list of the home town of the speakers, and we find that speakers from  Lower Agaytía   use [k] where speakers from  San Alejandro  use [ɡ]. We conclude that the sound difference and the societal difference align. 
+
+From this preliminary work, we see that the use of [k] or [ɡ]  appears to be a dialectal difference, and shows which community a speaker is from. We make a preliminary conclusion; two versions are given in (\ref{ex:variation-velars-prelim}). The first, in (\ref{ex:variation-velars-prelim}a), is stated in terms of the segments involved, [k] and [ɡ]. The second, in (\ref{ex:variation-velars-prelim}b), is stated in terms of the features involved, voiceless and voiced dorsal stops. We return to this difference shortly.
+
+\protectedex{\ea \et{First statement of variation for Lower Aquaytía and San Alejandro plain dorsal stops} \label{ex:variation-velars-prelim}
+
+\begin{tabular}{lp{4in}}
+     a.&\textit{In terms of segments} \\
+     &San Alejandro [ɡ] corresponds to Lower Aguaytía [k]. \smallskip\\
+     b.&\textit{In terms of features} \\
+     &Voiced dorsal stops in San Alejandro correspond to voiceless ones  in Lower Aguaytía.
+\end{tabular}
+\z}
+
+\subsubsection{What is the dialect difference with dorsal stops?}
+Our next step is to identify the phonetic  properties that mark the difference between the dialectal variants. In this case, we ask \textit{What property  distinguishes [k] from [ɡ]?}\label{ref:signals-voice}
+
+Reviewing Chapter \ref{ch:signals} again, we see that [k] and [ɡ]  are both dorsal stops, and that [k] is voiceless while [ɡ] is voiced: The two sounds differ only in voicing.  
+
+At this point, we no longer simply suspect that there is a  a dialectal pattern. We have found more instances of the same pattern and have analyzed the sounds to know that the pattern involves voicing of dorsal stops. We modify our preliminary conclusion: Lower Aguaytía  voiceless dorsal stop [k] and San Alejandro voiced dorsal stop [ɡ] correspond to each other. (We could also refer to voiceless and voiced dorsals, instead of voiceless and voiced dorsal stops. Since all dorsals are stops in Kashibo-Kakataibo, both ways of referring to the relevant sounds are correct.)
+
+Our next question is whether [k] and [ɡ] are the only sounds that differ between the two dialects, or whether they are examples of a larger pattern.
+
+\subsubsection{Is there a larger pattern?} \label{sec:var-KK-larger-pattern}
+
+Now that we are pretty sure that we've found a dialectal difference, our next step is to check whether that difference is simply between [k] and [ɡ], or whether the [k]$\sim$[ɡ] difference is part of a larger general pattern. Linguistic tools give us a rational way to make this determination.
+
+The goal is to find out whether sounds that are similar to [k] and [ɡ] have the same pattern. To do this, we look at the phonetic properties of [k] and [ɡ]. (This is why Chapter \ref{ch:signals} is included.) The back (dorsum) of the tongue makes contact with the velum for [k] and [ɡ], so they are dorsal  sounds, due to dorsal constriction at the velum. Complete closure is made with the tongue, stopping the air,  so they are {stops}. Putting both facts together, we can say that [k] and [ɡ]  are {dorsal stops}, characterized by the features [dorsal, -continuant].
+ 
+These two properties are independent: There can be other dorsal sounds and there can be other stop sounds. To determine whether the dialectal pattern extends beyond [k] and [ɡ], we consider whether it extends to all stops, and whether it extends to all dorsals. Let's look at stops first.
+
+\paragraph{What about other stops?} When collecting words to create lists like (\ref{ex:kashibo-kakataibo_extend-k-g}), speakers are likely to produce words with the other stops in Kashibo-Kakataibo — labial and coronal stops.  The words in (\ref{ex:Kashibo-Kakataibo_p}) both have a \gls{labial} stop. Labial stops are made with lip closure (Chapter \ref{ch:signals}, Section \ref{sec:labial}); in general, a labial stop can be either voiceless [p] or voiced [b] — is this the case in Kashibo-Kakataibo? Read the words in (\ref{ex:Kashibo-Kakataibo_p}) out loud. Do you hear [p]? Do you hear [b]?
+
+\protectedex{
+\ea \et{Labial  stops: We only hear [p]}\label{ex:Kashibo-Kakataibo_p}
+
+\begin{tabular}{lllllll ll}
+     &   &&Lower&{San}&gloss\\
+    &    &&Aguatía&Alejandro\\
+a. &initial &\textit{pëchi}    &[p\tcg{ɨ́t͡ʃi}]      &[p\tcg{ɨ́t͡ʃi}]  &`wing' \\%773 orthography 540 
+ b. &between vowels
+        &\textit{chimápu}    &[\tcg{t͡ʃimá}p\tcg{u}] &[\tcg{t͡ʃimá}p\tcg{u}] &`ashes'\\%775 (no orthography found)
+\end{tabular}
+\z }
+
+We hope you noticed that we only find [p] in these words, whether the sound is at the beginning of the word or in the middle of the word. This remains true even as more words in Kashibo-Kakataibo are collected.
+
+The next set, in (\ref{ex:Kashibo-Kakataibo_t}), illustrates words with coronal stops. These are sounds made with the front (corona) of the tongue with closure near the alveolar ridge (Chapter \ref{ch:signals} Section \ref{sec:coronal}). In general, a coronal stop can be either voiceless [t] or voiced [d]. 
+
+\begin{trythisbox}
+    \textit{Try this.} Read the words in  (\ref{ex:Kashibo-Kakataibo_t}) aloud, listening for both [t] and [d]. Do you hear them both? \label{ref:signals-labial-coronal}
+\end{trythisbox} 
+
+\protectedex{
+\ea \et{Coronal stops: We only hear [t]}\label{ex:Kashibo-Kakataibo_t}
+
+\begin{tabular}{lllllllll}
+        &&&{Lower }&{San }&gloss  \\ 
+        &&&Aguaytía&Alejandro\\
+    a.  &initial&\textit{táë}&[t\tcg{áɨ}]    &[t\tcg{áɨ}]    &`foot' \\%772 orthography 203
+       b.     &between vowels
+        &\textit{nëte}&[\tcg{nɨ́}t\tcg{ɨ}]  &[\tcg{nɨ́}t\tcg{ɨ}]   &`day, daytime'\\%778 orthography 747
+
+\end{tabular}
+\z }
+
+We hope you noticed that speakers of these two dialects only use the voiceless [t] in these words; they do not use the voiced [d]. As more words in the language are collected, this general statement holds true: Speakers use [t] and don't use [d].
+
+When we compare the same word as said by a speaker from Lower Aguaytía with the pronunciation by a speaker from San Alejandro, we find that [p] corresponds to [p] and [t] corresponds to [t]. The words are chosen to show that this is true whether the stop is (a) at the beginning of a word or (b) in the middle of a word. We conclude that it doesn't matter where a speaker of Kashibo-Kakataibo lives: Speakers use [p]  and [t], not [b] and [d].
+
+
+\paragraph{What about other dorsals?} Many languages have only one set of dorsals, the dorsal stops [k], [ɡ]. Some also have dorsal fricatives, [x], [ɣ]. And some have dorsal stops with secondary articulation, such as [kʷ] with labial articulation, [kʲ] with palatal articulation,  or [k\up{ʔ}] with glottal articulation. (In Chapter \ref{ch:signals} Section \ref{sec:2ndary-articulation}, you can find more explanation of secondary articulation.)
+
+The Kashibo-Kakataibo language has dorsal stops with a secondary labial articulation — the lips are rounded as the stop is pronounced. Do we find a dialectal difference in voicing,  [kʷ]$\sim$[ɡʷ]?
+
+Again to answer this question, we must find more words. As we can see from the examples in (\ref{ex:Kashibo-Kakataibo_labial-velars}), there is a [kʷ]$\sim$[ɡʷ] difference, just like the [k]$\sim$[ɡ] difference that we started with. The words in (\ref{ex:Kashibo-Kakataibo_labial-velars}) show that speakers from Lower Aguaytía use [k], [kʷ] while speakers from San Alejandro use [ɡ], [ɡʷ] respectively. 
+
+\protectedex{\ea \et{Labialized dorsal stops: [kʷ] vs.  [ɡʷ]}\label{ex:Kashibo-Kakataibo_labial-velars}
+
+\begin{tabular}{llllll}
+        &{Lower }&{San }&gloss  \\  
+        &Aguaytía&Alejandro\\
+    \textit{tákwa}&[\tcg{tá}kʷ\tcg{a}]     &[\tcg{tá}ɡʷ\tcg{a}]  &`liver'\\%773 orthography p 77
+   \textit{rakwëti} &[\tcg{ɾa}kʷ\tcg{ɨ́ti}]   &[\tcg{ɾa}ɡʷ\tcg{ɨ́ti}]    &`fear (verb)'\\%783 orthography 365
+\end{tabular}
+\z }
+
+Do we need to  improve  our preliminary conclusion from (\ref{ex:variation-velars-prelim})? Interestingly, if we stated the correspondences in terms of segments (\ref{ex:variation-velars-prelim}a), we must change our statement as shown in (\ref{ex:variation-velars-take-2}). The original statement listed only [k] and [ɡ]; we need to revise it to include [kʷ] and  [ɡʷ]; the addition is italicized in  (\ref{ex:variation-velars-take-2}).
+
+\protectedex{\ea \et{Second statement of variation for Lower Aquaytía and San Alejandro, in terms of segments} \label{ex:variation-velars-take-2}
+
+     San Alejandro [ɡ] corresponds to Lower Aguaytía [k] \textit{and San Alejandro [ɡʷ] corresponds to Lower Aguaytía [kʷ]}. 
+\z} 
+
+However, if we chose to make our statement in terms of features as in (\ref{ex:variation-velars-prelim}b), no change is required. Dorsal stops include the voiceless [k], [kʷ] and the voiced [ɡ], [ɡʷ]. We repeat (\ref{ex:variation-velars-prelim}b) in (\ref{ex:variation-velars-prelim-b-repeated}).
+
+\protectedex{\ea \et{Second statement of variation for Lower Aquaytía and San Alejandro, in terms of features} \label{ex:variation-velars-prelim-b-repeated}
+
+Voiced dorsal stops in San Alejandro correspond to voiceless ones  in Lower Aguaytía.
+\z}
+
+This is a major advantage of working with features: Patterns are often expressed more simply than if we list all the segments involved, so no change is necessary when we discover the pattern extends to other segments of the same class.
+
+With all of this discussion, you might think we have finished our analysis but in fact there is one last point to check before deciding that the pattern is fully understood: Does it matter where the dorsal is located in a word?
+
+\subsubsection{Does the location in the word matter?}\label{sec:var-KK-location}
+
+The examples showing  the [k]$\sim$[ɡ] pattern in (\ref{ex:kashibo-kakataibo_extend-k-g}) and showing the [kʷ]$\sim$[ɡʷ] pattern in (\ref{ex:Kashibo-Kakataibo_labial-velars}) only show dorsals in the middle of words (\gls{word-medial} position). Does the same pattern occur at the beginning of words (\gls{word-initial} position)? 
+
+We give two figures, one with words that begin with a plain dorsal [k] or [ɡ], (\ref{ex:Kashibo-Kakataibo-initial-k}), and the other with words that begin with a labialized dorsal [kʷ] or [ɡʷ], (\ref{ex:Kashibo-Kakataibo-initial-kw}).
+
+\begin{trythisbox}
+    \textit{Try this.} The words with initial plain dorsal stops are in (\ref{ex:Kashibo-Kakataibo-initial-k}). Read these aloud, listening for [k] and for [ɡ].
+\end{trythisbox} 
+
+When you read the words aloud, you probably will notice that all words begin with a dorsal stop. Do these these dorsal stops follow our general pattern, voiceless for speakers in Lower Aguaytía and voiced for speakers in San Alejandro?
+
+\protectedex{
+\ea \et{Word-initial [k] in both dialects}\label{ex:Kashibo-Kakataibo-initial-k}
+
+\begin{tabular}{llllll}
+        &{Lower }&{San }&gloss  \\  
+        &Aguaytía&Alejandro\\
+
+\textit{káti}&[k\tcg{áti}]   &[k\tcg{áti}]   &`say'\\ %776 orthography 142 144 146??
+(none given)  &[k\tcg{úɾunsa}]    &[k\tcg{úɾunza}]      &`yellow'  \\%ID. 790
+%\textit{kap\'{ë}}&[k\tcg{apɨ́}]    &[k\tcg{apɨ́}]   &`caiman'\\%798
+\end{tabular}
+\z}
+
+We hope that you realized that at the beginning of words, you only hear voiceless [k], not voiced [ɡ], regardless of the dialect.
+
+
+
+
+\begin{trythisbox}
+    \textit{Try this.} We have words with initial labialized dorsals in (\ref{ex:Kashibo-Kakataibo-initial-kw}).  Read the words in (\ref{ex:Kashibo-Kakataibo-initial-kw}) out loud, listening for whether the initial sound is voiceless [kʷ] or voiced [ɡʷ] in each dialect. Do you hear a difference?
+\end{trythisbox}
+
+\protectedex{
+\ea \et{Word-initial [kʷ] in both dialects}\label{ex:Kashibo-Kakataibo-initial-kw}
+
+\begin{tabular}{llllll}
+        &{Lower }&{San }&gloss  \\  
+        &Aguaytía&Alejandro\\
+\textit{kwáiti}&[kʷ\tcg{áiti}]   &[kʷ\tcg{áiti}]   &`play, laugh'\\ %783 orthography 142 144 146??
+\textit{kwëbí} &[kʷ\tcg{ɨβí}]      &[kʷ\tcg{ɨwí}] &`mouth'\\%772; orthography p. 235
+
+
+\end{tabular}
+\z}
+
+We hope that you noticed that the words in (\ref{ex:Kashibo-Kakataibo-initial-kw}) all begin with voiceless [kʷ]: There is no difference. If you didn't notice this, read them aloud again.
+
+We can now make our final statement about  the correspondence between Lower Aguaytía voiceless dorsals and San Alejandro voiced dorsals — that this correspondence only occurs in the middle of a word, not at the beginning of a word. At the beginning of a word, dorsal stops are voiceless in both dialects. In (\ref{ex:variation-velars-final}), our final statement of the pattern, we qualify (\ref{ex:variation-velars-prelim-b-repeated}) by adding a phrase about word-medial position.\is{variation!statement|(}
+
+\protectedex{\ea \et{Final statement of variation for Lower Aquaytía and San Alejandro dorsal stops} \label{ex:variation-velars-final}
+
+When word-medial, voiced dorsal stops in San Alejandro correspond to voiceless ones  in Lower Aguaytía. (Otherwise, stops are voiceless.)
+
+\z}
+
+Notice that this statement tells three things: (i) which sounds are in variation (dorsal stops), (ii) the property that varies (voiceless or voiced), and (iii) the {\gls{location}} of variation (in the middle of words, not at the beginning of words). These are the three properties of explicit statements about phonological relations (the sounds, the relating property, and the location) — whether the statement is about some kind of variation or about the distribution of sounds within the words of a single dialect (explored in Chapters \ref{ch:syllables}—\ref{ch:alternations}).
+
+Interestingly, this is a one-way correspondence,\is{variation!statement|)} between voiced dorsals in one dialect and voiceless ones in the other. We say this because voiceless dorsals in Lower Aguaytía do not necessarily correspond to voiced dorsals in San Alejandro, for example, \textit{títikati} `push' is pronounced [\tcg{títi}k\tcg{ati}] in both dialects.\is{variation!analysis|)}\is{analysis!strategies|)}\is{analysis!variation|)}
+
+\qa{The first step in identifying a dialectal pattern is noticing a pair of words that mean the same thing but that are pronounced differently in the dialects being studied. Here are some other words from these two dialects. \smallskip
+
+\begin{tabular}{llllll}
+
+        &&{Lower }&{San }&gloss  \\  
+        &&Aguaytía&Alejandro\\
+a.  &\textit{kwëbí}&[kʷɨβí]  &[kʷɨwí]      &`mouth'\\
+b.  &\textit{kamabi}&[k{ámaβi}] &[kámawi] &`all'\medskip \\
+\end{tabular}
+
+There is a difference between these words that does not involve dorsal stops. Can you find it?
+
+\textit{Say the words aloud} as they are said in each dialect. Be sure you are looking at the IPA transcription (in square brackets), and not the orthography (or writing system, in italics).
+
+\textit{What is the difference?} Identify the different sounds. Can you also identify the features that distinguish the two sounds? Might there be a special location where this difference is found?
+
+To challenge yourself further, \textit{do you think this difference is likely to be a dialectal sound difference?} Explain your answer. 
+}
+
+\begin{answerbox}{Here's our answer}{}
+\textit{The different sounds}: Lower Aguaytía [β] corresponds to San Alejandro [w]: [\tcg{káma}β\tcg{i}] vs. [\tcg{káma}w\tcg{i}] `all' and [\tcg{kʷɨ}β\tcg{í}] vs. [\tcg{kʷɨ}w{í}] `mouth'.    
+
+\textit{The distinguishing property}: The sounds [β] and [w] are both labial sounds that are [$+$continuant] — the air continues to flow through the mouth the entire time. There is more closure with [β] than with [w], so [β] is a [$-$sonorant] obstruent while [w] is a [$+$sonorant] sonorant.\is{sonorant}
+
+\textit{Possible special context}: The [w]$\sim$[β] difference may require a special context: All examples occur in the middle of a word. There are no examples showing the pattern at the beginning of a word. This is something to check as more words are found.
+
+\textit{Could this be dialectal}: This could be a dialectal difference because the choice of sound, [β] or [w], depends on where the speaker lives. To test this, we would want to find more word pairs with the labial continuants from the two villages, to see whether this is a general pattern or whether these two words are the only ones that show the pattern.
+
+\textit{A note of warning}.\is{orthography!mismatch with pronunciation} You may have noticed that the practical orthography uses the letter \textit{b} where speakers say either [w] or [β]. The unaware person using only the practical orthography might never realize how these words really sound, using the sound [b] for words in both dialects instead of the correct [w] or [β].
+
+\end{answerbox}
+
+\largerpage
+\qa{Bonus question! You now know that velar stops are voiceless at the beginnings of words in both dialects, and usually voiced in the middle of words in the San Alejandro dialect. You also know that the two dialects differ in the pronunciation of the sound that is written \textit{b} — it is [β] in the Lower Aguaytía dialect and [w] for speakers in San Alejandro. How do you imagine speakers of the two dialects might pronounce the name of the language, written \textit{Kashibo-Kakataibo}?}
+
+\begin{answerbox}{Here's our answer}{}
+This question is tricky but it is also kind of fun. The language name \textit{Kashibo-Kakataibo} has a medial \textit{k} — \tcg{Kashibo-Ka}k\tcg{ataibo} — and two medial sounds that are written \textit{b} — \tcg{Kashi}b\tcg{o-Kakatai}b{o}. The table below shows how these sounds might be pronounced by speakers of the two dialects, resulting in the pronunciation \textit{Kashi[β]o-Ka[k]atai[β]o} in Lower Aguaytía  and the pronunciation \textit{Kashi[w]o-Ka[ɡ]atai[w]o} in San Aguaytía.\medskip
+
+
+   \noindent{\textbf{Two ways to say \textit{Kashibo-Kakataibo}}}\smallskip
+   
+    \begin{tabular}{lll}
+        &Lower Aguaytía &San Alejandro \\
+ {[k]} vs. [ɡ]       &\tcg{Kashibo-Ka}[k]\tcg{ataibo}&\tcg{Kashibo-Ka}[ɡ]ataibo\\   
+ {[β]} vs. [w]       &\tcg{Kashi}[β]\tcg{o-Kakatai}[β]\tcg{o}&\tcg{Kashi}[w]\tcg{o-Kakatai}[w]\tcg{o}\\
+result&Kashi[β]o-Ka[k]atai[β]o&Kashi[w]o-Ka[ɡ]atai[w]o\\
+\end{tabular}
+\end{answerbox}
+\is{variation!in Kashibo-Kakataibo|)}\il{Kashibo-Kakataibo!variation|)}
+
+\subsection{Doing  research vs. presenting research}\label{sec:doing-vs-presenting}
+
+Before going on to our next example, we will make a comment about the relation between how a pattern is presented in writing and how a pattern is discovered when studying a language.
+
+\is{analysis!using lists|(}We've organized our discussion of the two Kashibo-Kakataibo dialects to emphasize the individual analytic steps that we use to uncover a pattern.  In this case, we established the dialectal correspondence between voiceless [k] and voiced [ɡ] before considering (and rejecting) the possibility of correspondences between all voiceless and voiced stops, testing whether there were [p]$\sim$[b] or [t]$\sim$[d] correspondences. We then tested whether there was a correspondence with  other dorsals, [kʷ] and [gʷ]. Finally, we looked  at the location in the word where the correspondence is found. This led us to find  examples with corresponding voiceless dorsals at the beginnings of words, thereby identifying a special word-internal context for the voiced-voiceless dialectal correspondence.
+ 
+
+ The goal with this organization was to highlight each of the several steps in identifying a pattern:
+
+ \begin{enumerate}
+     \item Identify a pair of sounds in correspondence (here the dorsal stops [k] and [ɡ]).
+     \item Determine whether that pair is an example of a larger class of correspondences (here (i) other stops [p]$\sim$[b] and [t]$\sim$[d] show no correspondences but (ii) other dorsals [kʷ] and [gʷ] do show correspondences).
+     \item Determine whether the location in the word is critical for the correspondence to occur (here word-medial sounds participate in the pattern).
+ \end{enumerate}
+
+However, it is likely that if you were collecting words trying to identify the properties of this pattern, the speakers you worked with would come up with words with initial as well as medial dorsals, words with labialized as well as plain dorsals, words with other stops — and even words where medial [k] corresponds to medial [k] as in \textit{títikati} [\tcg{títi}k\tcg{ati}] `push'.  As words are being collected,  it might start to look like there is no pattern at all.
+
+To avoid confusion in such a case it can be very helpful to make separate lists. Rather than grouping all words  in a single list, label each list for the correspondence shown in that list.  In this case, there would be both a  list for the [k]$\sim$[ɡ] correspondences, and a list for the  [k]$\sim$[k] correspondences. There would also be a [t]$\sim$[d] list (with no words on it), a [t]$\sim$[t] list, etc. In making such lists, we want to keep track of where the speaker is from (our column headings), the sounds being compared, and even the location in the word. A partial list example is shown in (\ref{ex:var-lists}), giving  [k] correspondences with [k] and with [ɡ], and in (\ref{ex:var-lists-cor}), giving [t] correspondences with  [t] and [d]. (If you feel a little shaky on this idea, test yourself by making the column and row headings for lists for the labialized dorsal stops and for the labial stops.)
+
+\protectedex{\ea \et{List structure for linguistic analysis for plain dorsals}\label{ex:var-lists}
+
+\begin{tabular}{l l llll lllll}
+        &&&{Lower }&{San }&gloss  \\  
+        &&&Aguaytía&Alejandro\\
+List 1. {[k]$\sim$[k]}  &initial   &\textit{káti}&[k\tcg{áti}]           &[k\tcg{áti}]  &`say'\\ %776
+     &medial&\textit{títikati}&[\tcg{títi}k\tcg{ati}] &[\tcg{títi}k\tcg{ati}]  &`push'\\
+List  2. {[k]$\sim$[ɡ]}  &initial&& ——&——\\
+ &medial&\textit{púku}&[\tcg{pʊ́}k\tcg{ʊ}]   &[\tcg{pʊ́}ɡ\tcg{ʊ}]&`belly'\\%772
+ \end{tabular}\z}
+
+ 
+\protectedex{\ea \et{List structure for linguistic analysis for coronals}\label{ex:var-lists-cor}
+
+\begin{tabular}{l l llll lllll}
+        &&&{Lower }&{San }&gloss  \\  
+        &&&Aguaytía&Alejandro\\
+List  3. [t]$\sim$[t]    &initial&\textit{tákwa}&[t\tcg{ákʷa}]    &[t\tcg{áɡʷa}]  &`liver'\\%773 orthography p 77
+ &medial&\textit{káti}&[\tcg{ká}t\tcg{i}]  &[\tcg{ká}t\tcg{i}]   &`say'\\ %776 orthography 142 144 146??
+List 4. {[t]$\sim$[d]}&initial&& ——& ——\\
+&medial&& ——& ——\\
+\end{tabular}\z}
+
+As the number of words in a list increases, you can examine the lists and compare the words for clues about whether (or how) the surrounding context  matters. You can also use these lists to help organize your thoughts if you need to present your conclusions to someone else.\is{analysis!using lists|)}
+
+\stoppoint{If you understand  the phonological side of dialectal variation and you are feeling very confident about your analytic skills — or it is not important to you to have those skills — you might wish to skip the next section and go on to Section \ref{sec:dialect-summary}. You can test your skills with the Comprehension Check on p.~\pageref{qa:dialect}.}
+
+
+\subsection{Zenzontepec Chatino vowel variation} \label{sec:variation-ZC}
+
+Our last example in this section is included to show that  dialectal patterns can also involve vowels. The language we explore is Zenzontepec Chatino\il{Zenzontepec Chatino!vowel variation|(}\is{variation!in Zenzontepec Chatino|(}, spoken in Oaxaca, Mexico; our discussion relies on \citet{Campbell:2014}. The way words are pronounced varies depending on the speaker's community.
+
+\is{variation!in Zenzontepec Chatino|(}There are several differences with vowels in this language. We focus on the curious patterns involving the vowels [a] and [e] in the San Pedro del Río and La Aurora regions.\footnote{Eric Campbell uses the local orthography instead of IPA transcriptions; we give both the orthographic representation and an IPA representation (in square brackets); in consultation with Eric, we have converted the orthography to IPA to show how words are pronounced.}
+
+\begin{trythisbox}
+    \textit{Try this.} Read aloud the words in (\ref{ex:ZChatino-vowels-ee-aa}), focusing on these two vowels. 
+
+    To help you with reading aloud, the accent mark over a vowel indicates high tone, as with \textit{á} and \textit{é}. The macron over a vowel indicates a mid tone, as with \textit{ā} and \textit{ē}. Vowels with no mark are described as having no tone. Vowels with a tilde, such as \textit{ã}, \textit{ẽ}, are nasal vowels. 
+\end{trythisbox}
+
+\protectedex{
+\ea \et{[a]$\sim$[e] — no variation}\label{ex:ZChatino-vowels-ee-aa}
+
+\begin{tabular}{ll ll ll ll}%p. 234-235
+   &{San Pedro del Río} &{La Aurora}  &gloss  \\
+    
+   \textit{tsashī}&[\tcg{t͡s}a\tcg{ʃī}] &[\tcg{t͡s}a\tcg{ʃī}] &`little bit'\\%&tzaxī Aurora p. 342 [t͡saʃī] p. 62 tzaxī p. 149 `little bit'
+  \textit{skuelā }&[\tcg{skʷ}e\tcg{l}ā]  &[\tcg{skʷ}e\tcg{l}ā]  &`school'\\% [skʷelā] p. 271 skwelā school Aurora p. 331
+\end{tabular}
+\z }
+
+As we see with the highlighted vowels  in (\ref{ex:ZChatino-vowels-ee-aa}),  [a] in one dialect corresponds to [a] in the other dialect and, similarly, [e] in one dialect corresponds to [e] in the other dialect. We find these correspondences in the middle of words and at the ends of words.
+
+There are also some words where San Pedro del Río [a] corresponds to La Aurora [e], highlighted in (\ref{ex:ZChatino-vowels}). 
+
+\begin{trythisbox}
+    \textit{Try this.} Read the words aloud. Note that The consonant [ɡʲ] is a palatalized dorsal. Campbell discusses whether [ɡʲ] is better thought of as a sequence [ɡj], but rejects the idea. This discussion suggests that [ɡʲ] sounds a bit like a dorsal [ɡ] followed by a palatal glide [j].
+\end{trythisbox}
+
+
+\protectedex{\ea \et{[a]$\sim$[e] — variation}\label{ex:ZChatino-vowels}
+
+\begin{tabular}{ll ll ll ll}%p. 234-235
+ \multicolumn{2}{l}{San Pedro del Río} &\multicolumn{2}{l}{La Aurora}  & gloss \\
+  \textit{ngyati'}    &[\tcg{ŋɡʲ}a\tcg{tiʔ}]  &\textit{ngyeti'}    &[\tcg{ŋɡʲ}e\tcg{tiʔ}] &`got untied'\\
+   \textit{ngyánō}   &[\tcg{ŋɡʲ}á\tcg{nō}]   &\textit{ngyénō}  &[\tcg{ŋɡʲ}é\tcg{nō}] &`remained'\\
+\end{tabular}
+\z }
+
+We ask \textit{Is the  difference between [a] and [e] a case of dialectal variation?}
+
+We have already identified properties of dialectal variation. First,  dialectal variation aligns with a social difference of some sort. Indeed, the sound difference (between [a] and [e]) aligns with a social difference (the speaker's hometown): Where  [a] and [e] correspond, speakers from San Pedro del Río use [a] and speakers from La Aurora use [e].  
+
+Second, sounds in dialectal variation  are similar. We identify the phonetic properties of the vowels. (See Chapter \ref{ch:signals} Section \ref{sec:vowel-height} on these phonetic properties.)
+\begin{itemize}
+    \item What is the same? \\ Both [a] and [e] are [$-$high];  both [a] and [e] are [$-$round]. 
+    \item What is different? \\ {[a]} is [$+$low], [e] is [$-$low]; [a] is [$+$back], [e] is [$-$back]. 
+\end{itemize}
+
+\noindent We conclude that the non-high, non-round vowels participate in the variation. No other vowels participate, so we conclude that this difference is limited to [a]$\sim$[e] variation. 
+
+Third, the difference between sounds in dialectal variation can be described easily in terms of sound features. The differences between [a] and [e] have to do with tongue body height ([$-$low] for [e] and [$+$low] for [a]) and tongue position in the mouth ([$-$back] for [e] and [$+$back] for [a]). 
+
+Finally, there is a consistent context where the variation occurs. Let's look at the reasons behind this statement. First, every vowel  in the Zenzontepec Chatino words appears after a consonant, and some occur before a consonant as well. Both invariant and varying vowels are found between consonants. This means that the variation could be driven by the preceding consonant, by the following consonant, or by the combination of them both. We have to look at the consonants.
+
+To do this, we  list the consonants that come before and after the vowels, dividing the consonantal contexts between  those where we find the [a]$\sim$[e] variation and those where the vowels do not vary. The table in (\ref{ex:var-C-context-table}) shows the consonant frames that we've seen so far. The contexts in (\ref{ex:var-C-context-table})  show the consonants that precede and follow the vowels [a] and [e] in different words. Gray text shows consonants that are different in the various contexts while black text shows consonants that are the same. In (\ref{ex:var-C-context-table}a),  we see  that when the vowel follows [ɡʲ], it shows variation between [a] and [e], regardless of the following consonant. As seen in (\ref{ex:var-C-context-table}a), other consonants are not compatible with the [e]$\sim$[a] variation.
+
+\protectedex{\ea \et{Contexts and the Zenzontepec Chatino [a]$\sim$[e] variation}\label{ex:var-C-context-table}
+
+\begin{tabular}{llllll}
+        
+     a.&{San Pedro del Río [a]$\sim$La Aurora [e]} \\
+     &[ɡʲ]\uline{~ ~ ~}\tcg{[t]}\\
+      &[ɡʲ]\uline{~ ~ ~}\tcg{[n]}\\
+     b.&\multicolumn{2}{l}{No variation: Words with [a] or with [e] in both dialects} \\
+    &\tcg{[t͡s]}\uline{~ ~ ~}\tcg{[ʃ]}\\
+     &\tcg{[kʷ]}\uline{~ ~ ~}\tcg{[l]}\\
+\end{tabular}
+\z}
+
+These steps lead us to the conclusion  that in Zenzontepec Chatino, there is a dialectal difference between the language as spoken in San Pedro del Río and the language as spoken in La Aurora: Immediately following [ɡʲ], in San Pedro del Río speakers use [a] while in La Aurora speakers use [e] in this context. 
+
+Understanding the phonetic properties of features may help explain the nature of particular variations. In this example, a palatalized dorsal  [ɡʲ] involves a very high tongue body, for dorsal closure, that is  fronted, for palatalization. The vowel [a] has a low and central tongue position. In contrast, the vowel [e] has a higher and more fronted tongue body. These facts suggest that we find [ɡʲe] instead of [ɡʲa] because there is co-articulation from the consonant to the vowel, raising the vowel and making it more fronted.\is{variation!in Zenzontepec Chatino|)}\il{Zenzontepec Chatino!vowel variation|)}
+
+
+\qa{Several Ayutla Mixe\il{Ayutla Mixe!vowel variation|(}\is{variation!in Ayutla Mixe|(} speakers are having a discussion. \label{qa:dialect} The older speakers use the words [tɤː] `rusty' and [akˈʂɤn] `very' in their discussion. (The vowel [ɤ] is a mid, back, non-round vowel.) The younger speakers respond with different forms of those words: [toː] `rusty' and [akˈʂon] `very'. Using your newly honed skills in linguistic analysis, how would you explain this situation? (Our source for this question is \citealt{Romero:2008}.
+
+Ayutla Mixe is a Mixe-Zoquean\il{Mixe-Zoquean family} language that is spoken in Southern Mexico.) We thank Rodrigo Romero-Méndez for sharing his knowledge of the language with us. He tells us that the speakers call their language \textit{Ayuujk}, meaning both `word' and `language'.
+}
+
+
+
+\begin{answerbox}{Here's our answer}{}
+
+Among speakers of Ayutla Mixe, we see two groups of people divided by age who use different forms of the ``same'' words, a case of an age-based dialect. The variants are [ɤ] for older speakers and [o] for younger speakers. These are both non-high back vowels; [ɤ]  is not round, while [o] is round. The younger generation is using rounding while the older generation is not. \il{Ayutla Mixe!vowel variation|)}\is{variation!in Ayutla Mixe|)}
+\end{answerbox}
+
+\subsection{Summary}\label{sec:dialect-summary}
+
+Dialects vary from each other in myriad ways. In Yauyos Quechua, one dialectal variation is between [l] and [ɾ]. Lower Aguaytía and San Alejandro are differentiated in part by whether dorsals are voiceless or voiced in the middle of a word. And in Zenzontopec Chatino, we have seen a dialectal difference in whether a speaker uses [a]  or [e] after [ɡʲ].  These variants contribute to distinctions between dialects, giving each dialect its unique phonology.
+
+To find a pattern of variation, we started with finding a pair of words that people pronounce differently. To determine whether this is dialectal variation, we checked whether the differences correlated with some social difference between the speakers. To determine whether it is a pattern, we checked whether other words showed the same sound difference. When everything checks out, we're pretty sure we have a pattern; the next step is to figure out the properties that define the pattern.
+
+\begin{mylangbox}{Exploring my language}{} \label{mylang:dialectal-variation}
+
+Think about the ways that people who speak your language pronounce different words. Try to find an example of dialectal variation in the sounds of your language. Answer these questions.
+\begin{itemize}
+\item \textit{What social difference aligns with the pronunciation difference?}
+\item \textit{What sounds differ between the two dialects?} 
+\item \textit{Can you come up with three words that show the difference?}
+\end{itemize}
+\end{mylangbox}
+
+
+In order to figure out the phonological side of the pattern, we worked through an analytic strategy with three basic steps, (\ref{ex:var-and-phonol-analysis-steps}).\is{analysis}
+
+\protectedex{\ea \et{The three basic analytic steps}\label{ex:var-and-phonol-analysis-steps} 
+\begin{enumerate}[a.]
+    \item \textit{What is the difference between the two sounds?} Look at the two sounds that differ and determine what features distinguish the two from each other.
+    \item \textit{Does the pattern extend to other sounds in the language?} To answer this, look at the  features that are the same between the two sounds. Use these features to determine whether other sounds might participate in the same pattern because they share some of these features. Then check other words to see whether the variation is found with any of the additional sounds.
+    \item \textit{Is the pattern limited to a particular place in the word?} Look at words which show the two sounds so you can see whether the pattern occurs only in certain places in a word.
+\end{enumerate}\z}
+
+Once the analysis is complete, we write a statement defining the nature of the variation pattern — what the social communities are, what the sound differences are, where the difference is found in words.
+
+You may be happy to know that this analytic strategy is the same one that we use with other types of sound patterns, in Chapters \ref{ch:syllables}—\ref{ch:alternations}. If you keep reading, you get more practice with them — and there are no other basic strategies to learn.
+
+
+
+
+
+\begin{mylangbox}{Exploring my language}{} \label{mylang:dialectal-variation-continued}
+
+If you want to explore your language further, try answering the three questions in (\ref{ex:var-and-phonol-analysis-steps}), using the words you identified in the previous exploration. If you need some review, the questions are repeated below with sections in the chapter where you can re-read about how we went about answering each question.
+\begin{enumerate}[a.]
+    \item \textit{What is the difference between the two sounds?} \\$\rightarrow$ See sections \ref{sec:var-Y-Quechua-l-r}, \ref{sec:var-KK-k-g}, and \ref{sec:variation-ZC}.
+    \item \textit{Does the pattern extend to other sounds in the language?}  \\$\rightarrow$ See Section \ref{sec:var-KK-larger-pattern}
+    \item \textit{Is the pattern limited to a particular place in the word?}  \\$\rightarrow$ See sections \ref{sec:var-KK-location} and \ref{sec:variation-ZC}.
+\end{enumerate}
+\end{mylangbox}
+
+\begin{signbox}
+    {Variation in Highland Mayan Sign Language}
+{\name{Sybil}{Vachaudez} and \name{Samantha}{Prins}}
+
+\is{variation!in Sign language|(}\il{Highland Mayan Sign Language!variation|(}\il{Sign language!variation|(}All languages show \gls{variation} along the lines of region, gender, age, and other factors. This variation can be lexical (completely different words or signs) or phonological (different variants of the same word or sign). An example of the latter is the way two different signers of Highland Mayan Sign Language (HMSL, used by Maya communities in the Guatemalan highlands) produce the sign CHILD.\medskip
+
+\protectedex{\et{Variants of ‘child’ in HSML}\smallskip
+
+\textit{Kaqchikel signers recorded by Samantha Prins and Sybil Vachaudez}
+ 
+\begin{center}
+ \begin{tabular}{lll}
+    a. CHILD&b. CHILD\\
+    ~~~~ Female signer from Patzicía&~~~ Male signer from Sololá\\
+    ~~~~ \includegraphics[height=2.25in]{figures/Sign-CHILD-Patrizicia.png}   &~~~~ \includegraphics[height=2.25in]{figures/Sign-CHILD-Solola.png}\\
+\end{tabular}
+\end{center}}
+
+In this case, the same basic sign for CHILD—a semi-open handshape with five fingers outstretched—is produced with varying orientation: The woman on the left uses palm-down orientation, while the man on the right uses forward-facing palm orientation. (You might also notice that the woman produces CHILD with her left hand, while the man produces it with his right. While signing with the left or right hand can sometimes be meaningful, for example to indicate location in space, often it’s simply due to the signer being left- or right-handed. This would be an example of individual habit or preference rather than linguistic variation.)  
+
+Just by observing the way someone produces a given sign, you might learn something about who they are and where they’re from. If the signs used by signers from different regions, gender or age consistently vary in the same way, you can learn something about what the source of the variation might be. Understanding variation of this kind is important for accurately using, documenting, teaching, or learning a particular dialect of a language.
+\il{Highland Mayan Sign Language!variation|)}\is{variation!in Sign language|)}\il{Sign language!variation|)}
+\end{signbox}
+ 
+\section{Idiolectal variation} \label{sec:idiolectal-variation}
+
+Think about two people who know the ``same'' language — and even the same dialect of that language. There's a lot of overlap in the words each person knows, but there are also some words that one person knows that the other does not, and vice versa.\is{idiolect} Confusions may arise because the two people have slightly different meanings for a pair of words. Some words will be pronounced differently by the two people. These observations show that each person  internalizes their own grammar, their own \textit{\gls[format=textib]{idiolect}}, based on their own personal language journey.
+
+Since humans are always changing, learning new words and adapting speech patterns in light of our experiences, our idiolects are constantly in flux as well. Every person speaks their own idiolect. No two idiolects can be exactly the same, and no single individual's idiolect remains unchanged over time.
+
+In this section, we review two examples of \textit{\gls[format=textib]{idiolectal variation}} in the way words are pronounced, using the same analytic steps that we used for dialectal variation. Our first example is from a Mixe language.  
+
+
+\subsection{Ayutla Mixe vowels}
+
+Several dialects of Mixe are spoken in Oaxaca, Mexico. Our interest is in the variety spoken in  the community of San Pedro y San Pablo Ayutla, Oaxaca, Mexico; our source, \citet{Romero:2008}, calls it Ayutla Mixe\il{Ayutla Mixe!idiolect|(}.\is{idiolect!in Ayutla Mixe|(}
+
+Ayutla Mixe has several vowels, including two central vowels, low [a] and high [ɨ].\is{idiolect!in Ayutla Mixe|(} When these vowels precede a stressed vowel, some speakers use  low [a] while others use  high [ɨ]. Since the last vowel of the word is typically stressed, this variation is found with any vowel that is not the last vowel in the word. There is no clear connection to  some social group — it is simply the case that some people use the low [a] and others use the high [ɨ], so we conclude it is idiolectal variation. The vowels in variation are black in (\ref{ex:Ayutla-Mixe_idiolect}); the other sounds are in gray text. (The sound [ʂ] is a retroflex, with the tip of the tongue curled back. Retroflexes are discussed in Chapter \ref{ch:signals} Section \ref{sec:coronal}.)
+
+\ea \et{Ayutla Mixe idiolectal difference: Vowels} \label{ex:Ayutla-Mixe_idiolect}%p. 130 orthography 357 559 412
+
+\begin{tabular}{ll ll ll}
+    &   &idiolect 1&idiolect 2&gloss\\
+a. &\textit{atya'aky}&[{a}\tcg{tʲaˀakʲ}] &[{ɨ}\tcg{tʲaˀakʲ}]  &`slowly'  \\
+b. &\textit{kaxë'ëk}&[\tcg{k}{a}\tcg{ʂɨˀɨk}]    &[\tcg{k}{ɨ}\tcg{ʂɨˀɨk}]   &`to appear'\\
+c.  &\textit{tsapajkx}&[\tcg{t͡s}{a}\tcg{paʰkʂ}]   &[\tcg{t͡s}{ɨ}\tcg{paʰkʂ}]   &`peach'
+\end{tabular}
+\z 
+
+We answer the questions in  (\ref{ex:var-and-phonol-analysis-steps}). 
+
+\textit{What is the difference between the two sounds?} We've seen that the dimension of variation is vowel height, [$+$low] [a] vs. [$+$high] [ɨ]. 
+
+\textit{Does the pattern extend to other sounds in the language?} We identify the common properties shared by the vowels in idiolectal variation: [a] and [ɨ] are both central vowels. They are the only central vowels, but there are other vowels. Do any of the other vowels share the high-low variation? According to \citet[129]{Romero:2008}, only [a] and [ɨ] have this pattern. (A full study of the language would examine many words to check on this assertion.)
+
+Finally, \textit{is the pattern limited to a particular place in the word?} Yes: Variation is restricted to non-final, unstressed vowels.   
+
+We make our statement of idiolectal variation in Ayutla Mixe: When unstressed, central vowel height is in idiolectal variation between low and high: Some speakers use [$+$low] [a] and others use [$+$high] [ɨ].\is{idiolect!in Ayutla Mixe|)}\il{Ayutla Mixe!idiolect|)}
+
+\subsection{Expressive vowel length in Cupeño}\label{sec:Cupeno-length}
+\il{Cupeño!idiolect|(}\is{idiolect!in Cupeño|(}
+
+Our next example raises an interesting question about working with  a very small number of speakers, however that comes about. When there aren't many speakers, the researcher is always asking the question \textit{Are the differences that I am hearing idiolectal or dialectal?} We illustrate with an example from  Cupeño, a Uto-Aztecan language spoken in California, USA\il{Uto-Aztecan family}; our source is \citet{Hill:2005}. Jane Hill carried out the original research in the 1960s for her doctoral dissertation; Hill worked primarily with Roscinda Nolasquez, a ``terminal-generation'' speaker, that is she was a speaker from the last generation to learn the language from infancy.  Leroy Miranda, Roscinda Nolasquez's great-grandson and for several years director of the Cupa Cultural Center, urged Hill to publish a revised version of her work, resulting in \citet{Hill:2005}.
+
+In discussing pronunciation,  \citet[24]{Hill:2005} observes that ``Roscinda Nolasquez... frequently used lengthening of stressed syllables for expressive purposes, so that words like \textit{met'ish} `many', \textit{peta'ama} `all', \textit{mangin} `slowly', or \textit{akulyi} `little' often appear as \textit{me:::t'ish}, \textit{peta:::'ama}, \textit{ma:::ngin}, or \textit{aku:::lyi} respectively.''  Hill uses three colons in a row to show that these vowels are extremely long. (See Chapter \ref{ch:signals}, Section \ref{sec:vowel-long} on the various ways people use to show vowel length.) (Hill says \textit{stressed syllables}; she could also say \textit{stressed vowels} since it is the stressed vowel that is long. See Chapter \ref{ch:signals} Section \ref{sec:stress} on stress and Chapter \ref{ch:syllables} on syllables.)
+
+
+No other speakers are reported using expressive length but that may simply be because Hill worked primarily with Roscinda Nolasquez. Perhaps all speakers used this same type of expressive length, but on the other hand, this use of vowel length may have occurred in  the speech of only some individual speakers of Cupeño.\il{Cupeño!idiolect|)}\is{idiolect!in Cupeño|)}
+
+There is often no way to distinguish  idiolectal usage from language or dialectal usage when the number of speakers is extremely small. 
+
+\qa{In writing about Choctaw\il{Choctaw!variation}\is{variation!in Choctaw}, George Broadwell, a scholar at the University of Florida, says ``In my own fieldwork in Mississippi, I spent some time trying to identify words that varied according to community, and often encountered situations like the following. I asked a speaker of Choctaw who lives in Pearl River the word for `one', and she replied \textit{achaffah}. When asked about the pronunciation \textit{chaffah}, she said that this is what people say in Conehatta. The next day in Conehatta, I asked the word for `one', and my consultant said \textit{achaffah}. The pronunciation \textit{chaffah}, he said, is what people say in Pearl River. Clearly both speakers could not be right.
+    
+After asking people in several communities, I found that the pronunciations \textit{chaffah} and \textit{achaffah} are not correlated with community of residence at all... This sort of situation turned out to be extremely common.'' \citet[11]{Broadwell:2006}. (Choctaw is  a Muskogean\il{Muskogean family} language.)
+
+Is the use of \textit{chaffah} and \textit{achaffah} dialectal or idiolectal? Give yourself bonus points if you can explain why.  \label{qa:idiolect-dialect}
+}
+
+\begin{answerbox}{Here's our answer}{}
+The use of \textit{chaffah} and \textit{achaffah} is likely to be idiolectal, because the use varies by individual, not by community. And we know that a dialect is the ways of speech that identify a community while an idiolect is the ways of speech that identify an individual.
+\end{answerbox}
+
+\subsection{Summary}
+ 
+Idiolect refers to the ways of speech unique to an individual. The examples in this section focused on productions that vary between speakers in a single speech community. 
+
+Idiolectal variation is found with all types of sounds. As with dialectal variation, the classes of sounds  that are found in idiolectal variation can typically be identified by sound properties, for example the {central vowels} in Ayutla Mixe. The difference between idiolectal variants  can also be described in terms of sound properties. The variation in Ayutla Mixe is between {low and high} vowels, while in  Cupeño the variation is between {short and very long} vowels.  Variation may be found wherever a particular sound occurs; it may also be limited to particular contexts, like the unstressed vowels in Ayutla Mixe and the stressed vowels in Cupeño.
+
+We see that the phonetic properties of idiolects and of dialects follow the same general structure — a class of sounds varies along some dimension, possibly in a restricted context. These three elements (sound class, dimension of difference, and location in word) determine the phonology of dialects, of idiolects, and, as the next section shows, of free variation.
+
+\begin{storybox}{The idiolect/dialect continuum}{\name{Robert}{Autrey}, \name{Mosiah}{Bluecloud}, Kickapoo, and \name{Corey}{Roberts}, Occaneechi Saponi}
+
+\is{dialect!continuum with idiolect}\is{idiolect!continuum with dialect}Idiolects and dialects can sometimes be a matter of scale. Dialects are often thought of as varieties of a language spoken in different geographical regions or by people at different levels of social status in a community. However, in some of the smallest speech communities (often having 10 speakers or less) geographical distance and social status are not necessarily the most important factors to consider. In these cases, an idiolect can easily be interpreted to be a dialect because of the small number of people involved. Without evidence coming from many speakers to prove otherwise, it can be easy to assume that the speech pattern of one individual applies to everyone in a small language community.
+
+\newpage
+Idiolect and dialect are also classifications that can overlap. The Kickapoo\il{Kickapoo!variation} communities of Oklahoma, Texas, Kansas, and Mexico provide an example of how this could take place. Two generations ago, it was common to hear the sound [ʃ] in use in the Kansas community, whereas the Kickapoo speakers in Oklahoma, Texas, and Mexico would use the sound [s]. One elder spent the first 40 years of his life in Kansas before marrying into the Mexico community. He spent the remainder of his life between the Mexico, Texas, and Oklahoma communities, where he adopted the dialectal use of [s]. Even though he became the last speaker of the Kansas dialect in his 70s, his idiolect contained a mixture of both [s] and [ʃ]. Using each sound half of the time he spoke made his idiolect neither Kansas Kickapoo, nor the language exactly as it was spoken in the other communities. This last speaker of the Kansas dialect had a habit of speech that was entirely unique to him — an idiolect.
+
+\end{storybox}
+
+
+\begin{mylangbox}{Exploring my language}{}
+
+Think about your own speech and the speech of someone else who speaks your language. Find a difference in the way the two of you pronounce words. 
+
+\textit{Is this difference idiolectal or dialectal?} Explain your answer.
+
+Can you identify the \textit{class of sounds}, the \textit{dimension of variation}, and any \textit{special context for variation} for the difference you found?
+    
+\end{mylangbox}
+
+\section{Free variation}\label{sec:free-variation}
+
+\is{free variation}\textit{\Gls[format=textib]{free variation}} is the ability for speakers to use distinct sounds interchangeably in the same word, pronouncing each sound in different ways at different times without changing the meaning of the word and without being viewed as having incorrect pronunciation. Two (or more) different sounds — vowels or consonants —  can be in free variation with each other.  Meaning remains the same, regardless of which sound is used. Free variation may be dialectal (a property of a speech community) or it may be idiolectal (found in the speech of an individual). Some people think that there is no true free variation, that all variation is determined by some social or stylistic factors. However, it is not uncommon to find reference to ``free variation'' in language descriptions, so it is useful to know what the term refers to.
+ 
+We illustrate free variation with two examples, one involving consonants and one involving vowels. We use familiar categories in our descriptions  — the sound class that varies, the dimensions of variation, and a special context, if any.  
+
+\subsection{Mushuau Innu labial consonants} \label{sec:Mushuau-Innu-free-variation}
+
+Mushuau Innu\il{Mushuau Innu!free variation|(}\is{free variation!in Mushuau Innu|(} is an Algonquian\il{Algonquian family} language from northeastern Labrador.\footnote{We consulted \citet{Scott:2000}, a work based on primary research by José Mailhot, and we thank Mark Scott for reviewing and improving our discussion of the labial consonants in Mushuau Innu. In 1963, Mailhot began a lifelong working relationship with the community.} There is a large amount of free variation in the Mushuau Innu consonantal system. We focus here on  labial consonants.
+
+Scott notes that there are multiple ways to say a voiceless labial consonant: ``In Mushuau Innu, [hp] alternates with [p], [ɸ], [hɸ] and [f]... occurring in free variation.'' (\citealt[62]{Scott:2000}). (The sound [ɸ] is a voiceless labial continuant; see Chapter \ref{ch:signals}, Section \ref{sec:labial}.) These variants are shown in (\ref{ex:MushuauInnu-free-variation}), with the word meaning `coat'. Note that the first three words  differ only in the last consonant of the word (in black text); despite this difference, all three words mean `coats'. For the other two words, there are additional \glspl{morpheme} at the start or end of the word, resulting in some meaning differences, but we can still find the  sequence \textit{ʌkuː} followed by a labial consonant, and we see that the  consonant  has yet other forms,  a stop [p] or a continuant [ɸ].
+
+The practical orthography, shown in italics, comes from \citet{Scott:2000}. Note that in each word, the spelling sequence \textit{(h)p} corresponds to the various labial consonants that we are examining. Scott notes that communities had yet to come to consensus on how to write the language in 2000. The orthographic symbols used include symbols that connect to historical forms or forms from other dialects of the language. Letters in parentheses indicate sounds in Mushuau Innu that are absent or have a different form in related dialects.
+
+\protectedex{\ea \et{Different ways to say `coat'} \label{ex:MushuauInnu-free-variation}
+
+\begin{tabular}{ll ll l ll}%all on p. 62, checked 4-30-2024
+
+   a. &[hp]&[\tcg{ʌkuː}{hp}\tcg{ʌ}] &\textit{akû(h)pa}&`coats' \\
+   b. &[f] &[\tcg{ʌkuː}{f}\tcg{a}]&\textit{akû(h)pa}&`coats' \\
+   c. &[hɸ] &[\tcg{ʌkuː}{hɸ}\tcg{ʌ}]&\textit{akû(h)pa}&`coats' \\
+   d. &[p] &[\tcg{{ut}ʌkuː}{p}\tcg{iht͡s}]&\textit{tshitakû(h)p}&`\tcg{on his }coat'\\ 
+   e. &[ɸ]&[\tcg{ˈst}\tcg{ukuː}{ɸ}]&\textit{utakû(h)pî(h)t(sh)}&`\tcg{(take off) your} coat'\\
+\end{tabular}
+\z }
+
+Although the last consonant in `coat' is said in five different ways, there is always  a labial component. The consonant can be pronounced as  a labial fricative [f] or [ɸ], as a stop [p], or as a sequence of [h] followed by a labial, [hp] or  [hɸ].  It does not matter which pronunciation is used; the speaker is understood and is not viewed as mispronouncing the word. These sounds are used interchangeably. 
+
+Once again, we can identify the class of sounds that are in free variation, the voiceless labials [$-$voice, labial]. We can identify the range of variation by their articulation: A voiceless labial is [labial, $-$voice]; the fricatives are [$+$continuant], there may be a preceding [h]. We can make a statement, (\ref{ex:var-Mushuau-Innu-labials}).
+
+\protectedex{\ea \et{Mushuau Innu free variation of labial consonants} \label{ex:var-Mushuau-Innu-labials}
+
+Some labial consonants are in free variation with each other, between  [$+$continuant, labial] [f] and [ɸ] (fricatives), labials  preceded by aspiration, both the stop [hp] and the fricative [hɸ], and the stop [p].  
+\z}
+
+\begin{miscbox}{The curious status of [p] in Mushuau Innu}{}
+
+If a speaker hears any of [f], [ɸ], [hp] or [hɸ], they know that they can also hear the other sounds in the same word, or they can hear a [p]. But the case is different with the sound [p].
+
+If a speaker hears the sound [p] in a word, the speaker does not know whether only the sound [p] is acceptable in this word, or whether any of these other voiceless labial sounds — [f], [ɸ], [hp], or [hɸ] — are acceptable as well. An example is the final sound in \textit{shîshîp} [\tcg{ʃiːʃi}p] `bird (duck)' — the other four sounds are not acceptable in this word. %p. 58
+
+With [f], [ɸ], [hp], or [hɸ], the free variation is complete. With [p], we only know that it \textit{might} be in free variation with these other sounds. 
+
+\end{miscbox}
+
+With an understanding of this pattern of free variation, Mushuau Innu learners will be better at understanding and producing fluent speech. Those documenting the language will be able to class words as ``the same'' even though they sound different. \il{Mushuau Innu!free variation|)}\is{free variation!in Mushuau Innu|)}
+
+\subsection{Nahuat Pipil [u] and [o]} \label{sec:Nahuat-Pipil-u/o}
+\il{Nahuat Pipil!free variation|(}\is{free variation!in Nahuat Pipil|(}
+
+Nahuat Pipil is a Uto-Aztecan\il{Uto-Aztecan family} language  spoken in some areas of western and central El Salvador. Our data comes from \citet{Lemus:1996}. We thank Jorge Lemus for reviewing this section for accuracy in our description of Nahuat Pipil, including phonetic transcriptions that differ from those in  \citet{Lemus:1996}. 
+
+Listeners can hear Nahuat Pipil speakers use five vowels, [i], [e], [a], [o], and [u] in their words. However,  [o] is not very common. At the ends of words, Nahuat Pipil vowels are glottalized (shown by [ˀ]); glottal vowels are not found anywhere else except at the ends of words. For the free variation, speakers use  mid [oˀ] as an alternative to high [uˀ] at the ends of words. There is virtually no other use of [o] or [oˀ]. 
+
+Both [o] and [u] are [$+$back] and [$+$round]. Lemus (pc, 2022-8-15) observes ``These vowels are in free variation for all speakers, though [u] is preferred in slow speech''. (Lemus does not include a practical orthography, so we only have IPA symbols for the Nahuat Pipil words.)
+
+\protectedex{\ea \et{Free variation: [o] and [u] }\label{ex:Nahuat-Pipil-free-variation} %(\citealt[100]{Lemus:1996})
+
+\begin{tabular}{ll ll}
+     a. &[\tcg{ˈpél}uˀ] &[\tcg{ˈpél}oˀ]&`dog' (borrowed from Spanish)\is{Spanish loan words|(}\\
+    b. &[\tcg{met͡sˈkúj}uˀ] &[\tcg{met͡sˈkúj}oˀ]   &`leg'\\
+\end{tabular}
+\z }
+
+These word pairs mean exactly the same thing, whether the speaker uses [oˀ] or [uˀ] as the final vowel. 
+
+To test whether the \gls{word-final} restriction is correct, we find words where [u] is not final. Examples are given in (\ref{ex:Pipil-nonfinal-u}). When the back, round vowel is not final in the word, only [$+$high] [u] is used. There is no variation with [$-$high] [o]. The symbol [\textsubscript{ɣ}w] refers to a labial-velar fricative. 
+
+\ea \et{No variation; only [u]} \label{ex:Pipil-nonfinal-u}
+
+    \begin{tabular}{l lll l lll}
+        &\multicolumn{2}{l}{\textit{non-final [u]}}&&\multicolumn{2}{l}{\textit{[u] before final consonant}}\\
+         &[ˈu\tcg{ɣiʃ}]  &`male'     &&[\tcg{ˈʃult}u\tcg{kˀ}]    &`soul' \\%&100&102\\
+         &[\tcg{ɡ}u\tcg{ˈt}u\tcg{na}]    &`to cut' &&[\tcg{ˈ\textsubscript{ɣ}wakt}u\tcg{kˀ}]   &`dry'\\%&100&95  \\
+    \end{tabular}
+\z 
+
+Knowing when to use [u] and when to use [o] is part of knowing Nahuat Pipil. We would be surprised to hear [ˈoɣiʃ]  for `male' and [ˈʃoltokˀ] for `soul'; hearing [ˈuɣiʃ] and [ˈʃultukˀ] is expected. 
+
+For our analysis, we once again looked for the class of sounds involved, the properties that vary, and the required location, if any. We use this knowledge to formulate a statement of free variation, (\ref{ex:var-Nahuat-Pipil-o-u}).
+
+\protectedex{\ea \et{Nahuat Pipil free variation of round vowels}\label{ex:var-Nahuat-Pipil-o-u}
+
+In Nahuat Pipil, [$+$round] vowels are in free variation with each other, between  [$+$high, $+$round] [uˀ] and [$-$high, $+$round] [oˀ]  at the very end of words.
+\z}
+
+\begin{storybox}{Words borrowed at different times} {\name{Jorge Ernesto}{Lemus}, Universidad Don Bosco}
+
+Some Spanish\is{Spanish loan words|)} loans into Nahuat Pipil {have only} [o], {with no [u] option: [ombrón]  `big', [kotón]   `shirt', [t͡ʃort͡ʃah]  `rooster's crest'.} Other Spanish \glspl{loanword} containing [o] have changed it to [u]. I think it has to do with the time when the word was incorporated into {Nahuat Pipil}. Older loans (16\up{th} to 18\up{th} centuries) changed [o] to [u], e.g. Spanish \textit{tomín}, Nahuat Pipil [tumin] `money'. Newer loans (after Independence, 19\up{th} century) retained [o], e.g. Spanish \textit{hombrón}, Nahuat Pipil [ombrón] `big'.
+\end{storybox}\il{Nahuat Pipil!free variation|)}\is{free variation!in Nahuat Pipil|)}
+
+\subsection{Summary}\label{sec:free-variation_summary}
+
+\textit{Free variation} is the term used when the same speaker has two or more different pronunciations of some word which can be used interchangeably and are still perceived of as fluent by other speakers. Reflecting on the  examples in this section, we can identify a variety of properties found with free variation, properties that are familiar from our discussion of dialects and idiolects.
+
+We saw that free variation is found with both consonants (Mushuau Innu) and vowels (Nahuat Pipil), the two major classes of sounds. We found that the  sound class that varies in a free variation pattern can be described by features ([labial] consonants in Mushuau Innu, [$+$round] vowels in Nahuat Pipil). We also found that we can describe what varies  by using features ([$+$continuant] or \mbox{[$-$continuant]}  in Mushuau Innu;  [$+$high] or [$-$high]  in Nahuat Pipil vowels). We learned that sometimes free variation occurs with a particular sound regardless of where it is found in a word, as with the consonantal variation in Mushuau Innu, and sometimes it is found only in certain locations in a word, as with the word-final Nahuat Pipil pattern. 
+
+Whether the usage is marking dialects or idiolects, or is a pattern of free variation, we find the same three general  properties of phonological patterns — a class of sounds, properties by which they vary, and a context for where the variation is found. The way that we define a sound pattern is independent of whether the pattern is dialectal, idiolectal, or free variation — or even a pattern used in some other way.  As we will see in the remainder of this volume, these properties not only define variation, but they contribute in other ways to  the unique phonology of each language. 
+
+
+
+\begin{mylangbox}{Exploring my language}{}
+  Think about the way you or a speaker familiar to you pronounces the words of your language. Pay close attention — \textit{can you find examples of sounds that are in free variation with each other?} 
+  
+  Once you find an example, \textit{identify the sounds, the phonetic dimensions of variation, and the context for that variation}.  
+\end{mylangbox}
+
+
+\section{Discussion}\label{sec:discussion-variation}
+
+\is{variation|(}We looked at three different types of variation in this chapter, dialectal variation, idiolectal variation, and free variation, summarized in Figure \ref{ex:variation-figure}.
+
+\begin{figure} \caption{Types of variation} \label{ex:variation-figure}
+
+\begin{center}
+%\includegraphics[width=\linewidth]{figures/Variation.png}
+\includegraphics[width=\linewidth]{figures/variation.pdf}
+\end{center}
+\end{figure}
+
+In identifying sounds that are in variation with each other, we saw that there are three basic components — the class of sounds that are engaged, the features that vary, and the location for variation. In the examples that we examined, we saw that variation occurs with vowels and with consonants and we saw that some instances occur anywhere in a word while other instances occur in restricted locations.\is{variation|)}
+
+How can we put this knowledge to good use? Before answering that important question, we turn briefly to two other issues — resolving our initial puzzle, and understanding why language variation exists.
+
+
+
+\subsection{Resolving the puzzle}
+
+This chapter focused on strategies to use in answering our initial puzzle.
+
+\begin{puzzlebox}
+{How does a single word tell you about home town or gender?}
+\end{puzzlebox}
+
+We focused on the properties of sounds in variation. We  examined the properties of a word that are clues to social connections — the different sounds, the way they are different, and the locations where the difference is relevant. 
+
+These properties can serve to identify how a speaker is socially situated, in dialects. The same type of patterns show up in the speech of individuals, in their idiolects. And the same type of patterns define free variation within a speech community. We looked at a set of strategies, summarized in Figure \ref{ex:variation-statements}, to determine the dimensions of a variation pattern: The class of varying sounds, the varying features, and any relevant contexts.  The figure is  useful: The same strategies help to understand the sound patterns  of your language.\is{analysis!strategies}
+
+\begin{figure} \caption{Determining the dimensions of variation} \label{ex:variation-statements}%DOUBLE CHECK FIGURE
+
+\begin{center}
+\includegraphics[width=\linewidth]{figures/statements.png}
+\end{center}
+\end{figure} 
+
+\subsection{Why are there so many varieties?}
+
+Languages would be so much easier to figure out, teach, or learn if there was only one version that everyone used. Why is there so much variety within a single language?  
+
+Language variation is a result of language users being human. As humans, we are social creatures (showing our affinity for our social networks) and we are life-long learners (including language learning). As the group around us changes, our language may change too. The result is that, in general, we tend to sound more like the people around us, particularly if we want to belong to that social group: Language is a means of establishing social ties and participating in social activities. Conversely, we may choose to distinguish ourselves from others by speaking differently. 
+
+Dialectal variation can lead to significant language change over time, resulting in versions of the same language that are no longer mutually intelligible. Language change over time is called \textit{\gls[format=textib]{diachronic variation}}. One method of understanding diachronic change is to compare similarities and differences in two or more related languages: Similarities are thought to be unchanged from an earlier time,\is{similarity} while differences suggest changes from that earlier time in one or both languages. To make an educated guess about the earlier version, we can use the same strategies identified here, identifying the class of sounds that are different, what the difference is, and any restrictions on the location of the differences. The additional piece that diachronic change introduces is  figuring out what that earlier version could have been.
+
+
+
+Another way to analyze diachronic variation is to use the same approach that we used to analyze dialectal variation, although this is only possible if we have evidence of the older version of a language as well as the current version. In cases where resources on a language come from very different points in time, the ``same'' word may be represented in different ways in the different resources. A challenge is to sort out whether the differences are due to (i) different transcription systems, (ii)  differences in the perception of the person reporting on the language, or (iii) changes in the form of the word.
+
+
+\subsection{Using my hard-earned knowledge}\label{sec:variation-use}
+
+From reviewing this chapter, you know that variation is a natural fact of language, and you can explain to someone else why people who ``speak the same language''  may sound different from each other. Furthermore, you  have the skills to identify variation of different types, and to analyze the variation you've found to determine whether there is a pattern and, if so, what the phonetic properties of that pattern are.  Why would you want to do this? 
+
+\medskip
+
+\noindent\textbf{Language learning.}\is{language learning} Variation can be very confusing to students, because students work hard to learn some aspect of language only to hear people saying something else. The teacher who understands about variation can both explain the phenomenon to students (and so take away some of the frustration) and can also make use of the details of variation to improve and enliven the learning experience.
+
+\textit{Variation is interesting.} It is fun for students to learn about different dialects. The more the teacher understands the details that make up different dialects, the easier it is for the teacher to accurately explain the dialectal differences  and how a student can adjust their learning to speak a particular dialect of their choosing.
+
+\textit{Variation improves learning.} The more rich the learning environment, the better the learning experience. This is a challenge in a classroom or a language mentor setting because these situations typically have one fluent speaker only. A teacher who is aware of variation in their language — not just of its existence, but of the properties themselves — can use different varieties of the language to consciously enrich the classroom, whether the teacher is the one speaking the different varieties at different times, or the students are the ones challenged to stick to a particular dialect. 
+
+\textit{Variation is used consciously in some Indigenous languages.} People are aware of idiolectal variation, even if they do not know the term.  Culturally, storytellers rely on their audience's intuitive understanding of idiolectal variation, so the audience can identify characters by their idiolects. In some communities, there are stories about animals who speak, and those speaking animals may have their own idiolects. For example, in the Sahaptian language\il{Sahaptian family} Nez Perce,\il{Nez Perce!variation} Coyote uses [l] instead of [n] and  [ʃ] instead of [s] while Grizzly Bear uses [ɬ] instead of all stops and fricatives. A teacher can use this concept to make classes more engaging, even if their own community does not have talking animal stories: A student needs to know the correct form in order to modify it  ``so the animal can understand'', or to ``translate'' the animal's speech for the rest of the class — or even to talk as the animal. An animal hand puppet might add to the fun. 
+\medskip
+
+\noindent\textbf{Language resources — dictionaries, grammars, orthographies.}\is{language resources|(} Once a person making a dictionary or a grammar recognizes that there is variation within their language,  new questions come up. Decisions must be made about which variety or varieties to include, and how to show the differences. There is a trade-off between a complete description and a useful resource. Knowledge of the different types of variation can factor into decisions about how or whether to include certain patterns. Understanding a pattern of variation helps answer these questions. If you can  concisely describe a variation pattern, then you're able to complete a more accurate description without necessarily listing every variant directly: The resource could include a short section concisely describing alternative dialects and alternative idiolects — concise because you now have the tools to understand and describe the patterns concretely.
+
+\is{orthography}Orthography development is an interesting puzzle  when multiple mutually intelligible dialects are involved, even though they don't sound the same. It is much easier to learn to read and  write in a way that directly reflects how we speak. On the other hand, it takes time, effort, and money to produce materials, making it easier to have a single orthographic system that adequately represents multiple dialects where the sounds are mostly similar. Using knowledge of the phonological properties of patterns of variation can help communities in determining what symbols to use to represent sounds, to maximize ease of learning and use vs. production costs.\is{language resources|)}
+
+\medskip
+
+\noindent\textbf{Language documentation and description.}\is{language documentation and description} A key goal with language documentation is to create an accurate and  complete representation of the language as used in a particular community. The more speakers there are in the community, the more likely there is to be idiolectal and dialectal variants. Once variation is suspected, the strategies introduced in this chapter can be used to help identify words where that variation is likely, thereby  determining the complete nature and scope of the variation. The consequence is a more accurate record of the language as it is used.
+
+Sometimes there are already materials to work with when documenting a particular language, and in some cases, variation may already be noted. You may know something or see something that leads you to wonder whether the reported variation is described accurately — and now you know how to examine the language for yourself to make the determination.  As you work through materials, you may notice something that looks like variation that has not been commented on. The analysis methods introduced here give a means of checking whether your hunch is on the right track.
+
+An additional challenge faced in documentation is transcription,\is{variation!transcription} faithfully representing the sounds of a language in written form. As with orthography, there is value to having a transcription system that is not too detailed. Variation is one of the details that might be lost, especially idiolectal variation. Being aware of the phenomenon and how to analyze it means that the researcher is positioned to evaluate transcription choices, and to make those choices in an informed manner.
+
+\medskip
+
+\noindent\textbf{Language revitalization.}\is{language revitalization} Efforts to gain even some speaking ability in an Indigenous language can be challenging when the language is sleeping or the documentation is sparse. One strategy that some communities adopt is to create words to fill gaps in the dictionary. This strategy can be enhanced by a good understanding of dialectal variation, where there is documentation of a related dialect or even a related language.  When there is a gap in our own language but not in the related dialect or language, we can take the related form, then modify the way it sounds in line with the patterns of variation between the two dialects/languages. In this way, the created words fill gaps in the collective knowledge with a greater degree of connection to the language itself.
+
+
+\medskip
+
+\noindent\textbf{Reading linguists' resources about your language.}\is{linguistic resources} The terms introduced in this chapter are often used in linguistic writing, in particular \gls{variation}, \gls{variety}, and \gls{variant} as well as the more specific terms \gls{dialect}, \gls{idiolect}, and \gls{free variation}. Often, authors assume the reader is familiar with the concept and give no explanation. Some authors state that a pattern is dialectal, or idiolectal, or in free variation, without giving their reasons for the claim. Armed with your knowledge from this chapter, you now know the type of evidence they should have to support their claims about variation.
+
+\section{Conclusion}
+
+Linguistic descriptions of languages often mention  patterns of variation; having worked through this chapter, you now are ready to understand what this means.
+
+You know that to establish a pattern of variation we need to see that there are many forms that show the variation (not just one or two word pairs). We also need some discussion of the use of the different forms, to establish the social aspects of the variation (dialectal, idiolectal, and/or free).
+
+You also know how to determine the phonological nature of the pattern by identifying
+\begin{itemize}
+    \item the class of sounds that vary
+    \item the dimension(s) of variation
+    \item the location in which the variation occurs
+\end{itemize}
+This knowledge  prepares you to understand linguistic literature involving variation, to analyze variation in your language, and to explain the patterns to others in a clear and succinct way.
+
+Finally, with the ideas in Section \ref{sec:variation-use} as inspiration, you are ready to use this knowledge as you work with your language.
+
+
+% \printbibliography[heading=subbibliography,notkeyword=this]
+\end{document}

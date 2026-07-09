@@ -1,0 +1,720 @@
+% I do not know the glossary package. I suspect that the [] have some kind
+% of special meaning. You could define a \newcommand{\phonfeat}[1]{[#1]}.
+% This command will apply the [] after the fact, which might allow them to
+% make their way through the glossary package unharmed, thus
+% \gls{\phonfeat{nasal}}.
+% Should "[nasal]" be output as "[nasal]" or as "nasal", and should it
+% sort before "a" or before "o"?
+% And what about [\gls{nasal}] as a workaround?
+
+\newglossaryentry{International Phonetic Alphabet}
+{
+    name=International Phonetic Alphabet,
+    description={A standard set of symbols for language sounds, based on the roman alphabet, created and maintained by the International Phonetic Association}
+}
+
+\newglossaryentry{nasal}{name=nasal, description={Any sound made with significant airflow through the nose is called a nasal sound. Nasal sounds are characterized by the feature [+nasal]}}
+
+\newglossaryentry{lateral}{name=lateral, description={A class of consonants made with the side of the tongue dropped to allow air to flow freely along the side of the tongue}}
+
+\newglossaryentry{lateral fricative}{name=lateral fricative, description={A class of obstruent consonants made with the side of the tongue dropped to allow air to flow freely along the side of the tongue}}
+
+\newglossaryentry{lateral affricate}{name=lateral affricate, description={A class of obstruent consonants made with complete closure followed by release with the side of the tongue dropped to allow air to flow freely along the side of the tongue}}
+\
+
+\newglossaryentry{articulator}
+{
+    name=articulator,
+    description={Any part of the mouth and larynx that participates in making speech sounds, such as the lips, teeth, parts of the tongue}
+}
+
+\newglossaryentry{feature}{name=feature, description={The most basic element of phonological speech sounds. Combinations of features create different sounds. Different sounds can be distinguished from each other by as little as one feature}}
+
+\newglossaryentry{similarity}{name=similarity, description={The similarity of sounds is determined by the number of features they have in common}}
+
+\newglossaryentry{similar}{name=similar, description={Similar sounds differ from each other by a very small number of features, possibly only one feature. For example, voiceless [t] is very similar to voiced [d] because they differ only by their value for the feature [±voice]}}
+
+\newglossaryentry{natural class}{name=natural class, description={A group of sounds defined by one or more features is a natural class}}
+
+\newglossaryentry{vowel}{name=vowel, description ={A sound made with an open oral tract}}
+
+\newglossaryentry{consonant}{name=consonant, description ={A sound made with a partially or completely closed vocal tract}}
+
+\newglossaryentry{passive articulator}{name=passive articulator, description ={A non-moving part of the mouth used to make some  speech sounds; in sign language, a non-moving part of the body used to make some speech signs. For example, the teeth and the hard palate are both passive articulators}}
+
+\newglossaryentry{active articulator}{name=active articulator, description ={A moving part of the mouth used to make some speech sounds; in sign language, a moving part of the body used to make some speech signs. For example, the tongue tip, body, and back are all active articulators, as is the velum}}
+
+\newglossaryentry{vocal tract}{name=vocal tract, description ={The part of the body that contains the active and passive articulators, from the larynx to the lips and nostrils, including the velum (which can make air go out through the nose)}}
+
+\newglossaryentry{midsaggital}{name=midsaggital, description ={A profile slice through the middle of the head}}
+
+\newglossaryentry{palate}{name=palate, description ={The roof of the mouth. The front part is hard and immobile; it is a passive articulator. The back part is the velum}}
+
+\newglossaryentry{velum}{name=velum, description ={The back part of the roof of the mouth; it is raised for oral sounds and lowered for nasal sounds, and so is an active articulator. The back of the tongue can raise to touch the velum to make dorsal sounds, so it is also an active articulator}}
+
+\newglossaryentry{uvula}{name=uvula, description ={The soft tissue hanging down from the velum in the back of the mouth}}
+
+\newglossaryentry{pharynx}{name=phayrnx, description ={The tube connecting the larynx and the mouth}}
+
+\newglossaryentry{larynx}{name=larynx, description ={A complex of cartilages, ligaments, and muscles in the neck, with an opening that air passes through between the lungs and the mouth. The larynx is also called the voice box because of its role in making language sounds}}
+
+\newglossaryentry{voice box}{name=voice box, description ={Another term for larynx, a complex of cartilages, ligaments, and muscles in the neck, with an opening that air passes through between the lungs and the mouth}}
+
+\newglossaryentry{vocal folds}{name=vocal folds, description ={Soft tissue in the voicebox that is stiffened for voiceless sounds and relaxed for voiced sounds. Other manipulations result in aspirated, creaky, or glottalized sounds. Vocal folds are also called vocal cords}}
+
+\newglossaryentry{voiced}{name=voiced, description = {Sounds produced with vocal folds that are relaxed enough to vibrate. There is a buzz-y quality to voiced sounds that you can hear if you put your hands over your ears while you pronounce a voiced sound}}
+
+\newglossaryentry{voiceless}{name=voiceless, description = {Sounds produced with vocal folds that are too stiff to vibrate}}
+
+\newglossaryentry{vocal cords}{name=vocal cords, description ={Another term for vocal folds, the soft tissue in the voicebox that is stiffened for voiceless sounds and relaxed for voiced sounds. Other manipulations result in aspirated, creaky, or glottalized sounds}}
+
+
+\newglossaryentry{aspirated}{name=aspirated, description ={Aspirated sounds are produced with a puff of air, a consequence of the vocal folds being pulled far apart}}
+
+\newglossaryentry{manner of articulation}{name=manner of articulation, description ={The type of constriction made when producing a sound, for example complete constriction (for stops), narrow constriction (for fricatives)}}
+
+\newglossaryentry{place of articulation}{name=place of articulation, description ={The location in the mouth which has the greatest degree of constriction when making a sound}}
+
+\newglossaryentry{sonorant}{name=sonorant, description ={A sound produced with unimpeded airflow}}
+
+\newglossaryentry{obstruent}{name=obstruent, description ={A sound produced where the airflow is interrupted by some kind of constriction}}
+
+\newglossaryentry{turbulent}{name=turbulent air flow, description ={Airflow that is irregular, so it results in a whooshy or buzzy sound}}
+
+ \newglossaryentry{resonant}{name=resonant airflow, description ={Airflow that is smooth, so the sounds are not hissy, but they are easy to hum or sing}}
+
+\newglossaryentry{frication}{name=frication, description ={Sounds with an airflow that is so interrupted that there is a hissy or buzzy sound}}
+
+\newglossaryentry{stop}{name=stop, description ={A sound made with complete stoppage of airflow. For example, [p] is an oral stop and [m] is a nasal stop; both are made by closing the lips completely to stop the airflow}}
+
+\newglossaryentry{continuant}{name=continuant, description ={A sound made with continuous airflow throughout the production of the sound. Both fricatives (like [s]) and vowels (like [a]) are continuant sounds}}
+
+\newglossaryentry{plosive}{name=plosive, description ={A descriptive term for a stop}}
+
+\newglossaryentry{closure}{name=closure, description ={The part of a stop that involves complete closure, stopping the airflow}}
+
+\newglossaryentry{release}{name=release, description ={The part of the stop when the closure is opened, allowing airflow to resume}}
+
+\newglossaryentry{unreleased}{name=unreleased, description ={If there is no release phase of a stop, the stop is unreleased}}
+
+\newglossaryentry{burst}{name=burst, description ={When the release of a stop is so forceful that is is audible to listeners, the release is called a burst}}
+
+\newglossaryentry{fricative}{name=fricative, description ={A consonant that is made with a narrow constriction so airflow is turbulent and the sound is hissy or buzzy}}
+
+
+\newglossaryentry{sibilant}{name=sibilant, description ={A strident consonant made with the tongue tip or blade so that the consonant has s higher pitch than other fricatives and affricates -- [s], [z], [ʃ], [ʒ], and the affricates with these types of release. Labial [f] and [v] have lower pitch so are not considered sibilants}}
+
+\newglossaryentry{affricate}{name=affricate, description ={A consonant that is made with the closure of a stop followed immediately by a fricative release}}
+
+\newglossaryentry{tiebar}{name=tiebar, description ={A diacritic that connects two sounds to show they are pronounced together and ``count'' as a single sound. For example, [t͡s] represents a single sound (an affricate) while  [ts] represents two sounds,  a sequence of [t] followed by [s]}}
+
+\newglossaryentry{approximant}{name=approximant, description ={Glides and liquids -- sounds whose active articulators get sort of close to the passive articulators, but do not constrict enough to create turbulent airflow}}
+
+\newglossaryentry{glide}{name=glide, description ={A sound made with more constriction than used for a vowel, but less constriction than for any other consonant}}
+
+\newglossaryentry{liquid}{name=liquid, description ={An \textit{l}-sound or an \textit{r}-sound}}
+
+\newglossaryentry{labio-velar}{name=labio-velar, description ={A sound that is made with constriction both at the lips and at the velum (using the back of the tongue)}}
+
+\newglossaryentry{rhotic}{name=rhotic, description ={An \textit{r}-sound}}
+
+
+\newglossaryentry{trill}{name=trill, description ={An \textit{r}-sound made by relaxing the tongue and letting it vibrate as air passes over it. Also called a rolled \textit{r}}}
+
+
+\newglossaryentry{tap}{name=tap, description ={An \textit{r}-sound that is made by tapping the tongue very quickly in the vicinity of the alveolar ridge}}
+
+\newglossaryentry{flap}{name=flap, description ={Another name for a tap, an \textit{r}-sound that is made by tapping the tongue very quickly in the vicinity of the alveolar ridge}}
+
+\newglossaryentry{alveolar ridge}{name=alveolar ridge, description ={The bony ridge behind the upper teeth}}
+
+
+\newglossaryentry{alveolar}{name=alveolar, description ={A descriptor for sounds made with constriction at the alveolar ridge. The sounds [t], [d], [n], [s], and [z] are among the alveolars}}
+
+\newglossaryentry{retroflex}{name=retroflex, description ={Any sound made with the tip of the tongue curling back}}
+
+\newglossaryentry{post-alveolar}{name=post-alveolar, description ={The region of the palate directly behind the alveolar ridge; also, a sound made with constriction in the post-alveolar region}}
+
+\newglossaryentry{diacritic}{name=diacritic, description ={An extra mark added to a symbol, that changes the meaning of the symbol slightly}}
+
+\newglossaryentry{sub-bridge}{name=sub-bridge, description ={A diacritic used to indicate that a sound is dental (made with the  tongue blade touching the teeth)}}
+
+\newglossaryentry{tongue blade}{name=tongue blade, description ={The flat part of the tongue right behind the tip of the tongue}}
+
+\newglossaryentry{tongue root}{name=tongue root, description ={The very base of the tongue where it attaches to the floor of the mouth; the muscles here are such that we can move the root of the tongue forwards and backwards}}
+
+\newglossaryentry{glottal stop}{name=glottal stop, description ={A stop made by closing the vocal folds tightly (constricting the glottis)}}
+
+
+\newglossaryentry{modal}{name={modal vowel}, description ={The oral vowel qualities, made by movements of tongue and lips (that is, qualities that are independent of nasal, tone, stress, length, and laryngealization)}}
+
+\newglossaryentry{tilde}{name=tilde, description ={A diacritic used to show that a sound is nasal or nasalized. The symbol [a] represents an oral vowel; [ã], which has a tilde, represents a nasal vowel. See \textit{ogonek}}}
+
+\newglossaryentry{ogonek}{name=ogonek, description ={A diacritic used to show that a sound is nasal or nasalized. The symbol [a] represents an oral vowel; [\k{a}], which has an ogonek, represents a nasal vowel. See \textit{tilde}. Ogonek is often used when a language also has contrastive tone and/or stress, so that diacritics do not get crowded above a single vowel symbol}}
+
+\newglossaryentry{creaky voice}{name=creaky voice, description ={Creaky voice results from significantly slowing down the motion of the vocal folds. The symbol for creak is a tilde under the vowel: plain [a] and creaky [a̰]}}
+
+\newglossaryentry{breathy voice}{name=breathy voice, description ={A voiced sound made with the vocal folds pulled wide apart so a lot of air comes through. Breathy voice is indicated by two dots below the sound: plain [a] and breathy [a̤]}}
+
+\newglossaryentry{long}{name=long, description ={A sound that is held for more time is called long. Both consonants and vowels can contrast for length. Here is the IPA symbol to show length differences: short [a] and long [aː]}}
+
+\newglossaryentry{pitch}{name=pitch, description ={Pitch is the physical property of highness or lowness that results from changes in vocal fold vibration rate. Different pitches are measured by the frequency of the sounds; pitch is measurable and not relative. See also tone}}
+
+\newglossaryentry{tone}{name=tone, description ={Tone is the linguistic use of pitch; whether a tone is high or low is relative to the language, the speaker, the words, the context. See also pitch}}
+
+\newglossaryentry{circumflex}{name=circumflex, description ={A diacritic over a vowel used to show falling tone, [â]}}
+
+\newglossaryentry{hacek}{name=hacek, description ={A diacritic over a vowel used to show rising tone, [\v{a}]}}
+
+\newglossaryentry{acute accent}{name=acute accent, description ={A diacritic over a vowel used to show high tone, [á]}}
+
+\newglossaryentry{grave accent}{name=grave accent, description ={A diacritic over a vowel used to show low tone, [à]}}
+
+
+\newglossaryentry{stress}{name=stress, description ={The linguistic use of pitch, loudness, and/or length to give prominence to some vowel (or vowels) in a word}}
+
+\newglossaryentry{accent}{name=accent, description ={See stress; some people use the term \textit{accent} for \textit{stress}}}
+
+\newglossaryentry{pitch accent}{name=pitch accent, description ={A language that uses tone as the primary marked of stress is called a pitch accent language; see also \textit{tone} and \textit{stress}}}
+
+\newglossaryentry{transcribe}{name=transcribe, description ={The act of representing a word with symbols showing the way it is pronounced}}
+
+\newglossaryentry{transcription}{name=transcription, description ={A transcription of an utterance is a representation of that utterance in symbols, showing the way it is pronounced}}
+
+\newglossaryentry{orthography}{name=orthography, description ={The conventional way of writing a language, used for reading and communicating in writing}}
+
+\newglossaryentry{grapheme}{name=grapheme, description ={The letters or other symbols used to represent words in the conventional writing system of a language; graphemes are used for reading and writing and do not necessarily connect directly to how words are pronounced}}
+
+\newglossaryentry{symbol}{name=symbol, description ={A visual representation corresponding to some sound}}
+
+\newglossaryentry{Americanist Phonetic Notation}{name=Americanist Phonetic Notation, description ={A symbolic system used for representing the sounds of many Indigenous languages in the Americas; unfortunately, there is little consistency across users. Historically, it has largely given way to the International Phonetic Alphabet, but if you are using older texts, you need to pay careful attention to descriptions of what each symbol represents}}
+
+\newglossaryentry{North American Phonetic Alphabet}{name=North American Phonetic Alphabet, description ={An alternative name for the Americanist Phonetic Notation}}
+
+\newglossaryentry{Americanist transcription}{name=Americanist transcription, description ={Alternative name for Americanist Phonetic Notation}}
+
+\newglossaryentry{gloss}{name=gloss, description ={The linguistic meaning of a morpheme or word}}
+
+\newglossaryentry{logographic}{name=logographic, description ={A writing system where each morpheme or word is represented with a unique symbol}}
+
+\newglossaryentry{alphabet}{name=alphabet, description ={A writing system where each sound is generally represented with a unique symbol, called a letter. Depending on the history of a community, an alphabetic system may have mismatches between the sounds and the symbols}}
+
+\newglossaryentry{syllabary}{name=syllabary, description ={A writing system where typically each syllable  is represented by a unique symbol. Some systems that are called a syllabary actually have separate symbols for each mora, not each syllable}}
+
+\newglossaryentry{[sonorant]}{name=[sonorant], description ={The feature [±sonorant] distinguishes between the classes sonorant ([+sonorant])  and obstruent ([-sonorant])}}
+
+\newglossaryentry{[vocalic]}{name=[vocalic], description ={The feature [vocalic] identifies the class of vowels}}
+
+\newglossaryentry{secondary articulation}{name={secondary articulation}, description={Involving two sets of articulators in producing a single sound; typically, secondary articulation involves an obstruent enhanced by laryngeal or sonorant component}}
+
+\newglossaryentry{[consonantal]}{name=[consonantal], description ={The feature [consonantal] identifies the class of consonants}}
+
+\newglossaryentry{[voice]}{name=[voice], description ={The feature [±voice] distinguishes between the class of sounds typically made with stiff vocal folds ([-voice], also called \textit{voiceless})  and sounds typically made with relaxed vocal folds ([+voice])}}
+
+%\newglossaryentry{[voiceless]}{name=[voiceless], description ={The feature [-voice]  identifies the class of voiceless sounds, sounds made with stiff vocal folds}}
+
+\newglossaryentry{[nasal]}{name=[nasal], description ={The feature [±nasal]  identifies the class of nasal sounds ([+nasal]) and oral sounds ([-nasal]). The [+nasal] sounds are characterized by airflow through the nasal cavity while the [-nasal] sounds do not have significant airflow through the nose}}
+
+\newglossaryentry{oral}{name=oral, description ={An oral sound is made without airflow through the nasal cavity; the feature for oral sounds is [-nasal]}}
+
+\newglossaryentry{[continuant]}{name=[continuant], description ={The feature [±continuant] distinguishes between the class of sounds typically made by stopping airflow ([-continuant], also called \textit{stop})  and sounds typically made without completely stopping the airflow ([+continuant])}}
+
+\newglossaryentry{[strident]}{name=[strident], description ={The feature [strident] identifies [+continuant] sounds that are in the class of sounds that are typically noisy (because of the turbulence of the airflow)}}
+
+\newglossaryentry{[delayed release]}{name=[delayed release], description ={The feature [delayed release] identifies the class of  affricates}}
+  
+\newglossaryentry{[round]}{name=[round], description ={The feature [round] identifies the class of  sounds typically made with rounded lips; some sources use [±round] in order to contrast two classes, round ([+round] and non-round ([-round])}}
+
+
+\newglossaryentry{[lateral]}{name=[lateral], description ={The feature [lateral] identifies the class of \textit{l}-sounds}}
+
+\newglossaryentry{[trill]}{name=[trill], description ={The feature [trill] identies the class of trilled sounds}}
+
+\newglossaryentry{[labial]}{name=[labial], description ={The feature [labial] identifies the class of  sounds typically made with some degree of lip constriction}}
+
+
+\newglossaryentry{bilabial}{name=bilabial, description ={Any of a class of sounds characterized by the feature [labial]. Also,  descriptor for sounds made with constriction  using both lips. Examples are [p], [b], [m], [ɸ], and [β]}}
+
+\newglossaryentry{labiodental}{name=labiodental, description ={A descriptor for sounds made with constriction at using lips and teeth, typically the upper lip and the lower teeth. Examples are [f] and [v]}}
+
+\newglossaryentry{[anterior]}{name=[anterior], description ={The feature [anterior] identifies the class of sounds typically made towards the front of the mouth}}
+
+\newglossaryentry{[coronal]}{name=[coronal], description ={The feature [coronal] identifies the class of sounds typically made with constriction from the front part of the tongue}}
+
+
+\newglossaryentry{coronal}{name=coronal, description ={A member of the class of sounds with the feature [coronal]; a sound made with constriction from the front part of the tongue}}
+
+\newglossaryentry{labial}{name=labial, description ={A member of the class of sounds with the feature [labial]; a sound made with some degree of lip constriction}}
+
+
+\newglossaryentry{palatal}{name=palatal, description ={A member of the class of sounds with the feature [dorsal], made with the tongue body raised directly toward the palate; a sound made with constriction made by the body of the tongue at the palate}}
+
+\newglossaryentry{[dorsal]}{name=[dorsal], description ={The feature [dorsal] identifies the class of sounds typically made with constriction from the back part of the tongue}}
+
+\newglossaryentry{ejective}{name=ejective, description = {A type of sound involving simultaneous complete closure in the mouth and in the glottis, followed by raising the glottis to create pressure between the glottis and the oral closure; release of the closures creates a sharp kind of explosive noise. Ejectives are symbolized with an apostrophe after a consonant symbol: [p'] is an ejective labial}}
+
+\newglossaryentry{implosive}{name=implosive, description = {A type of secondary articulation involving simultaneous complete closure in the mouth and in the glottis, followed by lowering the glottis to create a vacuum between the glottis and the oral closure; release of the closures  briefly draws air into the mouth instead of pushing it out. Symbols for implosives are similar to the symbols used for plain stops, except there is a hook at the top, bending to the right: [ɓ] is a labial implosive}}
+
+\newglossaryentry{glottalized sonorant}{name=glottalized sonorant, description = {Constriction of vocal folds while still allowing voicing (necessary for sonorants) interrupts the airflow through the glottis briefly during production of the sonorant. Glottalized sonorants are symbolized by an added apostrophe: [m'] is a glottalized labial nasal}}
+
+\newglossaryentry{labialization}{name=labialization, description = {Labialization is a secondary articulation that adds rounding to a sound, The symbol for this is a raised ``w'': [pʷ] is a voiceless labialized labial stop}}
+
+\newglossaryentry{palatalization}{name=palatalization, description = {Palatalization is a secondary articulation that adds  constriction with the tongue blade toward the palate, adding a [j]-like quality to the basic sound=. The symbol for this is a raised ``j'': [pʲ] is a palatalized voiceless labial stop}}
+
+\newglossaryentry{nasalization}{name=nasalization, description = {Nasalization is a secondary articulation added by action of the velum. Both consonants and vowels can be nasalized}}
+
+\newglossaryentry{dorsal}{name=dorsal, description ={A member of the class of sounds with the feature [dorsal]; a sound made with constriction made by the body of the tongue. The term \textit{velar} is also used for dorsal sounds with constriction at the velum}}
+
+
+\newglossaryentry{velar}{name=velar, description ={A member of the class of sounds with the feature [dorsal made with tongue body constriction at the velum}}
+
+
+
+\newglossaryentry{uvular}{name=uvular, description ={A member of the class of sounds with the feature [dorsal], made with the tongue pulled back to the uvula; a sound made with constriction made by the body of the tongue at the uvula}}
+
+
+\newglossaryentry{dorsum}{name=dorsum, description = {The large part of the tongue behind the tip and blade of the tongue. Also called the tongue body}}
+
+\newglossaryentry{spread lips}{name=spread lips, description = {A descriptor used for an articulatory configuration where the corners of the lips are pulled back, away from each other}}
+
+\newglossaryentry{tongue body}{name=tongue body, description = {The large part of the tongue behind the tip of the tongue. Also called the dorsum}}
+
+\newglossaryentry{[high]}{name=[high], description ={The feature [high] identifies the class of sounds typically made by raising the tongue body}}
+
+\newglossaryentry{central}{name=central, description={A descriptive term for vowels where the highest part of the tongue is between the high point for a front vowel and the high point for a back vowel}}
+
+\newglossaryentry{location (sign}{name=location (sign), description = {When making a sign, location refers to where the signing hand is placed on the body or in space}}
+
+\newglossaryentry{handshape}{name=handshape, description = {The configuration of hand(s) (fingers and thumb) when making a sign}}
+
+\newglossaryentry{orientation}{name=orientation, description = {Directional orientation of the palm(s) and/or fingers when making a sign, for example, facing the sky, the ground, towards or away from the speaker, etc}}
+
+\newglossaryentry{movement}{name=movement, description = {How the signing articulators move (if indeed they do move) during the course of making a sign}}
+
+\newglossaryentry{non-manual marker}{name=non-manual marker, description = {When signing, the components that extend beyond the had, including postures of the mouth, face, head, and body}}
+
+\newglossaryentry{high}{name=[±high], description ={The feature [±high] identifies the class of sounds typically made by raising the tongue body}}
+
+\newglossaryentry{close}{name=close, description={A term some sources use for higher vowels, referring to the fact that the mouth is more closed when making a higher vowel}}
+
+\newglossaryentry{open}{name=open, description={A term some sources use for lower vowels, referring to the fact that the mouth is more open when making a lower vowel}}
+
+\newglossaryentry{[back]}{name=[back], description ={The feature [back] identifies the class of sounds typically made by constriction  with the tongue body in the back of the mouth}}
+
+\newglossaryentry{[pharyngeal]}{name=[pharyngeal], description ={The feature [pharyngeal] identifies the class of sounds typically made by constriction in the pharynx}}
+
+\newglossaryentry{[spread glottis]}{name=[spread glottis], description ={The feature [spread glottis] identifies the class of sounds typically made by widely opening the vocal folds}}
+
+\newglossaryentry{[constricted glottis]}{name=[constricted glottis], description ={The feature [constricted glottis] identifies the class of sounds typically made by constriction between the vocal folds}}
+
+\newglossaryentry{[mid]}{name=[mid], description ={The feature [mid] identifies the class of sounds typically made with the tongue neither high nor low in the mouth; these sounds are sometimes  defined by [-high, -low]}}
+
+\newglossaryentry{[low]}{name=[low], description ={The feature [low] identifies the class of sounds typically made by drawing the tongue low in the mouth}}
+
+\newglossaryentry{[front]}{name=[front], description ={The feature [front] identifies  the class of sounds typically made with the tongue towards the front of the mouth}}
+
+\newglossaryentry{[central]}{name=[central], description ={The feature [central] identifies the class of sounds typically made with the tongue neither especially fronted  nor especially backed}}
+
+
+
+\newglossaryentry{advanced tongue root}
+{
+name={[advanced tongue root]}, 
+description ={The feature [advanced tongue root] identifies the class of sounds typically  made by pushing the root of the tongue forward in the mouth; acronym is [atr]}
+}
+
+\newglossaryentry{phonology}{name=phonology, description = {The sounds and patterns of distribution of those sounds that are found in utterances in a language, making up its unique sound signature. Also, the study of the sounds and sound patterns of a language}}
+
+\newglossaryentry{phonetics}{name=phonetics, description={The study of the physical properties of sound. In language, we hear about (i) articulatory phonetics, the study of how sounds are produced and (ii) acoustic phonetics, the study of the physical properties of the sounds}}
+
+\newglossaryentry{retracted tongue root}{name=[retracted tongue root], description ={The feature [retracted tongue root] identifies the class of sounds typically made by pulling the root of the tongue back in the mouth; acronym is [RTR]}}
+
+%Entries above copied to phonetics volume folder. Entries below are not copied there.
+
+\newglossaryentry{morpheme}{name=morpheme, description ={The smallest meaningful unit in a word}}
+
+\newglossaryentry{polymorphemic}{name=polymorphemic, description ={A stem or word that is made up of more than one morpheme}}
+
+\newglossaryentry{three-line gloss}{name=three-line gloss, description ={A conventionalized way of showing words, morphemes, and meanings}}
+
+\newglossaryentry{content}{name=content, description ={A morpheme that contributes basic meaning to a word}}
+
+\newglossaryentry{function}{name=function, description ={A morpheme that contributes grammatical meaning}}
+
+\newglossaryentry{monomorphemic}{name=monomorphemic, description ={A stem or word made up of a single morpheme}}
+
+\newglossaryentry{monomoraic}{name=monomoraic, description ={A syllable with  a single mora, represented by μ}}
+
+\newglossaryentry{bimoraic}{name=bimoraic, description ={A syllable with  two morae, represented by μμ}}
+
+\newglossaryentry{quantity-sensitive}{name = quantity-sensitive, description={A quantity-sensitive language is one that differentiates heavy and light syllables, for example to determinethe location of stress}}
+
+\newglossaryentry{quantity-insensitive}{name = quantity-insensitive, description={A quantity-insensitive language is one that does not differentiate heavy and light syllables, for example when determining the location of stress}}
+
+ \newglossaryentry{root}{name=root, description ={The morpheme that contributes the basic sound and content to a word}}
+
+
+\newglossaryentry{diphthong}{name = diphthong, description = {A sequence of two different vowels in a single syllable nucleus, whether monomoraic (a light diphthong) or bimoraic (a heavy diphthong)}}
+
+\newglossaryentry{light diphthong}{name = light diphthong, description = {A diphthong that functions like a light syllable in weight-related patterns, not like a heavy syllable. In the moraic representation, a light diphthong shows two different vowels (the diphthong) linked to a single mora (making it light)}}
+
+\newglossaryentry{affix}{name=affix, description ={A morpheme that is added to a root or stem, but cannot stand alone}}
+
+\newglossaryentry{stem}{name=stem, description ={A morphological unit with a clear meaning, whether monomorphemic or polymorphemic}}
+
+\newglossaryentry{morphology}{name=morphology, description = {The study of how the sounds and meanings of morphemes combine  to make words}}
+
+
+\newglossaryentry{syntax}{name=syntax, description = {The study of how words combine  to make phrases and sentences}}
+
+\newglossaryentry{morphologically related}{name=morphologically related, description={In morphologically related words, part of
+each word is made up of the same morpheme(s) while the rest of the each word has different morphemes}}
+
+\newglossaryentry{Leipzig Glossing Rules}{name={Leipzig Glossing Rules}, description={A set of conventions for presenting words to show their phonological and morphological structure and their meanings, proposed in \citet{Comrie+:2015} and available online at  \url{https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf}. Also called the \gls{Leipzig Conventions}}}
+
+\newglossaryentry{compound}{name=compound, description ={A compound is a word that is created by putting two independent words or word parts together to make a form whose meaning is related to but different from the two parts}}
+
+\newglossaryentry{Leipzig Conventions}{name=Leipzig Conventions, description = {A set of conventions for presenting words to show their phonological and morphological structure and their meanings, proposed in \citet{Comrie+:2015} and available online at  \url{https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf}. Also called the \gls{Leipzig Glossing Rules}}}
+
+\newglossaryentry{subtractive analysis}{name=subtractive analysis, description = {The method of comparing two words that are meaningfully related to determine whether there are also sound relations between the two words. When there is both sound and meaning relations between two words, we identify morphemes. We can go on to subtract known morphemes to help identify other morphemes}}
+
+\newglossaryentry{prefix}{name=prefix, description ={An affix that precedes the root or stem}}
+
+\newglossaryentry{suffix}{name=suffix, description ={An affix that follows the root or stem}}
+
+\newglossaryentry{infix}{name=infix, description ={An affix that is placed inside of some other morpheme (an affix that comes \textit{between} other morphemes is not an infix -- it is either a prefix or a suffix depending on its relation to the root) }}
+
+\newglossaryentry{free morpheme}{name=free morpheme, description = {A morpheme which can stand on its own as a word}}
+
+\newglossaryentry{bound morpheme}{name=bound morpheme, description = {A morpheme which cannot stand on its own as a word. A bound morpheme must be attached (``bound'') to another morpheme in order to form a word}}
+
+\newglossaryentry{lexicon}{name=lexicon, description ={A mental list of information about the words and morphemes in a language. At the minimum, a lexicon includes all information about words and morphemes that has to be memorized because there are no general patterns}}
+
+\newglossaryentry{dictionary}{name=dictionary, plural=dictionaries, description = {An alphabetical listing of words in a language, giving their meanings and usage. Some dictionaries also show pronunciation and/or morphological relations}}
+
+\newglossaryentry{morpheme structure condition}{name=morpheme structure condition, description = {A phonological condition that is true of morphemes, but is not necessarily true when morphemes are combined into words}}
+
+\newglossaryentry{derived form}{name=derived form, description = {A form created by putting two or more morphemes together. A word made from a root with one or more affixes  is a derived form, as is a compound}}
+
+\newglossaryentry{derived environment condition}{name=derived environment condition, description ={A term used in linguistic writing to refer to phonological patterns that are found in poly-morphemic words only when  the context for the pattern spans more than one morpheme}}
+
+ \newglossaryentry{lexical}{name=lexical, description ={A property of a word or morpheme that is specific to that item and so must be memorized (or stored in the `mental lexicon')}}
+
+ 
+ 
+ \newglossaryentry{lexical class}{name=lexical class, description ={A group of morphemes, stems, or words that follows a subpattern in a language, rather than a general pattern},  plural={lexical classes}}
+
+\newglossaryentry{paradigm}{name=paradigm, description ={A set of affixes that attach to roots of a particular type}}
+
+ \newglossaryentry{person}{name=person, description ={Whether a morpheme refers to the speaker (first person, or the number 1), the addressee (second person, or the number 2), or some other party (third person, or the number 3)}}
+
+ \newglossaryentry{number}{name=number, description ={Whether a morpheme refers to one (\textsc{singular}, abbreviated \textsc{sg}, or more than one entity (\textsc{plural}, abbreviated \textsc{pl})}}
+
+ \newglossaryentry{melody}{name=melody, description ={A morphological pattern where a single parameter (like tone or nasality) extends over multiple segments to signify some morphological property}}
+
+ \newglossaryentry{circumfix}{name=circumfix, description ={A type of affix that has two parts, one that preceded the stem and one that follows the stem; neither part can be used without the other part}}
+
+\newglossaryentry{diaeresis}{name=diaeresis, description ={Two dots above a vowel letter, as in \textit{ë}. A diaeresis is commonly used to show that a vowel is pronounced in a separate syllable. It is also sometimes used to indicate other properties, such as nasalization}}
+
+
+ \newglossaryentry{zero affixation}{name=zero affixation, description ={A type of affix that has no phonological content}}
+
+ %START DEFINITIONS HERE
+
+ \newglossaryentry{variation}{name=variation, description ={The (normal) situation with language is that different individuals or different groups may express the same meaning differently; this is called \textit{variation}. Groups speaking a particular variant are defined by factors that are not linguistic --  factors such as gender, geographical location, socio-economic class, etc}}
+
+\newglossaryentry{dialectal variation}{name = dialectal variation, description = {\textit{Variation} that is found in a definable group of speakers; groups are defined by non-linguistic factors such as gender, geographical location, socio-economic class, etc}}
+
+\newglossaryentry{idiolectal variation}{name = idiolectal variation, description = {\textit{Variation} that marks the way an individual speaks their language; every speaker has their own idiolect}}
+
+ \newglossaryentry{language variation}{name=language variation, description ={See `variation'}}
+
+\newglossaryentry{variety}{name=variety, description = {A general term for any distinctive form of a language or linguistic expression}, plural=varieties}
+
+\newglossaryentry{variant}{name=variant, description = {One way to say a given word. Can also refer to one way to pronounce a given language}}
+
+\newglossaryentry{dialect}{name=dialect, description = {A collection of words and grammar rules shared by a particular language community, typically defined by a geographical region or by some social class}}
+
+\newglossaryentry{neologism}{name=neologism, description = {A neologism is a new word in a language. Some neologisms arise spontaneously; others are intentionally created. Consciously creating neologisms is one tool used in language revitalization}}
+
+\newglossaryentry{standard language}{name=standard language, description ={The dialect of a language that is accepted socially and/or politically as the ``correct'' variant of the language}}
+
+\newglossaryentry{standardization}{name=standardization, description ={The effect of deliberate or spontaneous change in a variant of a language to make a standard language}}
+
+\newglossaryentry{transparent writing system}{name=transparent writing system, description ={A writing system for a language where the symbols are directly related to sounds}}
+
+
+\newglossaryentry{writing system}{name=writing system, description ={A way of writing  a language that is intended for reading -- books, signs, texting, etc. Also called \gls{orthography}}}
+
+
+\newglossaryentry{practical orthography}{name=practical orthography, description = {A writing system that is used for a language which may not yet be officially accepted by the community of speakers}}
+
+\newglossaryentry{idiolect}{name=idiolect, description ={The collection of lexical items and grammar principles that a particular speaker can use at a given moment}}
+
+\newglossaryentry{free variation}{name=free variation, description ={Differences in the production of a form which have no effect on the meaning of the form; free variation can be dialectal (free variation between speakers of the same dialect) or idiolectal (free variation in the speech of a single person)}}
+
+\newglossaryentry{diachronic variation}{name=diachronic variation, description ={Differences in earlier and later forms of the same language}}
+
+\newglossaryentry{actor}{name=actor, description = {The one that is doing the action conveyed in a phrase or sentence}}
+
+
+\newglossaryentry{subject}{name=\textsc{subject}, description = {A function morpheme that typically shows the actor for a particular verb. Acronyms include \textsc{subj}}}
+
+\newglossaryentry{transitive}{name=\textsc{transitive}, description = {A transitive verb has both subject (actor) and object (acted-upon). A \textsc{transitive} function morpheme that  shows that a verb is transitive. Acronyms include \textsc{trn, trans}}}
+
+\newglossaryentry{intransitive}{name=\textsc{intransitive}, description = {An intransitive verb has only subject (actor) or only an  object (acted-upon), not both. An \textsc{intransitive} function morpheme that  shows that a verb is intransitive. Acronyms include \textsc{itrn, intrns}}}
+
+\newglossaryentry{repetitive}{name=\textsc{repetitive}, description = {A function morpheme that shows that an action is performed multiple times. Acronyms include \textsc{rep, rpt}}}
+
+\newglossaryentry{nonfuture}{name=\textsc{nonfuture}, description = {A function morpheme that shows  an action either has already taken place or is happening right now, typically marking the verb of a clause or sentence.  Acronyms include \textsc{nonfut}}}
+
+\newglossaryentry{reduplication}{name=\textsc{reduplication}, description = {A morphological pattern where the form of an affix depends on the root itself, repeating some root consonants and/or vowels to indicate a particular meaning. Reduplication is typically coupled with some meaning change, such as adding \textsc{plural}meaning.  Acronyms include \textsc{rdp, red, redup}}}
+
+\newglossaryentry{remote.past}{name=\textsc{remote.past}, description = {A function morpheme that shows  an action took place some time ago, typically marking the verb of a clause or sentence. Also called \textsc{distant.past}}}
+
+
+\newglossaryentry{progressive}{name=\textsc{progressive}, description ={A function morpheme that shows  an on-going action, typically marking the verb of a clause or sentence. Acronyms include \textsc{prog, prg}}}
+
+\newglossaryentry{completive}{name=\textsc{completive}, description ={A function morpheme that shows  that an action has already taken place, typically marking the verb of a clause or a sentence. Acronyms include \textsc{cpl, compl}}}
+
+
+\newglossaryentry{relativizer}{name=\textsc{relativizer}, description ={A function morpheme  changes an action morpheme into a word meaning one who has done the action. Acronyms include \textsc{rel}}}
+
+\newglossaryentry{dual}{name=\textsc{dual}, description ={A person-marking function morpheme indicating two people, with meanings like `we.two' or `you.two'. Acronyms include \textsc{du}}}
+
+\newglossaryentry{pregressive}{name=\textsc{pregressive}, description ={A function morpheme that shows  that an action is about to take place, typically marking the verb of a clause or a sentence. Acronyms include \textsc{preg}}}
+
+\newglossaryentry{inclusive}{name=\textsc{inclusive}, description ={A person-marking function morpheme that includes those being spoken to. Typically, it would mean something like `me and you, but not them'. Acronyms include \textsc{incl}}}
+
+\newglossaryentry{exclusive}{name=\textsc{exclusive}, description ={A person-marking function morpheme that excludes those being spoken to. It would mean something like `me and them, but not you'. Acronyms include \textsc{excl}}}
+
+\newglossaryentry{potential}{name=\textsc{potential}, description ={A function morpheme that shows  that an action  has yet to take place but that is likely to take place sometime in the future, typically marking the verb of a clause or a sentence. Acronyms include \textsc{pot}}}
+
+\newglossaryentry{future}{name=\textsc{future}, description ={A function morpheme that shows  that an action will take place at a later time, typically marking the verb of a clause or a sentence. Acronyms include \textsc{fut}}}
+
+\newglossaryentry{past}{name=\textsc{past}, description ={A function morpheme that shows  that an action that took place at an earlier time, typically marking the verb of a clause or a sentence. Acronyms include \textsc{pst}}}
+
+\newglossaryentry{singular}{name=\textsc{singular}, description ={A-person marking function morpheme that shows  only one is involved. Acronyms include  \textsc{sg}}}
+
+\newglossaryentry{plural}{name=\textsc{plural}, description ={A person-marking function morpheme that shows  more than one is involved. In languages with \textsc{dual} morphemes, the \textsc{plural} morphemes typically show that more than two are involved. Acronyms include \textsc{pl}}}
+
+
+\newglossaryentry{distributive}{name=\textsc{distributive}, description ={A function morpheme showing that something (an object or an action) is found in multiple places. Acronyms include \textsc{dist}}}
+
+\newglossaryentry{contrast}{name=contrast, description ={Two sounds contrast in a language when the sound difference is connected with a meaning difference -- or has the potential of creating a meaning difference}}
+
+\newglossaryentry{contrastive}{name=contrastive, description ={Two sounds are contrastive in a language when the sound difference is connected with a meaning difference -- or has the potential of creating a meaning difference}}
+
+\newglossaryentry{non-contrastive}{name=non-contrastive, description ={Two different sounds are non-contrastive in a language when the sound difference makes no meaning difference. This may occur due to free variation or because the sounds are allophones of each other}}
+
+\newglossaryentry{inventory}{name=inventory, plural={inventories}, description ={The collection of sounds used in making the words of a language. Often refers to only the contrastive sounds of a language}}
+
+\newglossaryentry{sound inventory}{name=sound inventory, plural={sound inventories}, description ={The collection of sounds used in making the words of a language. Often refers to only the contrastive sounds of a language}}
+
+\newglossaryentry{homophone}{name=homophone, description ={Distinct words are homophones if they sound the same but have unrelated meanings}} 
+\newglossaryentry{polysemous word}{name=polysemous word, description ={A word with multiple nuanced meanings is called a polyseme}} 
+\newglossaryentry{strident}{name=strident, description ={A continuant sound made with extra force so it sounds noisy, hissy, or buzzy}} 
+\newglossaryentry{non-strident}{name=non-strident, description ={A continuant sound made gently so it sounds quiet, soft, or murmured}} 
+\newglossaryentry{meaningful difference}{name=meaningful difference, description ={When there is a single property that differs between two words that tells you they have different meanings, that property makes a meaningful difference}}
+\newglossaryentry{semantic interpretation}{name=semantic interpretation, description ={The meaning carried by a word, independently of how it is said}}
+\newglossaryentry{semantics}{name=semantics, description ={The study of meaning in language}}
+\newglossaryentry{minimal pair}{name=minimal pair, description ={A pair of words with both a meaning difference and a difference in only one sound}}
+\newglossaryentry{minimal set}{name=minimal set, description ={A set of words where each has a different meaning and all words differ from each other in only one sound}}
+
+\newglossaryentry{near-minimal pair}{name=near-minimal pair, description ={A pair of words with both a meaning difference and a difference in two sounds, preferably two sounds which are not close to each other}}
+
+\newglossaryentry{context pair}{name=context pair, description ={A pair of words with both a meaning difference and a difference in one sound where the context on each side of the sounds of interest are the same (whether they are other sounds or are word edges)}}
+
+\newglossaryentry{distinctive feature}{name=distinctive feature, description ={A feature (or single property) that defines a contrast between two sounds of a language}}
+
+\newglossaryentry{distinctive}{name=distinctive, description ={A property that distinguishes one item from another. In linguistics, we speak of distinctive features, the features that distinguish one sound from another}}
+
+\newglossaryentry{fortis}{name=fortis, description ={A sound with stronger articulation in contrast to lenis sounds; there may be no single phonetic characteristic that marks a fortis/lenis contrast}}
+\newglossaryentry{lenis}{name=lenis, description ={A sound with weaker articulation in contrast to fortis sounds; there may be no single phonetic characteristic that marks a fortis/lenis contrast}}
+\newglossaryentry{length}{name=length, description ={A length contrast occurs when holding a sound (vowel or consonant) for a longer or a shorter time makes a meaningful difference. Also called \textit{quantity}}} 
+
+\newglossaryentry{quality}{name=quality, description ={The differences in a sound that distinguish one sound from another, resulting from differences in  the shape of the vocal tract and the type of airflow, independent of quantity, stress, and tone}} 
+
+\newglossaryentry{quantity}{name=quantity, description ={A quantity contrast occurs when holding a sound (vowel or consonant) for a longer or a shorter time makes a meaningful difference. Also called \textit{length}}}
+
+\newglossaryentry{phonemic inventory}{name=phonemic inventory, plural={phonemic inventories}, description ={The collection of contrastive sounds used in making the words of a language}}
+
+\newglossaryentry{phoneme}{name=phoneme, description ={A sound that is contrastive in a language. Typically written between forward slashes  using the International Phonetic Alphabet symbols}}
+
+\newglossaryentry{syllable weight}{name=syllable weight, description = {Syllable weight is a relative measure, typically shown by how syllables behave in a stress pattern. Heavy syllables are more likely to be stressed and light syllables are more likely to be unstressed. Weight is sometimes represented by moras (symbolized μ) in linguistic work. Light syllables have one mora which heavy syllables have at least two moras}}
+
+\newglossaryentry{heavy syllable}{name=heavy syllable, description = {A syllable with more weight units than a light syllable. Typically a heavy syllable has a long vowel, a diphthong, or (in many languages) a coda}}
+
+\newglossaryentry{light syllable}{name=light syllable, description = {A syllable with only one weight unit, typically a syllable with a short vowel in an open syllable. Occasionally we find a language with closed light syllables -- in these languages, syllables with a short vowel count as light even if there is a coda consonant}}
+
+\newglossaryentry{core syllable}{name=core syllable, description = {A CV syllable -- an open light syllable with a single consonant in the onset. This is the most common type of syllable. Every language uses core syllables}}
+
+\newglossaryentry{mora}{name=mora, description = {A unit within a syllable used to show syllable weight: heavy syllables have two moras (or morae) while light syllables have only one. Onsets usually do not have moraic structure. Typically, people use either moraic structure or rime structure (with nucleus and coda), not the two types of structures together}. The mora is traditionally represented with the Greek letter μ}
+
+\newglossaryentry{open syllable}{name=open syllable, description = {A syllable that ends with a vowel}}
+
+\newglossaryentry{template}{name=template, description={A frame, usually for a syllable, showing the types of segments that are found in that unit. For example, a CV syllable template tells us that the syllable is composed of a consonant followed by a vowel. Occasionally, template have a morphological role as well. For example, words may have a bimoraic template, meaning that each word is made up of two moras}}
+
+\newglossaryentry{closed syllable}{name=closed syllable, description = {A syllable that ends with a consonant}}
+
+\newglossaryentry{phonotactics}{name=phonotactics, description = {The constraints a language has over sound sequences. Phonotactics may be sequential; they may also be explained by syllable structure}}
+
+
+\newglossaryentry{quantity sensitive}{name=quantity sensitive, description = {A stress system that takes into account whether a syllable is light or heavy in describing which syllables have stress}}
+
+\newglossaryentry{Sonority Sequencing Principle}{name=Sonority Sequencing Principle, description={See \gls{sonority scale} and \gls{sonority hierarchy}}}
+
+\newglossaryentry{sonority}{name=sonority, description={\ilas{The degree of openness of the vocal tract when making sounds; sounds with greater sonority have a more open vocal tract, with more freely flowing air. Related to \gls{sonorant}}}}
+
+%\newglossaryentry{sonority scale}{name=sonority scale, description={}}
+
+\newglossaryentry{sonority hierarchy}{name=sonority hierarchy, description={A phonetic ranking of sounds by their degree of openness (sonority), based on the phonetic properties of the sound. A sound with more openness is more sonorous, or higher on the scale, and a sound with less openness is less sonorous, or lower on the scale. Vowels are higher on the scale, open vowels (like [a]) are at the very top of the scale. Consonants are lower on the scale, with voiceless stops being lowest because they have the least openness.  Related to \gls{sonorant}}}
+
+\newglossaryentry{complex onset}{name=complex onset, description={{An onset composed of two or more consonants}}}
+
+\newglossaryentry{complex coda}{name=complex coda, description={{A coda composed of two or more consonants}}}
+
+\newglossaryentry{consonant inventory}{name=consonant inventory, plural={consonant inventories}, description ={The collection of consonant sounds used in making the words of a language. Often refers to only the contrastive consonant sounds of a language}}
+
+\newglossaryentry{vowel inventory}{name=vowel inventory, plural={vowel inventories}, description ={The collection of vowel sounds used in making the words of a language. Often refers to only the contrastive vowel sounds of a language}}
+
+\newglossaryentry{segment}{name=segment, description ={A language sound; sometimes \textit{sound segment} is used instead}}
+
+\newglossaryentry{limited distribution}{name=limited distribution, description = {A particular sound or class of sounds is not found in a context where we might expect to find it}}
+
+\newglossaryentry{sound segment}{name=sound segment, description ={A language sound; sometimes \textit{segment} is used instead}}
+
+\newglossaryentry{C}{name = C, description = {A shorthand for either \textit{consonant} or \textit{coda}}}
+
+\newglossaryentry{V}{name = V, description = {A shorthand for \textit{vowel}}}
+
+%\newglossaryentry{\underline{~ ~ ~}}{name={\underline{~ ~ ~}}, description ={A conventional shorthand showing where a particular sound segment is located. For example, we interpret \textit{V / C\underline{~ ~ ~}C} as `a vowel between two consonants}}
+
+%\newglossaryentry{\#}{name = \#, description = {A shorthand for the edge of a word, either the beginning or the end}}
+
+\newglossaryentry{context}{name=context, description ={Where a sound of interest is located in a word. This may be the sounds preceding and/or following a sound of interest. Context can also include properties like position in a syllable, degree of stress, tone, and so on. Alternative terms: environment, location}}
+
+\newglossaryentry{environment}{name=environment, description ={The sounds preceding and/or following a sound of interest. The environment of a sound can also include properties like position in a syllable, degree of stress, tone, and so on. Alternative terms: context, location}}
+
+
+\newglossaryentry{location}{name=location, description ={Where a sound of interest is located in a word. This may be the sounds preceding and/or following a sound of interest. Context can also include properties like position in a syllable, degree of stress, tone, and so on. Alternative terms: context, environment}}
+
+\newglossaryentry{assimilation}{name=assimilation, description ={When one sound takes on properties of an adjacent sound, such as a vowel taking on nasality from an adjacent nasal consonant}}
+
+\newglossaryentry{lenition}{name=lenition, description ={When a sound is in some way less distinct or less noticeable than one might expect it to be}}
+
+\newglossaryentry{distribution}{name=distribution, description={Generically, where a specific sound can occur in the words of a specific language}}
+
+\newglossaryentry{dental}{name=dental, description={A sound made with the tongue touching the teeth}}
+
+\newglossaryentry{[distributed]}{name=[distributed], description={Distributed sounds use a wide area of the front of the tongue to constrict the airflow through the vocal tract}}
+
+\newglossaryentry{complementary distribution}{name=complementary distribution, description ={When similar sounds are distributed among complementary contexts so that each sound (or sound class) has its own, unique set of contexts}}
+
+\newglossaryentry{distributed}{name=distributed, description = {A sound made with a wide contact between the active and passive articulators, typically used to distinguish within distributed dental coronals from plain coronals. The tongue blade, used for dentals, is  wider than the tip, so the constriction is {distributed} from side to side in the vocal tract}}
+
+\newglossaryentry{phone}{name=phone, description ={The sounds (or gestures) used in some language. Phones include both contrastive and non-constrastive sounds (gestures). Typically written in square brackets using the International Phonetic Alphabet symbols}}  
+
+\newglossaryentry{allophone}{name=allophone, description ={Allophones are the sets of sounds (phones) that correspond to each contrastive phoneme of a language. Typically written in square brackets using the International Phonetic Alphabet symbols}}  
+
+\newglossaryentry{phonetic representation}{name=phonetic representation, description ={A way of writing a language meant to represent the sounds (or signs) that were used in an utterance}} 
+
+\newglossaryentry{phonetic writing system}{name=phonetic writing system, description={A writing system that uses symbols that correspond directly to the way a word sounds (the phonetics of the word), so from the spelling you know how to say the word}}
+
+\newglossaryentry{Onset First Principle}{name=Onset First Principle, description = {A consonant that precedes a vowel is an onset that makes a syllable together with the following vowel. Even if there is a preceding vowel, that consonant is not a coda}}
+
+\newglossaryentry{consonant cluster}{name=consonant cluster, description = {A sequence of two or more consonants}}
+
+\newglossaryentry{syllabification}{name=syllabification, description = {Syllabification of a word refers to both (i) a word with its syllables, and (ii) a process of assigning syllables to the sounds of a word}}
+
+\newglossaryentry{phonemic representation}{name=phonemic representation, description ={A phonemic representation includes only the phonemes, or contrastive sounds, of a language. This means it is not a representation of the pronunciation of an utterance -- the rules of the language providing allophones and alternations need to be added. Phonemic representation  is typically (but not always) written between slashes}}
+ 
+\newglossaryentry{underlying representation}{name=underlying representation, description ={Roughly speaking, an underlying representation is a phonemic representation. Abbreviation is UR}} 
+
+
+\newglossaryentry{suprasegmental}{name=suprasegmental, description ={Typically, this term is refers to linguistic tone, stress, or length. The basic features of a segment remain the same -- a high toned [á] has the features of [a], with a high tone added; similarly a stressed [ˈa] has the features of [a], with stress added, and a long [aː] has the features of [a], with length added}} 
+
+\newglossaryentry{generative phonology}{name=generative phonology, description ={A model of how phonology works. A generative analysis posits underlying representations and rules; the rules are applied to the underlying representation and result in a surface representation. The surface representation shows how a word is pronounced}} 
+
+\newglossaryentry{optimality theory}{name=optimality theory, description ={A model of how phonology works. An optimality analysis posits input representations which relate to possible output representations by general principles. The work of an individual grammar is to examine the possible outputs and determine which is the best for the relevant input. This is done by filtering the outputs through a set of ranked constraints. The selected output shows how the word is pronounced}} 
+
+\newglossaryentry{surface representation}{name=surface representation, description ={Roughly speaking, a surface            representation is a phonetic representation, telling how a word is pronounced. It is created from an underlying representation by applying rules. Abbreviation is SR}} 
+
+\newglossaryentry{input}{name=input, description ={This is a term used in optimality theory writings. Roughly speaking, an input is an abstract representation for a morpheme, giving some information about the sounds of the morpheme. It is related to an output by general principles; constraints in a language select the best output for a given input. The input-output relation in Optimality Theory is similar to the underlying-surface relation; the underlying suppositions about how language works are different}} 
+
+\newglossaryentry{output}{name=output, description ={This is a term used in optimality theory writings. Roughly speaking, the output is a phonetic representation, telling how a word is pronounced. It is related to an input by general principles; constraints in a language select the best output for a given input. The input-output relation in Optimality Theory is similar to the underlying-surface relation; the underlying suppositions about how language works are different}} 
+
+\newglossaryentry{alternation}{name=alternation, description ={When a morpheme has different phonological shapes (different sounds or different gestures) depending on which other morphemes (if any) it is combined with, we say that there is an alternation in the form of the morpheme}} 
+
+\newglossaryentry{allomorph}{name=allomorph, description ={One of the forms that we find with an alternating morpheme; same as alternant}}
+
+\newglossaryentry{alternant}{name=alternant, description ={One of the forms that we find with an alternating morpheme; same as allomorph}}
+
+
+%\newglossaryentry{V$\sim$0 alternation}{name=V$\sim$0 alternation, description ={An alternation between the presence of a vowel (``V'') and the absence of a vowel (``0'')}}
+
+\newglossaryentry{phonological alternation}{name=phonological alternation, description ={An alternation that is driven by complementary distribution and other phonotactics}}
+
+\newglossaryentry{morpho-phonological alternation}{name=morpho-phonological alternation, description ={A regular phonological alternation that is restricted to some lexical class, so it is driven both by phonological and by morphological criteria simultaneously}}
+
+
+\newglossaryentry{morpho-phonological analysis}{name=morpho-phonological analysis, description ={Analysis of language patterns that requires using both morphological and phonological analytic skills}}
+
+\newglossaryentry{derivation}{name=derivation, description ={A step-by-step demonstration of how a set of rules converts an underlying representation into a phonetic representation}}
+
+\newglossaryentry{suppletion}{name=suppletion, description ={When a morpheme has unrelated allomorphs, and the selection of allomorph is not phonologically systematic}}
+
+\newglossaryentry{syllable}{name=syllable, description ={A unit of sound organization within words. Typically, words are made up of sequences of syllables. The syllable is traditionally represented with the Greek letter σ}}
+
+\newglossaryentry{word-initial}{name=word-initial, description ={At the beginning of a word. We can talk about word-initial onsets, word-initial stress, word-initial position, and so on}}
+
+\newglossaryentry{word-final}{name=word-final, description ={At the end of a word. We can talk about word-final codas, word-final stress, word-final position, and so on}}
+
+
+\newglossaryentry{word-medial}{name=word-medial, description ={Inside a word, neither at the very beginning nor at the very end. We can talk about word-medial codas, word-medial stress, word-medial position, and so on}}
+
+\newglossaryentry{monosyllabic}{name=monosyllabic, description ={A morphological unit (word, root, affix, stem) that has only one syllable is monosyllabic}}
+
+\newglossaryentry{nucleus}{name=nucleus, plural={nuclei}, description ={The nucleus is the most sonorous part of a syllable, typically a vowel though sometimes a consonant}}
+
+\newglossaryentry{onset}{name=onset, description ={The consonant or consonants at the beginning of a syllable form the onset of the syllable}} 
+
+\newglossaryentry{coda}{name=coda, description ={The consonant or consonants at the end of a syllable form the coda of the syllable}} 
+
+\newglossaryentry{loanword}{name=loanword, description={A word used in one language that originated in another language. Loanwords come into a language through \gls{borrowing}, so loanwords are also called borrowed words. You may see this written as two words, \textit{loan word}}}
+
+\newglossaryentry{borrowing}{name=borrowing, description={The process by which speakers of one language adopt a word from another language for regular use. Often when words are borrowed, some sounds are changed to fit the speaker's \gls{phonotactics} and syllable \gls{template}}}
+
+\newglossaryentry{rime}{name=rime, description ={The rime is a unit within a syllable made up of a vowel and any following consonants within the syllable. Another way of saying this is that the rime is made up of the nucleus and the coda}} 
+
+\newglossaryentry{branching}{name={branching}, description = {A syllable tree or a part of a syllable tree that has two or more elements   under it. A syllable branches if it has an onset as well as a rime, a rime branches if it has a coda as well as a nucleus, and a nucleus branches if it has a long vowel or diphthong. A single V syllable is completely non-branching because there is no onset, so the syllable doesn't branch, and there is no coda, so the rime doesn't branch}}
+
+\newglossaryentry{rhyme}{name=rhyme, description ={An alternative spelling for \gls{rime}, the  unit within a syllable made up of a vowel and any following consonants within the syllable}} 
+
+% \newglossaryentry{}{name=, description ={}}
+% \newglossaryentry{}{name=, description ={}}
+
+
+%% ACRONYMS
+
+%\newacronym{}{}{}
+\newacronym{atr}{\textsc{atr}}{advanced tongue root}
+
+\newacronym{rtr}{\textsc{rtr}}{retracted tongue root}
+
+\newacronym{prg}{\textsc{prg}}{\textsc{progressive}}
+\newacronym{prog}{\textsc{prog}}{\textsc{progressive}}
+\newacronym{compl}{\textsc{compl}}{\textsc{completive}}
+\newacronym{cpl}{\textsc{cpl}}{\textsc{completive}}
+\newacronym{itrn}{\textsc{itrn}}{\textsc{intransitive}}
+\newacronym{pot}{\textsc{pot}}{\textsc{potential}}
+
+\newacronym{sg}{\textsc{sg}}{\textsc{singular}}
+\newacronym{pl}{\textsc{pl}}{\textsc{plural}}
+\newacronym{incl}{\textsc{incl}}{\textsc{inclusive}}
+\newacronym{excl}{\textsc{excl}}{\textsc{exclusive}}
+\newacronym{du}{\textsc{du}}{\textsc{dual}} 
+
+\newacronym{IPA}{IPA}{International Phonetic Alphabet}
+\newacronym{APN}{APN}{Americanist Phonetic Notation}
+\newacronym{NAPA}{NAPA}{North American Phonetic Alphabet}
